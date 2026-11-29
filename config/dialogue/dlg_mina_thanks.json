@@ -1,0 +1,32 @@
+{
+ "id": "dlg_mina_thanks",
+ "speaker": "npc_mina",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "These are beautiful! The colours, the flowers — my album will be the envy of the whole building.",
+    "bn": "এগুলো সুন্দর! রং, ফুল — আমার অ্যালবাম পুরো বাড়ির হিংসার কারণ হবে।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "Thank you, neighbour. Here is a little something for your trouble.",
+    "bn": "ধন্যবাদ, প্রতিবেশী। তোমার কষ্টের জন্য এই ছোট্ট কিছু।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "Next time, we will photograph the river at sunset together.",
+    "bn": "পরের বার, আমরা একসঙ্গে সূর্যাস্তের সময় নদীর ছবি তুলবো।"
+   }
+  }
+ ]
+}

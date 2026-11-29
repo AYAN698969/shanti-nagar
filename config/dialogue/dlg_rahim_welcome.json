@@ -1,0 +1,83 @@
+{
+  "id": "dlg_rahim_welcome",
+  "speaker": "npc_rahim",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "Welcome to Shanti Neer! You must be our new neighbour from flat 7B.",
+        "bn": "শান্তি নীড়ে স্বাগতম! তুমি নিশ্চয়ই ৭বি ফ্ল্যাটের নতুন প্রতিবেশী।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "Your uncle was a good man. He always helped everyone in this building.",
+        "bn": "তোমার চাচা খুব ভালো মানুষ ছিলেন। তিনি এই বাড়ির সবাইকে সাহায্য করতেন।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "So, what brings you here today?",
+        "bn": "তো, আজ কী মনে করে এলে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Thank you. I am glad to be here.",
+            "bn": "ধন্যবাদ। এখানে এসে আমার খুব ভালো লাগছে।"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "Can you show me around?",
+            "bn": "তুমি কি আমাকে একটু ঘুরিয়ে দেখাবে?"
+          },
+          "next": "n5"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "Good, good. This tower is your home now. Everyone here looks after each other.",
+        "bn": "ভালো, ভালো। এই টাওয়ার এখন তোমার বাড়ি। এখানে সবাই সবার খেয়াল রাখে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "Of course! The tea stall is just over there, and the grocery shop is down the lane.",
+        "bn": "অবশ্যই! চায়ের দোকান ওইদিকে, আর মুদি দোকান গলির নিচে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "Come, I will walk you to the tower door. Your flat is waiting for you.",
+        "bn": "এসো, আমি তোমাকে টাওয়ারের দরজা পর্যন্ত নিয়ে যাই। তোমার ফ্ল্যাট তোমার জন্য অপেক্ষা করছে।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "One more thing — the lift is just inside. It takes you up to your floor.",
+        "bn": "আর একটা কথা — লিফট ভেতরেই আছে। সেটা তোমাকে তোমার তলায় নিয়ে যাবে।"
+      }
+    }
+  ]
+}

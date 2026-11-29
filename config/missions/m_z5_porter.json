@@ -1,0 +1,96 @@
+{
+  "id": "m_z5_porter",
+  "kind": "activity",
+  "zone": "z5",
+  "chapter": null,
+  "title": {
+    "en": "Porter for a Day",
+    "bn": "একদিনের কুলি"
+  },
+  "giver": "npc_mannan",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_mannan",
+      "text": {
+        "en": "Talk to Mannan — he has porter work for you.",
+        "bn": "মান্নানের সঙ্গে কথা বলো — তার কাছে কুলির কাজ আছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_mannan_porter"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_platform_2",
+      "text": {
+        "en": "Go to platform 2 — a traveller left a bag there.",
+        "bn": "২ নম্বর প্ল্যাটফর্মে যাও — এক যাত্রী সেখানে ব্যাগ রেখে গেছে।"
+      },
+      "optional": false,
+      "radius": 4
+    },
+    {
+      "id": "s3",
+      "type": "collect",
+      "target": "item_porter_bag",
+      "text": {
+        "en": "Pick up the traveller’s bag on platform 2.",
+        "bn": "২ নম্বর প্ল্যাটফর্মের যাত্রীর ব্যাগটি তুলে নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_porter_bag"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "goto",
+      "target": "loc_platform_1",
+      "text": {
+        "en": "Carry the bag back to platform 1.",
+        "bn": "ব্যাগটি নিয়ে ১ নম্বর প্ল্যাটফর্মে ফিরে যাও।"
+      },
+      "optional": false,
+      "radius": 4
+    },
+    {
+      "id": "s5",
+      "type": "deliver",
+      "target": "npc_mannan",
+      "text": {
+        "en": "Give the bag to Mannan.",
+        "bn": "ব্যাগটি মান্নানকে দাও।"
+      },
+      "optional": false,
+      "item": "item_porter_bag"
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 40,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

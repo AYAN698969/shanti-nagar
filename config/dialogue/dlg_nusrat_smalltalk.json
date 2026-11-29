@@ -1,0 +1,32 @@
+{
+  "id": "dlg_nusrat_smalltalk",
+  "speaker": "npc_nusrat",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "The school bell is my clock — when it rings, the whole neighbourhood knows what time it is.",
+        "bn": "স্কুলের ঘণ্টাই আমার ঘড়ি — যখন এটা বাজে, পুরো মহল্লা জানে এখন কটা বাজে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Arif is my brightest student and my biggest headache, both at once. He loses everything except his smile.",
+        "bn": "আরিফ আমার সবচেয়ে মেধাবী ছাত্র আর সবচেয়ে বড় মাথাব্যথা, দুটোই একসঙ্গে। সে তার হাসি ছাড়া সবকিছু হারিয়ে ফেলে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "If you ever want to learn something, my classroom door is open. Bring questions — I have answers, and tea.",
+        "bn": "কিছু শিখতে চাইলে আমার ক্লাসরুমের দরজা খোলা। প্রশ্ন নিয়ে এসো — আমার কাছে উত্তর আছে, আর চা-ও আছে।"
+      }
+    }
+  ]
+}

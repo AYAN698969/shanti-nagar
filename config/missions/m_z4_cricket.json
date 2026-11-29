@@ -1,0 +1,84 @@
+{
+  "id": "m_z4_cricket",
+  "kind": "main",
+  "zone": "z4",
+  "chapter": 7,
+  "title": {
+    "en": "Street Cricket",
+    "bn": "গলির ক্রিকেট"
+  },
+  "giver": "npc_rashed",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Talk to Rashed at the cricket ground — he wants a match.",
+        "bn": "ক্রিকেট মাঠে রাশেদের সঙ্গে কথা বলো — সে একটা ম্যাচ খেলতে চায়।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rashed_cricket"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_cricket_pitch",
+      "text": {
+        "en": "Go to the cricket pitch and take your stance.",
+        "bn": "ক্রিকেট পিচে যাও আর দাঁড়াও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "minigame",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Bat — hit the ball when the marker is in the green zone. Four hits in six balls wins.",
+        "bn": "ব্যাট করো — চিহ্নটা সবুজ ঘরে এলে বল মারো। ছয় বলে চারবার লাগলেই জিতবে।"
+      },
+      "optional": false,
+      "game": "cricket_park"
+    },
+    {
+      "id": "s4",
+      "type": "talk",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Tell Rashed how the match went.",
+        "bn": "রাশেদকে বলো ম্যাচ কেমন হলো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rashed_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 120,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

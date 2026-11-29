@@ -1,0 +1,32 @@
+{
+ "id": "dlg_jamal_thanks",
+ "speaker": "npc_jamal",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "Listen to that hum! The generator is alive again — and so is the whole bazaar.",
+    "bn": "এই শব্দটা শোনো! জেনারেটর আবার বেঁচে উঠেছে — আর পুরো বাজারও।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "Every shopkeeper will thank you tonight. Here — your reward, from all of us.",
+    "bn": "আজ রাতে প্রতিটি দোকানদার তোমাকে ধন্যবাদ দেবে। এই নাও — তোমার পুরস্কার, আমাদের সবার পক্ষ থেকে।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "If anything electric ever breaks, you know where to find Jamal.",
+    "bn": "কোনো বৈদ্যুতিক জিনিস কখনো ভাঙলে, জামালকে কোথায় পাবে তা তুমি জানো।"
+   }
+  }
+ ]
+}

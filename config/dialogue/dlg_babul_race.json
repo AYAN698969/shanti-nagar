@@ -1,0 +1,83 @@
+{
+ "id": "dlg_babul_race",
+ "speaker": "npc_babul",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "You look fast! I drive a rickshaw all day — my legs are strong, but my feet are slow.",
+    "bn": "তোমাকে দ্রুত দেখাচ্ছে! আমি সারাদিন রিকশা চালাই — আমার পা শক্ত, কিন্তু আমার পায়ের গতি ধীর।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "How about a race? No running — just walking, like a proper gentleman. First one to the rickshaw stand wins.",
+    "bn": "একটা দৌড় কেমন হয়? দৌড়ানো নয় — শুধু হাঁটা, ভদ্রলোকের মতো। প্রথমে যে রিকশা স্ট্যান্ডে পৌঁছাবে সেই জিতবে।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "The route: from here to the bazaar stalls, then to the pharmacy, then back to my stand. Each part in two minutes.",
+    "bn": "পথটা: এখান থেকে বাজারের স্টল, তারপর ফার্মেসি, তারপর আবার আমার স্ট্যান্ডে। প্রতিটি অংশ দুই মিনিটে।"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "So — are you ready to walk like the wind?",
+    "bn": "তো — তুমি কি বাতাসের মতো হাঁটতে প্রস্তুত?"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "You're on! Let's race.",
+      "bn": "চ্যালেঞ্জ নিলাম! চলো দৌড়াই।"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "Two minutes each? Easy!",
+      "bn": "প্রতিটি দুই মিনিট? সহজ!"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "Ha! Confidence! I like it. Ready… set… walk!",
+    "bn": "হা! আত্মবিশ্বাস! আমার ভালো লাগলো। প্রস্তুত… সাবধান… হাঁটো!"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "Easy, you say? The bazaar is crowded, my friend. We shall see!",
+    "bn": "সহজ, বলছো? বাজার ভিড়ে ভরা, বন্ধু। দেখা যাবে!"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "Go! I will be right behind you — and I walk faster than you think.",
+    "bn": "যাও! আমি তোমার ঠিক পেছনে থাকবো — আর আমি তোমার ধারণার চেয়ে দ্রুত হাঁটি।"
+   }
+  }
+ ]
+}

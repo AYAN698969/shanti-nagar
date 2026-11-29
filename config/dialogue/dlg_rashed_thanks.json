@@ -1,0 +1,32 @@
+{
+  "id": "dlg_rashed_thanks",
+  "speaker": "npc_rashed",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Well played! That timing — that is real cricket. The park is proud of you today.",
+        "bn": "দারুণ খেলেছ! সেই সময়জ্ঞান — এটাই আসল ক্রিকেট। পার্ক আজ তোমার জন্য গর্বিত।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Keep practising and you will be opening the batting for us by the next match. I have already told the kids.",
+        "bn": "অনুশীলন চালিয়ে যাও আর পরের ম্যাচে তুমি আমাদের ওপেনিং ব্যাটসম্যান হবে। আমি ইতিমধ্যে বাচ্চাদের বলে দিয়েছি।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "The ground is yours whenever you want it. Come back any morning — the nets and I will be waiting.",
+        "bn": "মাঠ তোমার যখনই চাও। যেকোনো সকালে ফিরে এসো — নেট আর আমি অপেক্ষা করব।"
+      }
+    }
+  ]
+}

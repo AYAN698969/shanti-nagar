@@ -1,0 +1,93 @@
+{
+  "id": "m_z4_photo_birds",
+  "kind": "side",
+  "zone": "z4",
+  "chapter": null,
+  "title": {
+    "en": "Birds of the Park",
+    "bn": "পার্কের পাখি"
+  },
+  "giver": "npc_rina",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_rina",
+      "text": {
+        "en": "Talk to Rina — she wants photos of three park birds.",
+        "bn": "রিনার সঙ্গে কথা বলো — সে পার্কের তিনটি পাখির ছবি চায়।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rina_birds"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "photograph",
+      "target": "loc_bird_1",
+      "text": {
+        "en": "Photograph the bird on the big tree by the north path.",
+        "bn": "উত্তর পথের পাশের বড় গাছের পাখিটার ছবি তোলো।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "photograph",
+      "target": "loc_bird_2",
+      "text": {
+        "en": "Photograph the bird near the park benches.",
+        "bn": "পার্কের বেঞ্চের কাছের পাখিটার ছবি তোলো।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s4",
+      "type": "photograph",
+      "target": "loc_bird_3",
+      "text": {
+        "en": "Photograph the bird on the tall tree at the far end of the park.",
+        "bn": "পার্কের শেষ প্রান্তের উঁচু গাছের পাখিটার ছবি তোলো।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_rina",
+      "text": {
+        "en": "Show the bird photos to Rina.",
+        "bn": "পাখির ছবিগুলো রিনাকে দেখাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rina_birds_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 100,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

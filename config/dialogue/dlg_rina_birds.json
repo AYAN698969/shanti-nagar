@@ -1,0 +1,92 @@
+{
+  "id": "dlg_rina_birds",
+  "speaker": "npc_rina",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Oh, good — you are here! The park is full of birds this morning, and my photo collection is missing every single one of them.",
+        "bn": "ওহ, ভালো — তুমি এসেছ! আজ সকালে পার্ক পাখিতে ভরা, আর আমার ছবির সংগ্রহে তাদের একটাও নেই।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Three birds I want: one on the big tree by the north path, one near the benches, and one on the tall tree at the far end of the park.",
+        "bn": "তিনটি পাখি চাই: উত্তর পথের পাশের বড় গাছে একটা, বেঞ্চের কাছে একটা, আর পার্কের শেষ প্রান্তের উঁচু গাছে একটা।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Photograph them the way you photographed the bazaar stalls — get close, keep the bird in the middle of your view, and take the shot.",
+        "bn": "বাজারের স্টলের ছবি যেভাবে তুলেছিলে সেভাবে তোলো — কাছে যাও, পাখিটাকে তোমার দৃষ্টির মাঝখানে রাখো, আর ছবি তোলো।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Birds are shy — walk slowly, do not run at them, or they will fly off before you even lift the camera.",
+        "bn": "পাখিরা লাজুক — আস্তে হাঁটো, তাদের দিকে দৌড়িও না, নইলে ক্যামেরা তোলার আগেই উড়ে যাবে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Will you photograph the three birds?",
+        "bn": "তুমি কি তিনটি পাখির ছবি তুলবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Three birds, three photos — on it!",
+            "bn": "তিনটি পাখি, তিনটি ছবি — যাচ্ছি!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "What if they fly away?",
+            "bn": "যদি তারা উড়ে যায়?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Wonderful! Start at the north path tree, then the benches, then the far tree. Come back and show me all three!",
+        "bn": "দারুণ! উত্তর পথের গাছ থেকে শুরু করো, তারপর বেঞ্চ, তারপর দূরের গাছ। ফিরে এসে তিনটি দেখাও!"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Then wait a little — they always come back to the same branch. Patience is the whole secret of bird photos.",
+        "bn": "তাহলে একটু অপেক্ষা করো — তারা সবসময় একই ডালে ফিরে আসে। ধৈর্যই পাখির ছবির পুরো রহস্য।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Three birds, three photos — the big tree, the benches, the far tree. My collection is waiting!",
+        "bn": "তিনটি পাখি, তিনটি ছবি — বড় গাছ, বেঞ্চ, দূরের গাছ। আমার সংগ্রহ অপেক্ষা করছে!"
+      }
+    }
+  ]
+}

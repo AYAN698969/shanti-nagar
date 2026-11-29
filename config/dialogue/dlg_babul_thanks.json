@@ -1,0 +1,32 @@
+{
+ "id": "dlg_babul_thanks",
+ "speaker": "npc_babul",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "You beat me! Fair and square — you walk like the wind.",
+    "bn": "তুমি আমাকে হারিয়ে দিলে! ন্যায্যভাবে — তুমি বাতাসের মতো হাঁটো।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "Here is your prize. Next time, I want a rematch — and I will win.",
+    "bn": "এই নাও তোমার পুরস্কার। পরের বার, আমি আবার চাই — আর আমি জিতবো।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_babul",
+   "text": {
+    "en": "Need a ride anywhere? My rickshaw is always ready for a fast walker like you.",
+    "bn": "কোথাও যেতে চাইলে? আমার রিকশা তোমার মতো দ্রুত হাঁটা মানুষের জন্য সবসময় প্রস্তুত।"
+   }
+  }
+ ]
+}

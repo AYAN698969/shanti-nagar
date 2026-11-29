@@ -1,0 +1,92 @@
+{
+  "id": "dlg_rashed_practice",
+  "speaker": "npc_rashed",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Back for more practice? Good — a batsman is made in practice, not in matches.",
+        "bn": "আরও অনুশীলনের জন্য ফিরে এলে? ভালো — একজন ব্যাটসম্যান তৈরি হয় অনুশীলনে, ম্যাচে নয়।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Three balls this time. Watch the marker, wait for the green, and hit it clean. Two hits and the session is yours.",
+        "bn": "এবার তিনটি বল। চিহ্নটা দেখো, সবুজের জন্য অপেক্ষা করো, আর পরিষ্কারভাবে মারো। দুবার লাগলেই এই অনুশীলন তোমার।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Keep your eye on the ball, your feet still, and your swing smooth. Power comes from timing, not from muscle.",
+        "bn": "বলের দিকে চোখ রাখো, পা স্থির রাখো, আর ব্যাট চালাও মসৃণভাবে। শক্তি আসে সময় থেকে, পেশি থেকে নয়।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Arif practises here every evening. Beat his record and he will never let you hear the end of it — in a good way.",
+        "bn": "আরিফ প্রতি সন্ধ্যায় এখানে অনুশীলন করে। তার রেকর্ড ভেঙে দাও আর সে কখনো তোমাকে এটা ভুলতে দেবে না — ভালো অর্থে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Ready for three balls?",
+        "bn": "তিনটি বলের জন্য প্রস্তুত?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Ready — bowl!",
+            "bn": "প্রস্তুত — বল করো!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "Any tips before I start?",
+            "bn": "শুরু করার আগে কোনো পরামর্শ?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Good! Take your stance. Remember — green means go.",
+        "bn": "ভালো! দাঁড়াও। মনে রেখো — সবুজ মানেই মারো।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Breathe out as the ball comes. A calm batsman hits clean — a nervous one swings at air.",
+        "bn": "বল আসার সময় শ্বাস ছাড়ো। শান্ত ব্যাটসম্যান পরিষ্কার মারে — নার্ভাস ব্যাটসম্যান বাতাসে ব্যাট চালায়।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "To the pitch, then. Three balls, two hits. Show me your timing!",
+        "bn": "তাহলে পিচে। তিনটি বল, দুবার লাগাতে হবে। তোমার সময়জ্ঞান দেখাও!"
+      }
+    }
+  ]
+}

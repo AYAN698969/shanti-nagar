@@ -1,0 +1,42 @@
+[
+  {
+    "id": "npc_nusrat",
+    "name": {
+      "en": "Nusrat",
+      "bn": "নুসরাত"
+    },
+    "age": 30,
+    "role": "School teacher",
+    "look": {
+      "base": "woman",
+      "skin": 3,
+      "shirt": "green",
+      "hair": "long_black"
+    },
+    "home": "z4",
+    "homeLocation": "loc_school",
+    "placements": {
+      "morning": {
+        "location": "loc_school"
+      },
+      "afternoon": {
+        "location": "loc_school"
+      },
+      "evening": {
+        "location": "loc_school"
+      },
+      "night": {
+        "location": "loc_school"
+      }
+    },
+    "dialogues": [
+      "dlg_nusrat_smalltalk",
+      "dlg_nusrat_fair",
+      "dlg_nusrat_thanks"
+    ],
+    "givesMissions": [
+      "m_z4_science_fair"
+    ],
+    "relationships": []
+  }
+]

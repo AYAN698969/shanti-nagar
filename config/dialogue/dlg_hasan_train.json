@@ -1,0 +1,68 @@
+{
+  "id": "dlg_hasan_train",
+  "speaker": "npc_hasan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "You came! Every evening I stand here on platform 1 and wait for the train — it is my favourite hour of the day.",
+        "bn": "তুমি এসেছ! প্রতিদিন সন্ধ্যায় আমি ১ নম্বর প্ল্যাটফর্মে দাঁড়িয়ে ট্রেনের জন্য অপেক্ষা করি — এটা আমার দিনের প্রিয় সময়।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Listen — the whistle first, far away, then the rumble, then the lights. The whole station holds its breath.",
+        "bn": "শোনো — প্রথমে হুইসেল, অনেক দূর থেকে, তারপর গর্জন, তারপর আলো। পুরো স্টেশন নিঃশ্বাস বন্ধ করে রাখে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Your uncle used to stand right here beside me. He said the evening train carries everyone’s hopes home.",
+        "bn": "তোমার চাচা ঠিক এখানে আমার পাশে দাঁড়াতেন। তিনি বলতেন সন্ধ্যার ট্রেন সবার আশা বাড়ি নিয়ে যায়।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "I want a photo of it — the train, the evening light, the platform. Something to keep for the days when the train is late.",
+        "bn": "আমি এর একটা ছবি চাই — ট্রেন, সন্ধ্যার আলো, প্ল্যাটফর্ম। ট্রেন দেরি হলে যেসব দিন আসে, সেসব দিনের জন্য রাখার মতো কিছু।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Stand on the platform edge, wait for the light to turn gold, and take the photo when the train is right in front of you.",
+        "bn": "প্ল্যাটফর্মের কিনারায় দাঁড়াও, আলো সোনালি হওয়ার জন্য অপেক্ষা করো, আর ট্রেন ঠিক তোমার সামনে এলে ছবি তোলো।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Careful, though — stay behind the yellow line. A photo is not worth a twisted ankle. Or worse.",
+        "bn": "সাবধান, অবশ্য — হলুদ লাইনের পেছনে থেকো। ছবির জন্য মোচড়ানো গোড়ালি মোটেও ভালো নয়। বা তার চেয়ে খারাপ কিছু।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Go on — the sun is already going down, and the train will be here any minute now.",
+        "bn": "যাও — সূর্য ইতিমধ্যে ডুবছে, আর ট্রেন যেকোনো মিনিটে এখানে আসবে।"
+      }
+    }
+  ]
+}

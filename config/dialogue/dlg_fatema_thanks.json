@@ -1,0 +1,32 @@
+{
+ "id": "dlg_fatema_thanks",
+ "speaker": "npc_fatema",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "Well bargained! You have a trader's heart, young neighbour.",
+    "bn": "ভালো দরদাম করেছ! তোমার মধ্যে একজন ব্যবসায়ীর মন আছে, ছোট প্রতিবেশী।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "Here is your reward. Come back when you need a sari — or a lesson in bargaining.",
+    "bn": "এই নাও তোমার পুরস্কার। শাড়ি দরকার হলে আবার এসো — অথবা দরদামের পাঠ নিতে।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "And remember — a fair price makes both sides smile.",
+    "bn": "আর মনে রেখো — ন্যায্য দামে দুই পক্ষই হাসে।"
+   }
+  }
+ ]
+}

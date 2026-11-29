@@ -1,0 +1,32 @@
+{
+ "id": "dlg_shirin_thanks",
+ "speaker": "npc_shirin",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Salma told me the medicine reached Karim. You did a good deed today.",
+    "bn": "সালমা আমাকে বলেছে ওষুধ করিমের কাছে পৌঁছেছে। আজ তুমি একটা ভালো কাজ করেছো।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Here is your reward. A pharmacy never forgets a helpful neighbour.",
+    "bn": "এই নাও তোমার পুরস্কার। একটা ফার্মেসি কখনো সাহায্যকারী প্রতিবেশীকে ভোলে না।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "If anyone ever needs medicine in a hurry, send them to Shirin.",
+    "bn": "কারো কখনো তাড়াতাড়ি ওষুধ দরকার হলে, তাদের শিরিনের কাছে পাঠিও।"
+   }
+  }
+ ]
+}

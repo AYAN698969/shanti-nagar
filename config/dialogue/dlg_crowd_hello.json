@@ -1,0 +1,1 @@
+{"id":"dlg_crowd_hello","nodes":[{"id":"n1","next":"n2","speaker":"npc_crowd_1","text":{"bn":"সুপ্রভাত! শান্তি নগরে স্বাগতম।","en":"Good morning! Welcome to Shanti Nagar."}},{"id":"n2","speaker":"npc_crowd_1","text":{"bn":"বাজারে যাচ্ছি, পরে কথা হবে।","en":"I am off to the market — we will talk later."}}],"speaker":"npc_crowd_1"}

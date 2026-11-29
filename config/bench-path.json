@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "durationSeconds": 90,
+ "waypoints": [
+  {
+   "x": -375,
+   "z": -365,
+   "yaw": 0,
+   "timeBlock": "morning",
+   "label": "Z1 tower front"
+  },
+  {
+   "x": -366,
+   "z": -368,
+   "yaw": 90,
+   "timeBlock": "morning",
+   "label": "Z1 tea stall"
+  },
+  {
+   "x": -270,
+   "z": -270,
+   "yaw": 270,
+   "timeBlock": "morning",
+   "label": "Z1 grocery"
+  },
+  {
+   "x": 20,
+   "z": -400,
+   "yaw": 90,
+   "timeBlock": "afternoon",
+   "label": "Z2 bazaar stalls"
+  },
+  {
+   "x": -100,
+   "z": -270,
+   "yaw": 180,
+   "timeBlock": "afternoon",
+   "label": "Z2 rickshaw stand"
+  },
+  {
+   "x": -180,
+   "z": -180,
+   "yaw": 0,
+   "timeBlock": "evening",
+   "label": "Main road crossroads"
+  },
+  {
+   "x": -375,
+   "z": -365,
+   "yaw": 0,
+   "timeBlock": "evening",
+   "label": "Z1 tower front, evening"
+  }
+ ]
+}

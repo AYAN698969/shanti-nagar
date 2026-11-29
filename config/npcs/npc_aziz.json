@@ -1,0 +1,44 @@
+[
+  {
+    "id": "npc_aziz",
+    "name": {
+      "en": "Aziz",
+      "bn": "আজিজ"
+    },
+    "age": 58,
+    "role": "Station master",
+    "look": {
+      "base": "man",
+      "skin": 2,
+      "shirt": "#1f4d6b",
+      "hair": "grey_hair"
+    },
+    "home": "z5",
+    "homeLocation": "loc_booking_hall",
+    "placements": {
+      "morning": {
+        "location": "loc_booking_hall"
+      },
+      "afternoon": {
+        "location": "loc_booking_hall"
+      },
+      "evening": {
+        "location": "loc_booking_hall"
+      },
+      "night": {
+        "location": "loc_station"
+      }
+    },
+    "dialogues": [
+      "dlg_aziz_smalltalk",
+      "dlg_aziz_queue",
+      "dlg_aziz_luggage",
+      "dlg_aziz_thanks"
+    ],
+    "givesMissions": [
+      "m_z5_ticket_queue",
+      "m_z5_lost_luggage"
+    ],
+    "relationships": []
+  }
+]

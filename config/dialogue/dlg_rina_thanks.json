@@ -1,0 +1,32 @@
+{
+ "id": "dlg_rina_thanks",
+ "speaker": "npc_rina",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "All three stalls are open on time today — because of you!",
+    "bn": "আজ তিনটি স্টলই সময়মতো খুলেছে — তোমার জন্য!"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "The owners send their thanks, and here is your pay for the morning's work.",
+    "bn": "মালিকরা তাদের ধন্যবাদ পাঠিয়েছে, আর এই নাও সকালের কাজের মজুরি।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "Come any morning — there is always work for willing hands in this bazaar.",
+    "bn": "যেকোনো সকালে এসো — এই বাজারে ইচ্ছুক হাতের জন্য সবসময় কাজ আছে।"
+   }
+  }
+ ]
+}

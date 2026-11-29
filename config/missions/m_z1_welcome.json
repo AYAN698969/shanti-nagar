@@ -1,0 +1,97 @@
+{
+  "id": "m_z1_welcome",
+  "kind": "main",
+  "zone": "z1",
+  "chapter": 1,
+  "title": {
+    "en": "Welcome Home",
+    "bn": "স্বাগতম"
+  },
+  "giver": "npc_rahim",
+  "requires": {
+    "missions": [],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "goto",
+      "target": "loc_tower_door",
+      "radius": 4,
+      "text": {
+        "en": "Go to the tower door.",
+        "bn": "টাওয়ারের দরজার কাছে যাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s2",
+      "type": "talk",
+      "target": "npc_rahim",
+      "text": {
+        "en": "Talk to Rahim the guard.",
+        "bn": "গার্ড রহিমের সঙ্গে কথা বলো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rahim_welcome"
+        },
+        {
+          "setFlag": "met_rahim"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "goto",
+      "target": "loc_lift",
+      "radius": 3,
+      "text": {
+        "en": "Go to the lift inside the tower.",
+        "bn": "টাওয়ারের ভেতরে লিফটের কাছে যাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s4",
+      "type": "talk",
+      "target": "npc_rahim",
+      "text": {
+        "en": "Talk to Rahim again — he has your flat keys.",
+        "bn": "আবার রহিমের সঙ্গে কথা বলো — তোমার ফ্ল্যাটের চাবি তার কাছে আছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rahim_keys"
+        },
+        {
+          "giveItem": "item_flat_keys"
+        },
+        {
+          "setFlag": "has_keys"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 0,
+    "items": [
+      "item_flat_keys"
+    ],
+    "flags": [
+      "met_rahim",
+      "has_keys"
+    ],
+    "unlock": []
+  }
+}

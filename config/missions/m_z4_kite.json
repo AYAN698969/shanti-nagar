@@ -1,0 +1,99 @@
+{
+  "id": "m_z4_kite",
+  "kind": "side",
+  "zone": "z4",
+  "chapter": null,
+  "title": {
+    "en": "The Kite on the Roof",
+    "bn": "ছাদে আটকা ঘুড়ি"
+  },
+  "giver": "npc_arif",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_arif",
+      "text": {
+        "en": "Talk to Arif — his kite is stuck on the school roof.",
+        "bn": "আরিফের সঙ্গে কথা বলো — তার ঘুড়ি স্কুলের ছাদে আটকে গেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_arif_kite"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "use",
+      "target": "loc_school",
+      "text": {
+        "en": "Use the long bamboo pole by the school door to hook the kite down.",
+        "bn": "স্কুলের দরজার পাশের লম্বা বাঁশ দিয়ে ঘুড়িটা নামাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "collect",
+      "target": "item_kite",
+      "text": {
+        "en": "Pick up the kite where it fell.",
+        "bn": "ঘুড়িটা যেখানে পড়েছে সেখান থেকে তুলে নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_kite"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "deliver",
+      "target": "npc_arif",
+      "text": {
+        "en": "Return the kite to Arif.",
+        "bn": "ঘুড়িটা আরিফকে ফিরিয়ে দাও।"
+      },
+      "optional": false,
+      "item": "item_kite"
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_arif",
+      "text": {
+        "en": "Tell Arif his kite is safe.",
+        "bn": "আরিফকে বলো তার ঘুড়ি নিরাপদে আছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_arif_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 60,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

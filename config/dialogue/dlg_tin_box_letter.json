@@ -1,0 +1,59 @@
+{
+  "id": "dlg_tin_box_letter",
+  "speaker": "uncle",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "uncle",
+      "text": {
+        "en": "My dear child, if you are reading this, then flat 7B is yours now.",
+        "bn": "প্রিয় আমার, তুমি যদি এই চিঠি পড়ছ, তবে ৭বি ফ্ল্যাট এখন তোমার।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "uncle",
+      "text": {
+        "en": "Inside this box is a list of twelve neighbours. Each one of them once helped me.",
+        "bn": "এই বাক্সের ভেতরে বারোজন প্রতিবেশীর একটা তালিকা আছে। তারা প্রত্যেকে একসময় আমাকে সাহায্য করেছিল।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "uncle",
+      "text": {
+        "en": "I wrote beside each name what I still owe them — a small thing, a kind word, a favour returned.",
+        "bn": "প্রত্যেকের নামের পাশে লিখেছি আমার এখনো কী দেওয়ার আছে — ছোট্ট একটা জিনিস, একটা ভালো কথা, একটা উপকার ফিরিয়ে দেওয়া।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "uncle",
+      "text": {
+        "en": "Go to them, one by one. Return what is theirs. You will learn who they are — and who I was.",
+        "bn": "একজন একজন করে তাদের কাছে যাও। তাদের পাওনা ফিরিয়ে দাও। তুমি জানতে পারবে তারা কারা — আর আমি কে ছিলাম।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "uncle",
+      "text": {
+        "en": "Do not hurry. A neighbourhood is not built in a day. It is built one cup of tea at a time.",
+        "bn": "তাড়াহুড়ো কোরো না। একটা মহল্লা একদিনে গড়ে ওঠে না। এটা গড়ে ওঠে এক কাপ চা এক কাপ চা করে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "uncle",
+      "text": {
+        "en": "With all my love, your uncle.",
+        "bn": "অনেক ভালোবাসা সহ, তোমার চাচা।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#1a2b1e">
+<link rel="icon" href="data:,">
+<title>SHANTI NAGAR</title>
+<style>
+  /* P8: Noto Sans Bengali, bundled locally (OFL) so in-world signs
+     shape correctly even on devices without a Bengali system font
+     (GDD risk 11). The canvas sign textures use this family. */
+  @font-face {
+    font-family: 'Noto Sans Bengali';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url(assets/fonts/NotoSansBengali-bengali.woff2) format('woff2');
+    unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1;
+  }
+  @font-face {
+    font-family: 'Noto Sans Bengali';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url(assets/fonts/NotoSansBengali-latin.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'Noto Sans Bengali';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url(assets/fonts/NotoSansBengali-latin-ext.woff2) format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #101418;
+    font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans Bengali", sans-serif; color: #fff;
+    touch-action: none; -webkit-user-select: none; user-select: none;
+    overscroll-behavior: none; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #look-area { position: fixed; top: 0; right: 0; width: 55%; height: 100%; touch-action: none; z-index: 2; }
+  #stick-zone { position: fixed; top: 0; left: 0; width: 45%; height: 100%; touch-action: none; z-index: 2; pointer-events: auto; }
+  .hidden { display: none !important; }
+
+  /* ---------- HUD ---------- */
+  #hud { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
+  #crosshair { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px;
+    transform: translate(-50%, -50%); border: 2px solid #ffffffcc; border-radius: 50%; }
+  #objective { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 10px); left: 50%;
+    transform: translateX(-50%); background: #00000099; padding: 6px 14px; border-radius: 20px;
+    font-size: 14px; white-space: nowrap; max-width: 70vw; overflow: hidden; text-overflow: ellipsis; }
+  #taka { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 52px); left: 50%;
+    transform: translateX(-50%); background: #0a5c2e; padding: 4px 12px; border-radius: 16px;
+    font-size: 15px; font-weight: 700; }
+  #time-block { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 10px);
+    right: calc(env(safe-area-inset-right, 0px) + 76px); background: #00000099;
+    padding: 6px 10px; border-radius: 16px; font-size: 14px; }
+  #prompt { position: absolute; left: 50%; top: 58%; transform: translateX(-50%);
+    background: #000000aa; padding: 6px 12px; border-radius: 14px; font-size: 14px; }
+  #minimap { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 10px);
+    left: calc(env(safe-area-inset-left, 0px) + 10px); width: 120px; height: 120px;
+    border-radius: 50%; border: 3px solid #ffffff88; background: #20262b; }
+  .hud-btn { pointer-events: auto; position: absolute; min-width: 56px; min-height: 56px;
+    border: none; border-radius: 12px; background: #00000099; color: #fff;
+    font-size: 15px; font-weight: 600; padding: 10px 14px; touch-action: none; }
+  .hud-btn:active, .hud-btn.active { background: #2e7d32; }
+  #btn-menu { top: calc(env(safe-area-inset-top, 0px) + 10px);
+    right: calc(env(safe-area-inset-right, 0px) + 10px); font-size: 20px; }
+  #btn-interact { bottom: calc(env(safe-area-inset-bottom, 0px) + 24px);
+    right: calc(env(safe-area-inset-right, 0px) + 24px); width: 72px; height: 72px;
+    border-radius: 50%; background: #2e7d32; font-size: 16px; }
+  #btn-sprint { bottom: calc(env(safe-area-inset-bottom, 0px) + 110px);
+    right: calc(env(safe-area-inset-right, 0px) + 40px); width: 60px; height: 60px;
+    border-radius: 50%; font-size: 13px; }
+  #btn-camera { bottom: calc(env(safe-area-inset-bottom, 0px) + 186px);
+    right: calc(env(safe-area-inset-right, 0px) + 40px); width: 60px; height: 60px;
+    border-radius: 50%; font-size: 20px; }
+  #toast { position: absolute; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 170px);
+    transform: translateX(-50%); background: #000000cc; padding: 8px 16px; border-radius: 18px;
+    font-size: 14px; white-space: nowrap; max-width: 90vw; overflow: hidden; text-overflow: ellipsis; }
+  #btn-photo { position: fixed; z-index: 8; bottom: calc(env(safe-area-inset-bottom, 0px) + 24px);
+    right: calc(env(safe-area-inset-right, 0px) + 24px); width: 72px; height: 72px;
+    border-radius: 50%; border: 3px solid #fff; background: #2e7d32; color: #fff; font-size: 28px; touch-action: none; }
+
+  /* ---------- Lift panel ---------- */
+  #lift-panel { position: fixed; z-index: 18; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    background: #1a2b1e; border: 2px solid #2e7d32; border-radius: 16px; padding: 18px;
+    display: flex; flex-direction: column; gap: 10px; min-width: 240px; text-align: center; }
+  #lift-panel h3 { font-size: 18px; }
+  #lift-panel button { min-height: 56px; font-size: 17px; font-weight: 700; border: none;
+    border-radius: 12px; background: #2e7d32; color: #fff; touch-action: none; }
+  #lift-panel #lift-close { background: #455a64; }
+
+  /* ---------- Finale screen ---------- */
+  #finale-screen { position: fixed; z-index: 20; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: min(92vw, 560px); max-height: 88vh; overflow-y: auto;
+    background: #1a2b1e; border: 2px solid #d8b53a; border-radius: 16px; padding: 20px;
+    display: flex; flex-direction: column; gap: 12px; text-align: center; }
+  #finale-screen h1 { font-size: 22px; color: #ffe082; }
+  #finale-screen .finale-sub { font-size: 15px; color: #a5d6a7; }
+  #finale-screen p { font-size: 15px; line-height: 1.6; }
+  #finale-screen .finale-thanks { font-size: 17px; font-weight: 700; color: #ffe082; }
+  #finale-screen button { min-height: 56px; font-size: 17px; font-weight: 700; border: none;
+    border-radius: 12px; background: #2e7d32; color: #fff; touch-action: none; }
+
+  /* ---------- Dialogue box ---------- */
+  #dialogue-box { position: fixed; z-index: 16; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+    transform: translateX(-50%); width: min(92vw, 620px); background: #101418ee; border: 2px solid #2e7d32;
+    border-radius: 16px; padding: 14px; display: flex; gap: 12px; align-items: flex-start; }
+  #bargain-box { position: fixed; z-index: 16; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+    transform: translateX(-50%); width: min(92vw, 620px); background: #101418ee; border: 2px solid #b03a2e;
+    border-radius: 16px; padding: 14px; display: flex; gap: 12px; align-items: flex-start; }
+  #fishing-box { position: fixed; z-index: 16; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+    transform: translateX(-50%); width: min(92vw, 620px); background: #101418ee; border: 2px solid #2a6f6f;
+    border-radius: 16px; padding: 14px; display: flex; gap: 12px; align-items: flex-start; }
+  .dlg-badge { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 50%; background: #1F6F3B;
+    color: #fff; font-size: 22px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+  .dlg-body { flex: 1; min-width: 0; }
+  .dlg-name { font-weight: 700; font-size: 15px; color: #a5d6a7; margin-bottom: 4px; }
+  .dlg-text { font-size: 16px; line-height: 1.5; }
+  .dlg-choices { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+  .dlg-choice { min-height: 56px; text-align: left; padding: 10px 14px; font-size: 15px;
+    border: none; border-radius: 10px; background: #2e7d32; color: #fff; touch-action: none; }
+  .dlg-choice:active { background: #43a047; }
+  .dlg-close { flex: 0 0 36px; width: 36px; height: 36px; border: none; border-radius: 50%;
+    background: #455a64; color: #fff; font-size: 16px; }
+
+  /* ---------- Phone menu ---------- */
+  #phone-menu { position: fixed; inset: 0; z-index: 17; background: #000000b3; display: flex;
+    align-items: center; justify-content: center; }
+  .phone-panel { width: min(94vw, 640px); max-height: 92vh; background: #1a2b1e; border-radius: 18px;
+    padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+  .phone-tabs { display: flex; gap: 6px; }
+  .phone-tab { flex: 1; min-height: 56px; border: none; border-radius: 10px; background: #263238;
+    color: #fff; font-size: 14px; font-weight: 600; touch-action: none; }
+  .phone-tab.active { background: #2e7d32; }
+  .phone-body { overflow-y: auto; max-height: 62vh; font-size: 15px; line-height: 1.5; }
+  .phone-body canvas { width: 100%; height: auto; border-radius: 10px; }
+  .phone-footer { display: flex; gap: 8px; }
+  .phone-btn { flex: 1; min-height: 56px; border: none; border-radius: 10px; background: #2e7d32;
+    color: #fff; font-size: 15px; font-weight: 600; padding: 8px 12px; touch-action: none; }
+  .phone-btn:disabled { background: #455a64; }
+  .journal-entry { border: 1px solid #455a64; border-radius: 10px; padding: 10px; margin-bottom: 8px; }
+  .journal-entry.done { opacity: 0.6; }
+  .journal-title { font-weight: 700; }
+  .journal-kind { font-size: 12px; background: #455a64; border-radius: 8px; padding: 2px 8px; }
+  .journal-step { margin-top: 6px; }
+  .journal-hint { margin-top: 6px; color: #ffe082; }
+  .journal-state { margin-top: 4px; font-size: 12px; color: #90a4ae; }
+  .save-slot { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+  .save-slot span { flex: 1; }
+  .save-actions { display: flex; gap: 8px; margin-top: 8px; }
+  .setting-row { display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    padding: 10px 4px; border-bottom: 1px solid #263238; }
+  .setting-row .phone-btn { flex: 0 0 auto; min-width: 110px; }
+  .setting-row select { min-height: 48px; background: #263238; color: #fff; border: none; border-radius: 10px; padding: 8px; }
+
+  body.large-text { font-size: 18px; }
+  body.large-text .dlg-text { font-size: 19px; }
+  body.large-text #objective { font-size: 17px; }
+
+  /* ---------- Joystick ---------- */
+  #stick { pointer-events: none; position: absolute; left: calc(env(safe-area-inset-left, 0px) + 28px);
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 28px); width: 128px; height: 128px;
+    border-radius: 50%; background: #ffffff22; border: 2px solid #ffffff55; touch-action: none; }
+  #knob { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px;
+    transform: translate(-50%, -50%); border-radius: 50%; background: #ffffff88; }
+
+  /* ---------- Start screen / loading / fade ---------- */
+  #start-screen, #loading { position: fixed; inset: 0; z-index: 20; display: flex;
+    flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+    background: linear-gradient(160deg, #1a2b1e, #101418); text-align: center; padding: 20px; }
+  #start-screen h1 { font-size: 42px; letter-spacing: 4px; }
+  #start-screen p { font-size: 15px; color: #cfd8dc; max-width: 520px; line-height: 1.5; }
+  #btn-start { min-width: 200px; min-height: 56px; font-size: 20px; font-weight: 700;
+    border: none; border-radius: 14px; background: #2e7d32; color: #fff; }
+  #loading { z-index: 30; font-size: 18px; }
+  #fade { position: fixed; inset: 0; background: #000; opacity: 0; pointer-events: none;
+    transition: opacity 0.4s; z-index: 15; }
+
+  /* ---------- Debug panel ---------- */
+  #debug-panel { position: fixed; z-index: 25; top: calc(env(safe-area-inset-top, 0px) + 140px);
+    left: calc(env(safe-area-inset-left, 0px) + 10px); width: 320px; max-height: 60vh; overflow-y: auto; background: #000000d9;
+    border: 1px solid #555; border-radius: 10px; padding: 10px; font-size: 12px; }
+  #debug-panel h2 { font-size: 14px; margin-bottom: 6px; }
+  #debug-panel pre { white-space: pre-wrap; font-size: 11px; margin: 8px 0; }
+  #debug-panel button { display: block; width: 100%; margin: 2px 0; padding: 6px;
+    background: #263238; color: #fff; border: 1px solid #455a64; border-radius: 6px;
+    font-size: 12px; text-align: left; }
+  #debug-panel label { display: block; margin: 6px 0; }
+  #debug-panel select { width: 100%; padding: 6px; background: #263238; color: #fff; }
+  #btn-debug { position: fixed; z-index: 26; bottom: calc(env(safe-area-inset-bottom, 0px) + 8px);
+    left: 50%; transform: translateX(-50%); min-height: 40px; padding: 8px 16px;
+    background: #00000099; color: #fff; border: 1px solid #777; border-radius: 10px; }
+
+  /* ---------- Bench panel ---------- */
+  #bench-panel { position: fixed; z-index: 25; right: calc(env(safe-area-inset-right, 0px) + 10px);
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 10px); width: 340px; max-height: 80vh;
+    overflow-y: auto; background: #000000d9; border: 1px solid #555; border-radius: 10px;
+    padding: 12px; font-size: 13px; }
+  #bench-panel pre { white-space: pre-wrap; font-size: 12px; margin: 8px 0; }
+  #bench-panel button { margin: 4px 4px 0 0; padding: 10px 14px; min-height: 48px;
+    background: #2e7d32; color: #fff; border: none; border-radius: 8px; font-size: 14px; }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/addons/"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="look-area"></div>
+
+<div id="hud" class="hidden">
+  <div id="crosshair"></div>
+  <div id="objective">P0 grey-box spike</div>
+  <div id="taka">৳0</div>
+  <div id="time-block">🌅 Morning</div>
+  <div id="prompt"></div>
+  <canvas id="minimap" width="240" height="240"></canvas>
+  <button id="btn-menu" class="hud-btn" aria-label="Phone menu">☰</button>
+  <button id="btn-interact" class="hud-btn" aria-label="Interact">Talk</button>
+  <button id="btn-sprint" class="hud-btn" aria-label="Sprint">Run</button>
+  <button id="btn-camera" class="hud-btn" aria-label="Camera">🎥</button>
+  <div id="toast" class="hidden"></div>
+  <div id="stick-zone"></div>
+  <div id="stick"><div id="knob"></div></div>
+</div>
+<button id="btn-photo" class="hidden" aria-label="Take photo">📷</button>
+
+<div id="lift-panel" class="hidden">
+  <h3 id="lift-title">Lift — choose a floor</h3>
+  <button data-floor="0">Ground Floor</button>
+  <button data-floor="7">Floor 7 — Flat 7B</button>
+  <button id="lift-close">Close</button>
+</div>
+
+<div id="finale-screen" class="hidden">
+  <h1>The Old Town Gathering</h1>
+  <p class="finale-sub">পুরনো শহরের মিলন — Chapter 8 complete</p>
+  <p>One evening, in the old courtyard, all twelve neighbours came together — and the
+  whole story of the uncle's list finally made sense. He never wanted thanks.
+  He only wanted his neighbours to know each other.</p>
+  <p>The twelve neighbours: Rahim, Karim, Salma, Mina, Rina, Tanvir, Nasrin, Hasan,
+  Mithu, Jamal, Fatema, Babul — and Dadi and Sakib, who keep the courtyard warm.</p>
+  <p class="finale-thanks">Thank you for playing SHANTI NAGAR.<br>শান্তি নগর খেলার জন্য ধন্যবাদ।</p>
+  <button id="finale-close">Keep exploring</button>
+</div>
+
+<div id="start-screen">
+  <h1>SHANTI NAGAR</h1>
+  <p>A story game in a Dhaka-inspired district. P1 Zone 1 — the tower, the tea stall and the grocery are open.
+  Talk to the guard to begin. Best in landscape on your phone. Quality: auto (Low / Medium / High).</p>
+  <button id="btn-start">Tap to Start</button>
+  <h2>How to play</h2>
+  <p>Left stick — walk. Drag the right side — look around. Talk button — talk, open doors, ride the lift.
+  Menu button — map, journal, items, save, settings. Camera button — first / third / second person.</p>
+</div>
+
+<div id="loading">Loading SHANTI NAGAR…</div>
+<div id="fade"></div>
+
+<div id="debug-panel" class="hidden">
+  <h2>Debug (?debug=1)</h2>
+  <pre id="debug-stats">—</pre>
+  <label>Time block
+    <select id="timeblock-select">
+      <option value="morning">Morning</option>
+      <option value="afternoon">Afternoon</option>
+      <option value="evening">Evening</option>
+      <option value="night">Night</option>
+    </select>
+  </label>
+  <label><input type="checkbox" id="grid-toggle"> Show chunk grid</label>
+  <h2>Teleport</h2>
+  <div id="teleport-list"></div>
+</div>
+<button id="btn-debug" class="hidden">Debug</button>
+
+<div id="bench-panel" class="hidden">
+  <h2>Benchmark (?bench=1)</h2>
+  <pre>Not started.</pre>
+  <button data-copy>Copy results</button>
+  <button data-close>Close</button>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+<script>
+  // Show the Debug button only when ?debug=1 is present.
+  if (new URLSearchParams(location.search).get('debug') === '1') {
+    document.getElementById('btn-debug').classList.remove('hidden');
+  }
+</script>
+</body>
+</html>

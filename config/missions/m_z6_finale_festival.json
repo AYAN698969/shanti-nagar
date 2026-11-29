@@ -1,0 +1,99 @@
+{
+  "id": "m_z6_finale_festival",
+  "kind": "main",
+  "zone": "z6",
+  "chapter": 8,
+  "title": {
+    "en": "The Old Town Gathering",
+    "bn": "পুরনো শহরের মিলন"
+  },
+  "giver": "npc_dadi",
+  "requires": {
+    "missions": [
+      "m_z1_welcome",
+      "m_z1_tin_box",
+      "m_z2_wedding_sweets",
+      "m_z2_generator",
+      "m_z3_ferry_mixup",
+      "m_z3_river_photo",
+      "m_z4_science_fair",
+      "m_z4_cricket",
+      "m_z5_ticket_queue",
+      "m_z5_lost_luggage",
+      "m_z6_finale_box"
+    ],
+    "flags": [],
+    "timeBlocks": [
+      "evening"
+    ]
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_dadi",
+      "text": {
+        "en": "Talk to Dadi in the old courtyard — it is time to bring everyone together.",
+        "bn": "পুরনো উঠোনে দাদির সঙ্গে কথা বলো — সবাইকে একসঙ্গে করার সময় হয়েছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_dadi_festival"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_old_courtyard",
+      "text": {
+        "en": "Go to the middle of the old courtyard for the evening gathering.",
+        "bn": "সন্ধ্যার মিলনের জন্য পুরনো উঠোনের মাঝখানে যাও।"
+      },
+      "optional": false,
+      "radius": 5
+    },
+    {
+      "id": "s3",
+      "type": "wait",
+      "target": null,
+      "text": {
+        "en": "Wait for the neighbours to gather in the courtyard.",
+        "bn": "প্রতিবেশীরা উঠোনে জড়ো হওয়ার জন্য অপেক্ষা করো।"
+      },
+      "optional": false,
+      "seconds": 4
+    },
+    {
+      "id": "s4",
+      "type": "talk",
+      "target": "npc_dadi",
+      "text": {
+        "en": "Talk to Dadi as the whole neighbourhood gathers around you.",
+        "bn": "পুরো মহল্লা তোমার চারপাশে জড়ো হলে দাদির সঙ্গে কথা বলো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_dadi_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 200,
+    "items": [],
+    "flags": [
+      "finale_done"
+    ],
+    "unlock": []
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "m_z1_lost_phone",
+  "kind": "side",
+  "zone": "z1",
+  "chapter": null,
+  "title": {
+    "en": "Lost Phone at the Tea Stall",
+    "bn": "চায়ের দোকানে হারানো ফোন"
+  },
+  "giver": "npc_karim",
+  "requires": {
+    "missions": [
+      "m_z1_welcome"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_karim",
+      "text": {
+        "en": "Talk to Karim at the tea stall.",
+        "bn": "চায়ের দোকানে করিমের সঙ্গে কথা বলো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_karim_phone"
+        },
+        {
+          "giveItem": "item_phone"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_grocery",
+      "radius": 4,
+      "text": {
+        "en": "Go to the grocery shop.",
+        "bn": "মুদি দোকানে যাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "talk",
+      "target": "npc_nasrin",
+      "text": {
+        "en": "Talk to Nasrin — is this her phone?",
+        "bn": "নাসরিনের সঙ্গে কথা বলো — এটা কি তার ফোন?"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_nasrin_phone"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "deliver",
+      "target": "npc_nasrin",
+      "item": "item_phone",
+      "text": {
+        "en": "Give the phone back to Nasrin.",
+        "bn": "ফোনটি নাসরিনকে ফিরিয়ে দাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "takeItem": "item_phone"
+        },
+        {
+          "setFlag": "phone_returned"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 100,
+    "items": [],
+    "flags": [
+      "phone_returned"
+    ],
+    "unlock": []
+  }
+}

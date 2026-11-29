@@ -1,0 +1,77 @@
+{
+  "id": "dlg_aziz_queue",
+  "speaker": "npc_aziz",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Ah, good — you came at the worst possible time, which means you came at exactly the right time.",
+        "bn": "আহ, ভালো — তুমি সবচেয়ে খারাপ সময়ে এসেছ, মানে ঠিক সঠিক সময়ে এসেছ।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Look at this queue! Three trains, one counter, and everybody wants the Dhaka Express.",
+        "bn": "এই লাইনটা দেখো! তিনটি ট্রেন, একটা কাউন্টার, আর সবাই ঢাকা এক্সপ্রেস চায়।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "The trick is to know which ticket is which. A wrong ticket sends a man to Chittagong when his mother waits in Dhaka.",
+        "bn": "কৌশল হলো কোন টিকিট কোনটা, সেটা জানা। ভুল টিকিটে একজন মানুষ চট্টগ্রাম চলে যায়, অথচ তার মা ঢাকায় অপেক্ষা করে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "So tell me — which ticket does the Dhaka train need? Choose carefully, and the queue will move like a river.",
+        "bn": "তাহলে বলো — ঢাকার ট্রেনের জন্য কোন টিকিট দরকার? সাবধানে বেছে নাও, তাহলে লাইন নদীর মতো বইবে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Dhaka Express, platform 1, leaves at nine. One hundred and twenty taka. The other trains can wait their turn.",
+        "bn": "ঢাকা এক্সপ্রেস, ১ নম্বর প্ল্যাটফর্ম, নয়টায় ছাড়ে। একশো বিশ টাকা। অন্য ট্রেনগুলো তাদের পালার জন্য অপেক্ষা করতে পারে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Once you have chosen, buy it at the counter — then take it to platform 1 so the guard can see it.",
+        "bn": "বেছে নিলে কাউন্টার থেকে কিনে নাও — তারপর ১ নম্বর প্ল্যাটফর্মে নিয়ে যাও, যাতে গার্ড দেখতে পায়।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "And do not worry if the queue grumbles. A grumbling queue is a healthy queue — it means the trains are running.",
+        "bn": "আর লাইন গজগজ করলে চিন্তা করো না। গজগজ করা লাইনই সুস্থ লাইন — মানে ট্রেন চলছে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Go on, then. The Dhaka Express waits for no one — except, today, for us.",
+        "bn": "যাও তাহলে। ঢাকা এক্সপ্রেস কারও জন্য অপেক্ষা করে না — শুধু আজ, আমাদের জন্য ছাড়া।"
+      }
+    }
+  ]
+}

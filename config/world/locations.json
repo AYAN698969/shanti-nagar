@@ -1,0 +1,818 @@
+{
+  "locations": [
+    {
+      "id": "loc_tower",
+      "kind": "landmark",
+      "name": {
+        "en": "Shanti Neer Tower",
+        "bn": "শান্তি নীড় টাওয়ার"
+      },
+      "x": -375,
+      "z": -410,
+      "zone": "z1"
+    },
+    {
+      "id": "loc_tower_front",
+      "kind": "place",
+      "name": {
+        "en": "Tower Front",
+        "bn": "টাওয়ার সামনে"
+      },
+      "x": -375,
+      "z": -365,
+      "zone": "z1"
+    },
+    {
+      "id": "loc_tower_door",
+      "kind": "door",
+      "name": {
+        "en": "Tower Main Door",
+        "bn": "টাওয়ার মূল দরজা"
+      },
+      "x": -375,
+      "z": -385,
+      "zone": "z1"
+    },
+    {
+      "id": "loc_lift",
+      "kind": "interior",
+      "name": {
+        "en": "Tower Lift",
+        "bn": "টাওয়ার লিফট"
+      },
+      "x": -373,
+      "z": -392,
+      "zone": "z1"
+    },
+    {
+      "id": "loc_flat_7b",
+      "kind": "interior",
+      "name": {
+        "en": "Flat 7B",
+        "bn": "ফ্ল্যাট ৭বি"
+      },
+      "x": -375,
+      "z": -380,
+      "zone": "z1"
+    },
+    {
+      "id": "loc_tea_stall",
+      "kind": "shop",
+      "name": {
+        "en": "Tea Stall",
+        "bn": "চায়ের দোকান"
+      },
+      "x": -366,
+      "z": -368,
+      "zone": "z1"
+    },
+    {
+      "id": "loc_grocery",
+      "kind": "shop",
+      "name": {
+        "en": "Grocery Shop",
+        "bn": "মুদি দোকান"
+      },
+      "x": -270,
+      "z": -257,
+      "zone": "z1"
+    },
+    {
+      "id": "loc_bazaar",
+      "kind": "landmark",
+      "name": {
+        "en": "Bazaar Stalls",
+        "bn": "বাজারের দোকান"
+      },
+      "x": 20,
+      "z": -400,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_rickshaw_stand",
+      "kind": "stand",
+      "name": {
+        "en": "Rickshaw Stand",
+        "bn": "রিকশা স্ট্যান্ড"
+      },
+      "x": -100,
+      "z": -270,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_pharmacy",
+      "kind": "shop",
+      "name": {
+        "en": "Pharmacy",
+        "bn": "ফার্মেসি"
+      },
+      "x": 150,
+      "z": -300,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_sweets_shop",
+      "kind": "shop",
+      "name": {
+        "en": "Sweets Shop",
+        "bn": "মিষ্টির দোকান"
+      },
+      "x": 60,
+      "z": -378,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_cloth_shop",
+      "kind": "shop",
+      "name": {
+        "en": "Cloth Shop",
+        "bn": "কাপড়ের দোকান"
+      },
+      "x": -40,
+      "z": -378,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_electric_shop",
+      "kind": "shop",
+      "name": {
+        "en": "Electric Shop",
+        "bn": "বৈদ্যুতিক দোকান"
+      },
+      "x": 110,
+      "z": -378,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_stall_veg",
+      "kind": "shop",
+      "name": {
+        "en": "Vegetable Stall",
+        "bn": "সবজির দোকান"
+      },
+      "x": -20,
+      "z": -406,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_stall_cloth",
+      "kind": "shop",
+      "name": {
+        "en": "Cloth Stall",
+        "bn": "কাপড়ের স্টল"
+      },
+      "x": -70,
+      "z": -406,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_stall_flower",
+      "kind": "shop",
+      "name": {
+        "en": "Flower Stall",
+        "bn": "ফুলের দোকান"
+      },
+      "x": 100,
+      "z": -406,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_basket",
+      "kind": "place",
+      "name": {
+        "en": "Lost Basket Spot",
+        "bn": "হারানো ঝুড়ির জায়গা"
+      },
+      "x": -120,
+      "z": -408,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_generator",
+      "kind": "place",
+      "name": {
+        "en": "Old Generator",
+        "bn": "পুরনো জেনারেটর"
+      },
+      "x": 30,
+      "z": -425,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_ghat",
+      "kind": "landmark",
+      "name": {
+        "en": "Riverside Ghat",
+        "bn": "নদীর ঘাট"
+      },
+      "x": -400,
+      "z": 340,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_fish_market",
+      "kind": "shop",
+      "name": {
+        "en": "Fish Market",
+        "bn": "মাছের বাজার"
+      },
+      "x": -150,
+      "z": 340,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_ferry",
+      "kind": "stand",
+      "name": {
+        "en": "Ferry Stand",
+        "bn": "ফেরি ঘাট"
+      },
+      "x": 100,
+      "z": 340,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_park",
+      "kind": "landmark",
+      "name": {
+        "en": "Park",
+        "bn": "পার্ক"
+      },
+      "x": 400,
+      "z": -420,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_school",
+      "kind": "interior",
+      "name": {
+        "en": "School",
+        "bn": "স্কুল"
+      },
+      "x": 325,
+      "z": -252,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_clinic",
+      "kind": "interior",
+      "name": {
+        "en": "Clinic",
+        "bn": "ক্লিনিক"
+      },
+      "x": 525,
+      "z": -252,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_station",
+      "kind": "landmark",
+      "name": {
+        "en": "Railway Station",
+        "bn": "রেলস্টেশন"
+      },
+      "x": 400,
+      "z": -20,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_booking_hall",
+      "kind": "interior",
+      "name": {
+        "en": "Booking Hall",
+        "bn": "টিকিট কাউন্টার"
+      },
+      "x": 325,
+      "z": 118,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_old_courtyard",
+      "kind": "landmark",
+      "name": {
+        "en": "Old Courtyard",
+        "bn": "পুরনো উঠান"
+      },
+      "x": -450,
+      "z": 0,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_rooftop",
+      "kind": "place",
+      "name": {
+        "en": "Rooftop",
+        "bn": "ছাদ"
+      },
+      "x": -280,
+      "z": 80,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_sweets_door",
+      "kind": "door",
+      "name": {
+        "en": "Sweets Shop Door",
+        "bn": "মিষ্টির দোকানের দরজা"
+      },
+      "x": 60,
+      "z": -380.5,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_cloth_door",
+      "kind": "door",
+      "name": {
+        "en": "Cloth Shop Door",
+        "bn": "কাপড়ের দোকানের দরজা"
+      },
+      "x": -40,
+      "z": -380.5,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_electric_door",
+      "kind": "door",
+      "name": {
+        "en": "Electric Shop Door",
+        "bn": "বৈদ্যুতিক দোকানের দরজা"
+      },
+      "x": 110,
+      "z": -380.5,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_pharmacy_door",
+      "kind": "door",
+      "name": {
+        "en": "Pharmacy Door",
+        "bn": "ফার্মেসির দরজা"
+      },
+      "x": 150,
+      "z": -302.5,
+      "zone": "z2"
+    },
+    {
+      "id": "loc_tea_house",
+      "kind": "shop",
+      "name": {
+        "en": "Amina's Tea House",
+        "bn": "আমিনার চায়ের ঘর"
+      },
+      "x": -250,
+      "z": 342,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_boat_shed",
+      "kind": "interior",
+      "name": {
+        "en": "Boat Shed",
+        "bn": "নৌকার ঘর"
+      },
+      "x": -370,
+      "z": 360,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_boat_door",
+      "kind": "door",
+      "name": {
+        "en": "Boat Shed Door",
+        "bn": "নৌকার ঘরের দরজা"
+      },
+      "x": -370,
+      "z": 348.5,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_boat_jalil",
+      "kind": "place",
+      "name": {
+        "en": "Jalil's Boat",
+        "bn": "জলিলের নৌকা"
+      },
+      "x": -385,
+      "z": 415,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_ghat_steps",
+      "kind": "place",
+      "name": {
+        "en": "Ghat Steps",
+        "bn": "ঘাটের সিঁড়ি"
+      },
+      "x": -400,
+      "z": 400,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_bridge_north",
+      "kind": "place",
+      "name": {
+        "en": "Bridge North End",
+        "bn": "সেতুর উত্তর প্রান্ত"
+      },
+      "x": 200,
+      "z": 415,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_bridge",
+      "kind": "landmark",
+      "name": {
+        "en": "River Bridge",
+        "bn": "নদীর সেতু"
+      },
+      "x": 200,
+      "z": 470,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_far_bank",
+      "kind": "place",
+      "name": {
+        "en": "Far Bank",
+        "bn": "ওপারের ঘাট"
+      },
+      "x": 200,
+      "z": 545,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_lost_net",
+      "kind": "place",
+      "name": {
+        "en": "Lost Net Spot",
+        "bn": "হারানো জালের জায়গা"
+      },
+      "x": -320,
+      "z": 360,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_ferry_boat",
+      "kind": "place",
+      "name": {
+        "en": "Ferry Boat",
+        "bn": "ফেরির নৌকা"
+      },
+      "x": 100,
+      "z": 363,
+      "zone": "z3"
+    },
+    {
+      "id": "loc_cricket_pitch",
+      "kind": "place",
+      "name": {
+        "en": "Cricket Pitch",
+        "bn": "ক্রিকেট পিচ"
+      },
+      "x": 440,
+      "z": -430,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_bird_1",
+      "kind": "place",
+      "name": {
+        "en": "Bird on the big tree",
+        "bn": "বড় গাছের পাখি"
+      },
+      "x": 360,
+      "z": -470,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_bird_2",
+      "kind": "place",
+      "name": {
+        "en": "Bird by the benches",
+        "bn": "বেঞ্চের পাশের পাখি"
+      },
+      "x": 480,
+      "z": -380,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_bird_3",
+      "kind": "place",
+      "name": {
+        "en": "Bird on the far tree",
+        "bn": "দূরের গাছের পাখি"
+      },
+      "x": 420,
+      "z": -530,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_litter_1",
+      "kind": "place",
+      "name": {
+        "en": "Litter by the bench",
+        "bn": "বেঞ্চের কাছের আবর্জনা"
+      },
+      "x": 380,
+      "z": -400,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_litter_2",
+      "kind": "place",
+      "name": {
+        "en": "Litter by the pitch",
+        "bn": "পিচের কাছের আবর্জনা"
+      },
+      "x": 465,
+      "z": -445,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_litter_3",
+      "kind": "place",
+      "name": {
+        "en": "Litter by the path",
+        "bn": "পথের ধারের আবর্জনা"
+      },
+      "x": 420,
+      "z": -360,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_homework_bag",
+      "kind": "place",
+      "name": {
+        "en": "Homework bag",
+        "bn": "হোমওয়ার্কের ব্যাগ"
+      },
+      "x": 390,
+      "z": -410,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_kite_roof",
+      "kind": "place",
+      "name": {
+        "en": "Kite by the school door",
+        "bn": "স্কুলের দরজার পাশের ঘুড়ি"
+      },
+      "x": 330,
+      "z": -238,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_school_door",
+      "kind": "door",
+      "name": {
+        "en": "School door",
+        "bn": "স্কুলের দরজা"
+      },
+      "x": 325,
+      "z": -240.5,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_clinic_door",
+      "kind": "door",
+      "name": {
+        "en": "Clinic door",
+        "bn": "ক্লিনিকের দরজা"
+      },
+      "x": 525,
+      "z": -240.5,
+      "zone": "z4"
+    },
+    {
+      "id": "loc_station_hall",
+      "kind": "interior",
+      "name": {
+        "en": "Station Hall",
+        "bn": "স্টেশন হল"
+      },
+      "x": 430,
+      "z": -2,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_station_door",
+      "kind": "door",
+      "name": {
+        "en": "Station Door",
+        "bn": "স্টেশনের দরজা"
+      },
+      "x": 413,
+      "z": -2,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_booking_door",
+      "kind": "door",
+      "name": {
+        "en": "Booking Hall Door",
+        "bn": "টিকিট কাউন্টারের দরজা"
+      },
+      "x": 341,
+      "z": 116,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_platform_1",
+      "kind": "place",
+      "name": {
+        "en": "Platform 1",
+        "bn": "১ নম্বর প্ল্যাটফর্ম"
+      },
+      "x": 462,
+      "z": 0,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_platform_2",
+      "kind": "place",
+      "name": {
+        "en": "Platform 2",
+        "bn": "২ নম্বর প্ল্যাটফর্ম"
+      },
+      "x": 510,
+      "z": 0,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_train",
+      "kind": "place",
+      "name": {
+        "en": "Evening Train",
+        "bn": "সন্ধ্যার ট্রেন"
+      },
+      "x": 486,
+      "z": 10,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_footbridge",
+      "kind": "place",
+      "name": {
+        "en": "Footbridge",
+        "bn": "ফুটব্রিজ"
+      },
+      "x": 486,
+      "z": 55,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_stand",
+      "kind": "place",
+      "name": {
+        "en": "Bus Stand",
+        "bn": "বাস স্ট্যান্ড"
+      },
+      "x": 345,
+      "z": 170,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_shop_a",
+      "kind": "place",
+      "name": {
+        "en": "Bus Stand Shop 1",
+        "bn": "বাস স্ট্যান্ডের দোকান ১"
+      },
+      "x": 315,
+      "z": 165,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_shop_b",
+      "kind": "place",
+      "name": {
+        "en": "Bus Stand Shop 2",
+        "bn": "বাস স্ট্যান্ডের দোকান ২"
+      },
+      "x": 345,
+      "z": 165,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_shop_c",
+      "kind": "place",
+      "name": {
+        "en": "Bus Stand Shop 3",
+        "bn": "বাস স্ট্যান্ডের দোকান ৩"
+      },
+      "x": 375,
+      "z": 165,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_luggage_left",
+      "kind": "place",
+      "name": {
+        "en": "Left Luggage",
+        "bn": "ফেলে যাওয়া লাগেজ"
+      },
+      "x": 455,
+      "z": -30,
+      "zone": "z5"
+    },
+    {
+      "id": "loc_courtyard_house",
+      "kind": "interior",
+      "name": {
+        "en": "Courtyard House",
+        "bn": "উঠোনের বাড়ি"
+      },
+      "x": -450,
+      "z": 18,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_courtyard_door",
+      "kind": "door",
+      "name": {
+        "en": "Courtyard House Door",
+        "bn": "উঠোনের বাড়ির দরজা"
+      },
+      "x": -450,
+      "z": 6.5,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_sakib_house",
+      "kind": "interior",
+      "name": {
+        "en": "Sakib's House",
+        "bn": "সাকিবের বাড়ি"
+      },
+      "x": -280,
+      "z": 98,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_sakib_door",
+      "kind": "door",
+      "name": {
+        "en": "Sakib's House Door",
+        "bn": "সাকিবের বাড়ির দরজা"
+      },
+      "x": -280,
+      "z": 86.5,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_home2",
+      "kind": "interior",
+      "name": {
+        "en": "Old Home",
+        "bn": "পুরনো বাড়ি"
+      },
+      "x": -325,
+      "z": 22,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_home2_door",
+      "kind": "door",
+      "name": {
+        "en": "Old Home Door",
+        "bn": "পুরনো বাড়ির দরজা"
+      },
+      "x": -325,
+      "z": 10.5,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_garden_bed_a",
+      "kind": "place",
+      "name": {
+        "en": "Garden Bed A",
+        "bn": "বাগানের বেড ক"
+      },
+      "x": -292,
+      "z": 82,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_garden_bed_b",
+      "kind": "place",
+      "name": {
+        "en": "Garden Bed B",
+        "bn": "বাগানের বেড খ"
+      },
+      "x": -280,
+      "z": 82,
+      "zone": "z6"
+    },
+    {
+      "id": "loc_garden_bed_c",
+      "kind": "place",
+      "name": {
+        "en": "Garden Bed C",
+        "bn": "বাগানের বেড গ"
+      },
+      "x": -268,
+      "z": 82,
+      "zone": "z6"
+    }
+  ]
+}

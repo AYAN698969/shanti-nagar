@@ -1,0 +1,46 @@
+[
+  {
+    "id": "npc_rashed",
+    "name": {
+      "en": "Rashed",
+      "bn": "রাশেদ"
+    },
+    "age": 26,
+    "role": "Cricket coach",
+    "look": {
+      "base": "man",
+      "skin": 2,
+      "shirt": "yellow",
+      "hair": "short_black"
+    },
+    "home": "z4",
+    "homeLocation": "loc_cricket_pitch",
+    "placements": {
+      "morning": {
+        "location": "loc_cricket_pitch"
+      },
+      "afternoon": {
+        "location": "loc_cricket_pitch"
+      },
+      "evening": {
+        "location": "loc_cricket_pitch"
+      },
+      "night": {
+        "location": "loc_park"
+      }
+    },
+    "dialogues": [
+      "dlg_rashed_smalltalk",
+      "dlg_rashed_cricket",
+      "dlg_rashed_cleanup",
+      "dlg_rashed_practice",
+      "dlg_rashed_thanks"
+    ],
+    "givesMissions": [
+      "m_z4_cricket",
+      "m_z4_park_cleanup",
+      "m_z4_cricket_practice"
+    ],
+    "relationships": []
+  }
+]

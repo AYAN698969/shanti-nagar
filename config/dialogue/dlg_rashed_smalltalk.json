@@ -1,0 +1,32 @@
+{
+  "id": "dlg_rashed_smalltalk",
+  "speaker": "npc_rashed",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "I coach the kids here every evening. Some of them will play for the district one day — mark my words.",
+        "bn": "আমি প্রতি সন্ধ্যায় এখানে বাচ্চাদের প্রশিক্ষণ দিই। তাদের কেউ কেউ একদিন জেলার হয়ে খেলবে — আমার কথা মনে রেখো।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Arif has the best cover drive in the park and the worst homework record in the school. Both are true.",
+        "bn": "আরিফের কভার ড্রাইভ পার্কের সেরা আর হোমওয়ার্কের রেকর্ড স্কুলের সবচেয়ে খারাপ। দুটোই সত্যি।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "A clean park makes clean cricket. If you see litter, pick it up — the ground gives back what you give it.",
+        "bn": "পরিষ্কার পার্ক মানেই পরিষ্কার ক্রিকেট। আবর্জনা দেখলে তুলে নাও — মাঠ তোমাকে সেটাই ফেরত দেয় যা তুমি দাও।"
+      }
+    }
+  ]
+}

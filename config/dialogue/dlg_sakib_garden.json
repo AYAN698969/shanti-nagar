@@ -1,0 +1,59 @@
+{
+  "id": "dlg_sakib_garden",
+  "speaker": "npc_sakib",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "The rooftop garden is my whole life, you know. Tomatoes, chillies, marigolds — all growing in old paint tins and broken pots.",
+        "bn": "ছাদের বাগানটাই আমার পুরো জীবন, জানো? টমেটো, মরিচ, গাঁদা ফুল — সব পুরনো রঙের টিন আর ভাঙা টবে বেড়ে উঠছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Today the beds are thirsty. The sun was strong and I ran out of time — Dadi needed help, and the kite needed rescuing.",
+        "bn": "আজ বেডগুলো পিপাসার্ত। রোদ ছিল প্রচণ্ড, আর আমার সময় শেষ — দাদির সাহায্য লাগছিল, আর ঘুড়িটাকে বাঁচাতে হচ্ছিল।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Here, take my watering can. It is old and it leaks a little, but it has watered this whole garden for three years.",
+        "bn": "এই নাও, আমার পানি দেওয়ার ক্যানটা নাও। এটা পুরনো আর একটু ফোটে, কিন্তু তিন বছর ধরে এই পুরো বাগানে পানি দিয়েছে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "There are three beds in front of my house — water each one slowly, so the water sinks in instead of running away.",
+        "bn": "আমার বাড়ির সামনে তিনটা বেড আছে — প্রত্যেকটাতে আস্তে আস্তে পানি দাও, যাতে পানি ভেতরে ঢোকে, বয়ে না যায়।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "The plants will thank you tomorrow with new leaves. That is how a garden says thank you — quietly, in green.",
+        "bn": "গাছগুলো কাল নতুন পাতা দিয়ে তোমাকে ধন্যবাদ জানাবে। বাগান এভাবেই ধন্যবাদ জানায় — নীরবে, সবুজে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "When all three beds are done, come back and tell me. Then you can call yourself a gardener of the Old Town!",
+        "bn": "তিনটা বেড শেষ হলে ফিরে এসে বলো। তাহলে তুমি নিজেকে পুরনো শহরের মালী বলতে পারবে!"
+      }
+    }
+  ]
+}

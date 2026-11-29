@@ -1,0 +1,326 @@
+{
+  "world": {
+    "size": 1200,
+    "minX": -600,
+    "minZ": -600,
+    "maxX": 600,
+    "maxZ": 600,
+    "chunkSize": 128,
+    "unit": "m"
+  },
+  "zones": [
+    {
+      "id": "z1",
+      "name": {
+        "en": "Home Block",
+        "bn": "হোম ব্লক"
+      },
+      "bounds": {
+        "minX": -600,
+        "minZ": -600,
+        "maxX": -200,
+        "maxZ": -200
+      },
+      "theme": "tower + 3 lanes, tea stall, grocery, guard",
+      "landmark": "loc_tower",
+      "interiors": [
+        "tower",
+        "grocery"
+      ],
+      "missions": 4
+    },
+    {
+      "id": "z2",
+      "name": {
+        "en": "Bazaar",
+        "bn": "বাজার"
+      },
+      "bounds": {
+        "minX": -200,
+        "minZ": -600,
+        "maxX": 200,
+        "maxZ": -200
+      },
+      "theme": "main road, stalls, shops, rickshaw stand",
+      "landmark": "loc_bazaar",
+      "interiors": [
+        "3 shops",
+        "pharmacy"
+      ],
+      "missions": 8
+    },
+    {
+      "id": "z3",
+      "name": {
+        "en": "Riverside Ghat",
+        "bn": "নদীর ঘাট"
+      },
+      "bounds": {
+        "minX": -600,
+        "minZ": 200,
+        "maxX": 600,
+        "maxZ": 600
+      },
+      "theme": "river, boats, fish market, bridge, ferry stand",
+      "landmark": "loc_ghat",
+      "interiors": [
+        "boat shed",
+        "tea house"
+      ],
+      "missions": 8
+    },
+    {
+      "id": "z4",
+      "name": {
+        "en": "Park and School",
+        "bn": "পার্ক ও স্কুল"
+      },
+      "bounds": {
+        "minX": 200,
+        "minZ": -600,
+        "maxX": 600,
+        "maxZ": -200
+      },
+      "theme": "park, cricket ground, school, clinic",
+      "landmark": "loc_park",
+      "interiors": [
+        "school",
+        "clinic"
+      ],
+      "missions": 8
+    },
+    {
+      "id": "z5",
+      "name": {
+        "en": "Station",
+        "bn": "স্টেশন"
+      },
+      "bounds": {
+        "minX": 200,
+        "minZ": -200,
+        "maxX": 600,
+        "maxZ": 200
+      },
+      "theme": "railway station, footbridge, bus stand, overpass",
+      "landmark": "loc_station",
+      "interiors": [
+        "booking hall"
+      ],
+      "missions": 6
+    },
+    {
+      "id": "z6",
+      "name": {
+        "en": "Old Town",
+        "bn": "পুরনো শহর"
+      },
+      "bounds": {
+        "minX": -600,
+        "minZ": -200,
+        "maxX": -200,
+        "maxZ": 200
+      },
+      "theme": "narrow brick lanes, courtyard house, rooftops",
+      "landmark": "loc_old_courtyard",
+      "interiors": [
+        "courtyard house",
+        "2 homes"
+      ],
+      "missions": 6
+    }
+  ],
+  "buildings": [
+    {
+      "id": "bld_tower",
+      "name": "Shanti Neer tower",
+      "zone": "z1",
+      "height": 30,
+      "footprint": {
+        "minX": -387,
+        "minZ": -394.5,
+        "maxX": -363,
+        "maxZ": -371
+      }
+    },
+    {
+      "id": "bld_grocery",
+      "name": "Grocery shop",
+      "zone": "z1",
+      "height": 5,
+      "footprint": {
+        "minX": -278,
+        "minZ": -264,
+        "maxX": -262,
+        "maxZ": -258
+      }
+    },
+    {
+      "id": "bld_bazaar_shed",
+      "name": "Bazaar shed",
+      "zone": "z2",
+      "height": 6,
+      "footprint": {
+        "minX": 40,
+        "minZ": -410,
+        "maxX": 80,
+        "maxZ": -390
+      }
+    },
+    {
+      "id": "bld_boat_shed",
+      "name": "Boat shed",
+      "zone": "z3",
+      "height": 5,
+      "footprint": {
+        "minX": -380,
+        "minZ": 350,
+        "maxX": -360,
+        "maxZ": 370
+      }
+    },
+    {
+      "id": "bld_school",
+      "name": "School",
+      "zone": "z4",
+      "height": 9,
+      "footprint": {
+        "minX": 310,
+        "minZ": -262,
+        "maxX": 340,
+        "maxZ": -242
+      }
+    },
+    {
+      "id": "bld_clinic",
+      "name": "Clinic",
+      "zone": "z4",
+      "height": 7,
+      "footprint": {
+        "minX": 510,
+        "minZ": -262,
+        "maxX": 540,
+        "maxZ": -242
+      }
+    },
+    {
+      "id": "bld_station",
+      "name": "Station hall",
+      "zone": "z5",
+      "height": 10,
+      "footprint": {
+        "minX": 415,
+        "minZ": -12,
+        "maxX": 445,
+        "maxZ": 8
+      }
+    },
+    {
+      "id": "bld_booking_hall",
+      "name": "Booking hall",
+      "zone": "z5",
+      "height": 7,
+      "footprint": {
+        "minX": 310,
+        "minZ": 108,
+        "maxX": 340,
+        "maxZ": 128
+      }
+    },
+    {
+      "id": "bld_courtyard_house",
+      "name": "Courtyard house",
+      "zone": "z6",
+      "height": 8,
+      "footprint": {
+        "minX": -465,
+        "minZ": 8,
+        "maxX": -435,
+        "maxZ": 28
+      }
+    },
+    {
+      "id": "bld_rooftop_house",
+      "name": "Rooftop house",
+      "zone": "z6",
+      "height": 9,
+      "footprint": {
+        "minX": -295,
+        "minZ": 88,
+        "maxX": -265,
+        "maxZ": 108
+      }
+    },
+    {
+      "id": "bld_sweets_shop",
+      "name": "Sweets shop",
+      "zone": "z2",
+      "height": 5,
+      "footprint": {
+        "minX": 52,
+        "minZ": -390,
+        "maxX": 68,
+        "maxZ": -382
+      }
+    },
+    {
+      "id": "bld_cloth_shop",
+      "name": "Cloth shop",
+      "zone": "z2",
+      "height": 5,
+      "footprint": {
+        "minX": -48,
+        "minZ": -390,
+        "maxX": -32,
+        "maxZ": -382
+      }
+    },
+    {
+      "id": "bld_electric_shop",
+      "name": "Electric shop",
+      "zone": "z2",
+      "height": 5,
+      "footprint": {
+        "minX": 102,
+        "minZ": -390,
+        "maxX": 118,
+        "maxZ": -382
+      }
+    },
+    {
+      "id": "bld_pharmacy",
+      "name": "Pharmacy",
+      "zone": "z2",
+      "height": 5,
+      "footprint": {
+        "minX": 142,
+        "minZ": -312,
+        "maxX": 158,
+        "maxZ": -304
+      }
+    },
+    {
+      "id": "bld_tea_house",
+      "name": "Amina's tea house",
+      "zone": "z3",
+      "height": 5,
+      "footprint": {
+        "minX": -258,
+        "minZ": 344,
+        "maxX": -242,
+        "maxZ": 352
+      }
+    },
+    {
+      "id": "bld_home2",
+      "name": "Old home (Z6)",
+      "zone": "z6",
+      "height": 7,
+      "footprint": {
+        "minX": -340,
+        "minZ": 12,
+        "maxX": -310,
+        "maxZ": 32
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "npc_karim",
+    "name": {
+      "en": "Karim, Tea Seller",
+      "bn": "চা বিক্রেতা করিম"
+    },
+    "age": 45,
+    "role": "Tea stall owner",
+    "look": {
+      "base": "man",
+      "skin": 4,
+      "shirt": "green",
+      "hair": "short_black"
+    },
+    "home": "z1",
+    "homeLocation": "loc_tea_stall",
+    "placements": {
+      "morning": {
+        "location": "loc_tea_stall",
+        "waypoints": [
+          "loc_tea_stall",
+          "loc_tower_door"
+        ]
+      },
+      "afternoon": {
+        "location": "loc_tea_stall"
+      },
+      "evening": {
+        "location": "loc_tea_stall"
+      },
+      "night": {
+        "location": "loc_tea_stall"
+      }
+    },
+    "dialogues": [
+      "dlg_karim_phone"
+    ],
+    "givesMissions": [
+      "m_z1_lost_phone"
+    ],
+    "relationships": [
+      {
+        "npc": "npc_rahim",
+        "note": "old friends"
+      }
+    ]
+  }
+]

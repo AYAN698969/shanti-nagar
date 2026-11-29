@@ -1,0 +1,108 @@
+{
+  "id": "m_z1_tea_run",
+  "kind": "activity",
+  "zone": "z1",
+  "chapter": null,
+  "title": {
+    "en": "Morning Tea Run",
+    "bn": "সকালের চা"
+  },
+  "giver": "npc_salma",
+  "requires": {
+    "missions": [
+      "m_z1_welcome"
+    ],
+    "flags": [],
+    "timeBlocks": [
+      "morning"
+    ]
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_karim",
+      "text": {
+        "en": "Talk to Karim and pick up the tea cups.",
+        "bn": "করিমের সঙ্গে কথা বলে চায়ের কাপ নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_tea_cup"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "deliver",
+      "target": "npc_salma",
+      "item": "item_tea_cup",
+      "text": {
+        "en": "Deliver a cup of tea to Salma.",
+        "bn": "সালমাকে এক কাপ চা দাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "takeItem": "item_tea_cup"
+        },
+        {
+          "giveItem": "item_tea_cup"
+        },
+        {
+          "setFlag": "tea_salma_done"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "deliver",
+      "target": "npc_mina",
+      "item": "item_tea_cup",
+      "text": {
+        "en": "Deliver a cup of tea to Mina.",
+        "bn": "মিনাকে এক কাপ চা দাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "takeItem": "item_tea_cup"
+        },
+        {
+          "setFlag": "tea_mina_done"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "use",
+      "target": "loc_tea_stall",
+      "text": {
+        "en": "Return the empty cups to the tea stall.",
+        "bn": "খালি কাপ চায়ের দোকানে ফিরিয়ে দাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "setFlag": "tea_run_done"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 50,
+    "items": [],
+    "flags": [
+      "tea_run_done"
+    ],
+    "unlock": []
+  }
+}

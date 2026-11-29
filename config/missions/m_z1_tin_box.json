@@ -1,0 +1,97 @@
+{
+  "id": "m_z1_tin_box",
+  "kind": "main",
+  "zone": "z1",
+  "chapter": 1,
+  "title": {
+    "en": "The Tin Box",
+    "bn": "টিনের বাক্স"
+  },
+  "requires": {
+    "missions": [
+      "m_z1_welcome"
+    ],
+    "flags": [
+      "has_keys"
+    ],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "goto",
+      "target": "loc_flat_7b",
+      "radius": 3,
+      "text": {
+        "en": "Go up to flat 7B.",
+        "bn": "৭বি ফ্ল্যাটে যাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s2",
+      "type": "use",
+      "target": "item_flat_keys",
+      "text": {
+        "en": "Unlock the flat door with your keys.",
+        "bn": "চাবি দিয়ে ফ্ল্যাটের দরজা খোলো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "setFlag": "flat_7b_open"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "collect",
+      "target": "item_tin_box",
+      "text": {
+        "en": "Pick up the locked tin box.",
+        "bn": "বন্ধ টিনের বাক্সটি তুলে নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_tin_box"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "choice",
+      "target": "dlg_tin_box_letter",
+      "text": {
+        "en": "Open the box and read your uncle's letter.",
+        "bn": "বাক্সটি খুলে চাচার চিঠি পড়ো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_list_12"
+        },
+        {
+          "setFlag": "read_list"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 0,
+    "items": [
+      "item_list_12"
+    ],
+    "flags": [
+      "read_list"
+    ],
+    "unlock": []
+  }
+}

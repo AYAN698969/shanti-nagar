@@ -1,0 +1,83 @@
+{
+ "id": "dlg_fatema_bargain",
+ "speaker": "npc_fatema",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "Welcome to my cloth shop! Look at these saris — the colours of a rainbow, the softness of a cloud.",
+    "bn": "আমার কাপড়ের দোকানে স্বাগতম! এই শাড়িগুলো দেখো — রংধনুর রং, মেঘের মতো নরম।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "This red one is my favourite. A bride wore it last week, and she looked like a queen.",
+    "bn": "এই লালটা আমার সবচেয়ে প্রিয়। গত সপ্তাহে এক কনে এটা পরেছিল, আর তাকে রানির মতো দেখাচ্ছিল।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "It costs ৳500. But in this bazaar, no price is final — we bargain! That is half the fun.",
+    "bn": "এটার দাম ৳৫০০। কিন্তু এই বাজারে কোনো দামই চূড়ান্ত নয় — আমরা দরদাম করি! এটাই তো অর্ধেক মজা।"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "So, what do you say? Shall we bargain?",
+    "bn": "তো, কী বলো? দরদাম করবো?"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "I love bargaining! Let's do it.",
+      "bn": "আমি দরদাম ভালোবাসি! চলো করি।"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "I'm not sure how to bargain…",
+      "bn": "আমি নিশ্চিত নই কীভাবে দরদাম করতে হয়…"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "Good spirit! Offer low, stay friendly, and never pay the first price. Show me what you can do.",
+    "bn": "ভালো মনোভাব! কম দাম বলো, বন্ধুসুলভ থাকো, আর প্রথম দামে কখনো কিনো না। দেখাও তুমি কী পারো।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "Don't worry — I will teach you. Offer a low price first, and I will come down. That is the game.",
+    "bn": "চিন্তা করো না — আমি তোমাকে শেখাবো। প্রথমে কম দাম বলো, আর আমি নামবো। এটাই খেলা।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_fatema",
+   "text": {
+    "en": "Three rounds. If we agree at ৳350 or less, the sari is yours — and you win the bargain.",
+    "bn": "তিন রাউন্ড। যদি আমরা ৳৩৫০ বা তার কমে রাজি হই, শাড়িটা তোমার — আর তুমি দরদামে জিতলে।"
+   }
+  }
+ ]
+}

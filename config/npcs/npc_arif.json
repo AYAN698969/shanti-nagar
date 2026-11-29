@@ -1,0 +1,44 @@
+[
+  {
+    "id": "npc_arif",
+    "name": {
+      "en": "Arif",
+      "bn": "আরিফ"
+    },
+    "age": 12,
+    "role": "Schoolboy",
+    "look": {
+      "base": "man",
+      "skin": 2,
+      "shirt": "red",
+      "hair": "short_black"
+    },
+    "home": "z4",
+    "homeLocation": "loc_school",
+    "placements": {
+      "morning": {
+        "location": "loc_school"
+      },
+      "afternoon": {
+        "location": "loc_school"
+      },
+      "evening": {
+        "location": "loc_park"
+      },
+      "night": {
+        "location": "loc_school"
+      }
+    },
+    "dialogues": [
+      "dlg_arif_smalltalk",
+      "dlg_arif_kite",
+      "dlg_arif_homework",
+      "dlg_arif_thanks"
+    ],
+    "givesMissions": [
+      "m_z4_kite",
+      "m_z4_lost_homework"
+    ],
+    "relationships": []
+  }
+]

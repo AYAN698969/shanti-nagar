@@ -1,0 +1,42 @@
+[
+  {
+    "id": "npc_mithu",
+    "name": {
+      "en": "Mithu",
+      "bn": "মিঠু"
+    },
+    "age": 40,
+    "role": "Sweets shop owner",
+    "look": {
+      "base": "man",
+      "skin": 3,
+      "shirt": "#e36414",
+      "hair": "short_black"
+    },
+    "home": "z2",
+    "homeLocation": "loc_bazaar",
+    "placements": {
+      "morning": {
+        "location": "loc_sweets_door"
+      },
+      "afternoon": {
+        "location": "loc_sweets_door"
+      },
+      "evening": {
+        "location": "loc_sweets_door"
+      },
+      "night": {
+        "location": "loc_sweets_door"
+      }
+    },
+    "dialogues": [
+      "dlg_mithu_sweets",
+      "dlg_mithu_thanks",
+      "dlg_mithu_dinner"
+    ],
+    "givesMissions": [
+      "m_z2_wedding_sweets"
+    ],
+    "relationships": []
+  }
+]

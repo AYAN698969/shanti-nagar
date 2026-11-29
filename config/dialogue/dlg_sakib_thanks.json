@@ -1,0 +1,59 @@
+{
+  "id": "dlg_sakib_thanks",
+  "speaker": "npc_sakib",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "You did it! Look — the kite is flying again, the garden is drinking, the dinner is warm. You are good luck, my friend.",
+        "bn": "করে ফেলেছ! দেখো — ঘুড়ি আবার উড়ছে, বাগান পানি খাচ্ছে, খাবার গরম। তুমি সৌভাগ্য, বন্ধু।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Dadi says the Old Town was waiting for someone like you. Someone who shows up and helps without being asked twice.",
+        "bn": "দাদি বলেন, পুরনো শহর তোমার মতো কারো অপেক্ষায় ছিল। এমন কেউ, যে এসে দুবার না বলতেই সাহায্য করে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "My little sister will be so happy. She is going to fly that kite until the sun goes down — and probably after.",
+        "bn": "আমার ছোট বোন খুব খুশি হবে। সে সূর্য ডোবার পর পর্যন্ত ঘুড়ি ওড়াবে — আর হয়তো তার পরেও।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Here — a little something for your help. It is not much, but in the Old Town we pay in taka and in thanks.",
+        "bn": "এই নাও — তোমার সাহায্যের জন্য একটু কিছু। বেশি নয়, কিন্তু পুরনো শহরে আমরা টাকা আর ধন্যবাদে দাম দিই।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Come back any evening. The garden always needs water, and the rooftop always has a kite waiting for wind.",
+        "bn": "যেকোনো সন্ধ্যায় ফিরে এসো। বাগানে সবসময় পানি লাগে, আর ছাদে সবসময় বাতাসের অপেক্ষায় একটা ঘুড়ি থাকে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "You are a friend of the Old Town now. That is a title you keep for life — no one can take it from you.",
+        "bn": "তুমি এখন পুরনো শহরের বন্ধু। এই উপাধি সারাজীবন থাকবে — কেউ এটা কেড়ে নিতে পারবে না।"
+      }
+    }
+  ]
+}

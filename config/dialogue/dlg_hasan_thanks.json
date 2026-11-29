@@ -1,0 +1,59 @@
+{
+  "id": "dlg_hasan_thanks",
+  "speaker": "npc_hasan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Let me see — oh, that is beautiful! The train, the light, the whole evening in one photo.",
+        "bn": "দেখতে দাও — ওহ, এটা সুন্দর! ট্রেন, আলো, পুরো সন্ধ্যা একটা ছবিতে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Your uncle would have loved this one. He always said a photo is a train that never leaves.",
+        "bn": "তোমার চাচা এটা খুব পছন্দ করতেন। তিনি সবসময় বলতেন ছবি হলো এমন ট্রেন যা কখনো ছাড়ে না।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Thank you. Come and watch the train with me any evening — platform 1, same time, same whistle.",
+        "bn": "ধন্যবাদ। যেকোনো সন্ধ্যায় আমার সঙ্গে ট্রেন দেখতে এসো — ১ নম্বর প্ল্যাটফর্ম, একই সময়, একই হুইসেল।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "And if you ever take a photo of the morning train, bring that one too. I collect them all, you know.",
+        "bn": "আর সকালের ট্রেনের ছবি তুললে, সেটাও নিয়ে এসো। আমি সব সংগ্রহ করি, জানো তো।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Here — a little something for the photographer. Spend it well.",
+        "bn": "এই নাও — ফটোগ্রাফারের জন্য একটু কিছু। ভালোভাবে খরচ করো।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Evening trains and good neighbours — that is what this station is made of.",
+        "bn": "সন্ধ্যার ট্রেন আর ভালো প্রতিবেশী — এগুলো দিয়েই এই স্টেশন তৈরি।"
+      }
+    }
+  ]
+}

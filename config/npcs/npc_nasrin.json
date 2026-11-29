@@ -1,0 +1,50 @@
+[
+ {
+  "id": "npc_nasrin",
+  "name": {
+   "en": "Nasrin",
+   "bn": "নাসরিন"
+  },
+  "age": 47,
+  "role": "Neighbour",
+  "look": {
+   "base": "woman",
+   "skin": 4,
+   "shirt": "purple",
+   "hair": "long_black"
+  },
+  "home": "z1",
+  "homeLocation": "loc_tower",
+  "placements": {
+   "morning": {
+    "location": "loc_grocery",
+    "waypoints": [
+     "loc_grocery",
+     "loc_tea_stall"
+    ]
+   },
+   "afternoon": {
+    "location": "loc_grocery"
+   },
+   "evening": {
+    "location": "loc_tower_front"
+   },
+   "night": {
+    "location": "loc_tower_front"
+   }
+  },
+  "dialogues": [
+   "dlg_nasrin_phone",
+   "dlg_nasrin_basket"
+  ],
+  "givesMissions": [
+   "m_z2_missing_basket"
+  ],
+  "relationships": [
+   {
+    "npc": "npc_karim",
+    "note": "tea stall customer"
+   }
+  ]
+ }
+]

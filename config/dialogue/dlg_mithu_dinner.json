@@ -1,0 +1,59 @@
+{
+  "id": "dlg_mithu_dinner",
+  "speaker": "npc_mithu",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_mithu",
+      "text": {
+        "en": "Ah, the dinner box for Dadi! Sakib told me you would come. It is ready — still warm, I kept it by the oven.",
+        "bn": "আহ, দাদির জন্য রাতের খাবারের বাক্স! সাকিব বলেছিল তুমি আসবে। তৈরি আছে — এখনো গরম, চুলার পাশে রেখেছি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_mithu",
+      "text": {
+        "en": "Rice, dal, a little fish, and sweets for after — Dadi's favourite. Tell her Mithu sends his love with it.",
+        "bn": "ভাত, ডাল, একটু মাছ, আর পরে মিষ্টি — দাদির প্রিয়। তাকে বোলো মিঠু এর সঙ্গে ভালোবাসা পাঠিয়েছে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_mithu",
+      "text": {
+        "en": "Carry it with both hands and do not run too fast — a dinner box is like a baby, it likes to be held gently.",
+        "bn": "দুই হাতে ধরে নাও আর খুব জোরে দৌড়িও না — খাবারের বাক্স একটা বাচ্চার মতো, আলতো করে ধরতে পছন্দ করে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_mithu",
+      "text": {
+        "en": "The Old Town is far from here, so go straight. No stopping at the tea stall — Karim will try to keep you, I know him.",
+        "bn": "পুরনো শহর এখান থেকে অনেক দূরে, তাই সোজা যাও। চায়ের দোকানে থেমো না — করিম তোমাকে আটকে রাখতে চাইবে, আমি তাকে চিনি।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_mithu",
+      "text": {
+        "en": "If Dadi smiles when she opens it, come back and tell me. Her smile is the best payment I ever get.",
+        "bn": "দাদি খুলে হাসলে ফিরে এসে আমাকে বোলো। তার হাসি আমার পাওয়া সেরা দাম।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_mithu",
+      "text": {
+        "en": "Now go, before it gets cold. The courtyard is waiting, and warm food waits for no one!",
+        "bn": "এখন যাও, ঠান্ডা হওয়ার আগে। উঠোন অপেক্ষা করছে, আর গরম খাবার কারো জন্য অপেক্ষা করে না!"
+      }
+    }
+  ]
+}

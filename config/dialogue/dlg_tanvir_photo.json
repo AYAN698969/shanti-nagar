@@ -1,0 +1,59 @@
+{
+  "id": "dlg_tanvir_photo",
+  "speaker": "npc_tanvir",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "You are going to the Old Town? Perfect — take my camera eyes with you. I mean, take photos for me.",
+        "bn": "তুমি পুরনো শহরে যাচ্ছ? দারুণ — আমার চোখ ধার নিয়ে যাও। মানে, আমার জন্য ছবি তুলে এনো।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "The old courtyard house is the most beautiful building in Shanti Nagar. Brick, wood, and a hundred years of stories.",
+        "bn": "পুরনো উঠোনের বাড়িটা শান্তি নগরের সবচেয়ে সুন্দর বাড়ি। ইট, কাঠ, আর একশো বছরের গল্প।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "First, photograph the house itself from the courtyard. Get the whole front — the door, the windows, the old trunk inside if you can.",
+        "bn": "প্রথমে উঠোন থেকে বাড়িটার ছবি তোলো। পুরো সামনেটা নাও — দরজা, জানালা, ভেতরের পুরনো ট্রাঙ্কটা যদি পারো।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "Then go to the rooftop house and photograph it with the brick lanes. That is the shot everyone will love.",
+        "bn": "তারপর ছাদের বাড়িতে গিয়ে ইটের গলিসহ ছবি তোলো। সেটা সবাই পছন্দ করবে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "My album has photos from every zone except the Old Town. You will complete it — no pressure!",
+        "bn": "আমার অ্যালবামে পুরনো শহর ছাড়া সব জোনের ছবি আছে। তুমি সেটা শেষ করবে — কোনো চাপ নেই!"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "Stand close, hold still, and let the evening light do the work. Old brick loves evening light.",
+        "bn": "কাছে দাঁড়াও, স্থির থাকো, আর সন্ধ্যার আলোকে কাজ করতে দাও। পুরনো ইট সন্ধ্যার আলো ভালোবাসে।"
+      }
+    }
+  ]
+}

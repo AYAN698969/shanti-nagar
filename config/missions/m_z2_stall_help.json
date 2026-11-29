@@ -1,0 +1,93 @@
+{
+ "id": "m_z2_stall_help",
+ "kind": "activity",
+ "zone": "z2",
+ "chapter": null,
+ "title": {
+  "en": "Morning Stalls",
+  "bn": "সকালের দোকান"
+ },
+ "giver": "npc_rina",
+ "requires": {
+  "missions": [
+   "m_z1_tin_box"
+  ],
+  "flags": [],
+  "timeBlocks": []
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_rina",
+   "text": {
+    "en": "Talk to Rina — the stall owners need help this morning.",
+    "bn": "রিনার সঙ্গে কথা বলো — আজ সকালে স্টলের মালিকদের সাহায্য দরকার।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_rina_stalls"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "use",
+   "target": "loc_stall_veg",
+   "text": {
+    "en": "Help set up the vegetable stall.",
+    "bn": "সবজির স্টল সাজাতে সাহায্য করো।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s3",
+   "type": "use",
+   "target": "loc_stall_cloth",
+   "text": {
+    "en": "Help set up the cloth stall.",
+    "bn": "কাপড়ের স্টল সাজাতে সাহায্য করো।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s4",
+   "type": "use",
+   "target": "loc_stall_flower",
+   "text": {
+    "en": "Help set up the flower stall.",
+    "bn": "ফুলের স্টল সাজাতে সাহায্য করো।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s5",
+   "type": "talk",
+   "target": "npc_rina",
+   "text": {
+    "en": "Tell Rina all three stalls are ready.",
+    "bn": "রিনাকে বলো তিনটি স্টলই প্রস্তুত।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_rina_thanks"
+    }
+   ]
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 60,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "dlg_mina_photo",
+ "speaker": "npc_mina",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "You have a good eye, neighbour — I saw your photos from the tower. Would you take some for me?",
+    "bn": "তোমার চোখ ভালো, প্রতিবেশী — আমি টাওয়ার থেকে তোমার ছবি দেখেছি। তুমি কি আমার জন্য কিছু তুলবে?"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "I am making a photo album of the bazaar — the colours, the people, the stalls. But my phone is old and my photos come out blurry.",
+    "bn": "আমি বাজারের একটা ফটো অ্যালবাম বানাচ্ছি — রং, মানুষ, স্টল। কিন্তু আমার ফোন পুরনো আর আমার ছবি ঝাপসা আসে।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "Photograph three stalls for me: the vegetable stall, the cloth stall, and the flower stall.",
+    "bn": "আমার জন্য তিনটি স্টলের ছবি তোলো: সবজির স্টল, কাপড়ের স্টল, আর ফুলের স্টল।"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "What do you say?",
+    "bn": "কী বলো?"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "I'll take beautiful photos for you!",
+      "bn": "আমি তোমার জন্য সুন্দর ছবি তুলবো!"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "How do I take a photo?",
+      "bn": "আমি কীভাবে ছবি তুলবো?"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "Wonderful! Get close, face the stall, and tap the camera. The bazaar will look lovely in my album.",
+    "bn": "দারুণ! কাছে যাও, স্টলের দিকে মুখ করো, আর ক্যামেরা চাপো। বাজার আমার অ্যালবামে সুন্দর দেখাবে।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "Open your phone menu, tap Photo, then tap the camera button when the stall is in front of you.",
+    "bn": "ফোনের মেনু খুলে ফটো চাপো, তারপর স্টল সামনে থাকলে ক্যামেরা বোতাম চাপো।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_mina",
+   "text": {
+    "en": "Three stalls, three photos. Bring them back to me — I can't wait to see them.",
+    "bn": "তিনটি স্টল, তিনটি ছবি। আমাকে এনে দেখাও — দেখার জন্য আর অপেক্ষা করতে পারছি না।"
+   }
+  }
+ ]
+}

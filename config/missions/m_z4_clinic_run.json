@@ -1,0 +1,102 @@
+{
+  "id": "m_z4_clinic_run",
+  "kind": "side",
+  "zone": "z4",
+  "chapter": null,
+  "title": {
+    "en": "To the Clinic",
+    "bn": "ক্লিনিকে"
+  },
+  "giver": "npc_kabir",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_kabir",
+      "text": {
+        "en": "Talk to Dr Kabir at the clinic — a patient needs medicine.",
+        "bn": "ক্লিনিকে ডা. কবিরের সঙ্গে কথা বলো — একজন রোগীর ওষুধ দরকার।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_kabir_clinic"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "talk",
+      "target": "npc_shirin",
+      "text": {
+        "en": "Ask Shirin at the bazaar pharmacy for Dr Kabir’s bottles.",
+        "bn": "বাজারের ফার্মেসিতে শিরিনের কাছে ডা. কবিরের বোতল চাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_shirin_clinic"
+        },
+        {
+          "giveItem": "item_medicine"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "goto",
+      "target": "loc_clinic",
+      "text": {
+        "en": "Carry the medicine back to the clinic.",
+        "bn": "ওষুধটা ক্লিনিকে ফিরিয়ে নিয়ে যাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s4",
+      "type": "deliver",
+      "target": "npc_kabir",
+      "text": {
+        "en": "Give the medicine to Dr Kabir.",
+        "bn": "ওষুধটা ডা. কবিরকে দাও।"
+      },
+      "optional": false,
+      "item": "item_medicine"
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_kabir",
+      "text": {
+        "en": "Tell Dr Kabir the patient will be fine.",
+        "bn": "ডা. কবিরকে বলো রোগী ভালো হয়ে যাবে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_kabir_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 80,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

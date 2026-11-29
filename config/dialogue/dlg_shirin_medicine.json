@@ -1,0 +1,83 @@
+{
+ "id": "dlg_shirin_medicine",
+ "speaker": "npc_shirin",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Welcome to my pharmacy. I keep this shop stocked so no neighbour goes without medicine.",
+    "bn": "আমার ফার্মেসিতে স্বাগতম। আমি এই দোকান ভর্তি রাখি যাতে কোনো প্রতিবেশী ওষুধ ছাড়া না থাকে।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Our neighbour Karim is sick in bed, and Salma asked me for his medicines. But I cannot leave the counter.",
+    "bn": "আমাদের প্রতিবেশী করিম অসুস্থ হয়ে বিছানায়, আর সালমা আমার কাছে তার ওষুধ চেয়েছে। কিন্তু আমি কাউন্টার ছেড়ে যেতে পারবো না।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "The medicine bottle is right here on my counter. Take it to Salma — she knows where Karim lives.",
+    "bn": "ওষুধের বোতল ঠিক এখানেই আমার কাউন্টারে। এটা সালমার কাছে নিয়ে যাও — সে জানে করিম কোথায় থাকে।"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Will you take it to her?",
+    "bn": "তুমি কি এটা তার কাছে নিয়ে যাবে?"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "I'll take it to Salma right away.",
+      "bn": "আমি এখনই সালমার কাছে নিয়ে যাবো।"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "Is Karim very sick?",
+      "bn": "করিম কি খুব অসুস্থ?"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Thank you. Salma is usually at the tea stall in the morning, or near the tower.",
+    "bn": "ধন্যবাদ। সালমা সাধারণত সকালে চায়ের দোকানে থাকে, অথবা টাওয়ারের কাছে।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Just a fever, but fevers need medicine and rest. You are doing a kind thing.",
+    "bn": "শুধু জ্বর, কিন্তু জ্বরের জন্য ওষুধ আর বিশ্রাম দরকার। তুমি একটা ভালো কাজ করছো।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_shirin",
+   "text": {
+    "en": "Go quickly, and tell Salma I said to give him the medicine after food.",
+    "bn": "তাড়াতাড়ি যাও, আর সালমাকে বলো আমি বলেছি খাবারের পর ওষুধ দিতে।"
+   }
+  }
+ ]
+}

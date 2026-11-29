@@ -1,0 +1,68 @@
+{
+  "id": "dlg_salma_station",
+  "speaker": "npc_salma",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Oh — oh, thank goodness! I am Salma, from the tower, and I am completely lost.",
+        "bn": "ওহ — ওহ, আলহামদুলিল্লাহ! আমি সালমা, টাওয়ার থেকে, আর আমি পুরোপুরি হারিয়ে গেছি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "I am going to visit my sister, and I have three bags — three! — and two platforms, and one very confused head.",
+        "bn": "আমি আমার বোনের কাছে যাচ্ছি, আর আমার তিনটি ব্যাগ আছে — তিনটি! — আর দুটি প্ল্যাটফর্ম, আর একটা খুব বিভ্রান্ত মাথা।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Mannan said my train leaves from platform 2. But which one is platform 2? They all look the same to me!",
+        "bn": "মান্নান বলল আমার ট্রেন ২ নম্বর প্ল্যাটফর্ম থেকে ছাড়বে। কিন্তু ২ নম্বর প্ল্যাটফর্ম কোনটা? আমার কাছে সব একই দেখায়!"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "The footbridge scares me a little — all those steps, all those trains below. Will you walk with me?",
+        "bn": "ফুটব্রিজটা আমাকে একটু ভয় দেখায় — এত সিঁড়ি, নিচে এত ট্রেন। তুমি কি আমার সঙ্গে হাঁটবে?"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "You remind me of your uncle, you know. He once walked me all the way to the ferry when I was lost there too.",
+        "bn": "তুমি আমাকে তোমার চাচার কথা মনে করিয়ে দাও, জানো। একবার আমিও ঘাটে হারিয়ে গিয়েছিলাম, তিনি আমাকে পুরো পথ হেঁটে ফেরি পর্যন্ত পৌঁছে দিয়েছিলেন।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "He said, “Salma, nobody is lost if someone walks beside them.” I never forgot that.",
+        "bn": "তিনি বলেছিলেন, “সালমা, পাশে কেউ হাঁটলে কেউ হারিয়ে যায় না।” আমি এটা কখনো ভুলিনি।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "So — shall we go? Platform 2, slowly, together. And do not let me carry the heavy bags, my back will complain for a week!",
+        "bn": "তাহলে — যাই? ২ নম্বর প্ল্যাটফর্ম, ধীরে, একসঙ্গে। আর ভারী ব্যাগগুলো আমাকে বইতে দিও না, আমার পিঠ এক সপ্তাহ ধরে অভিযোগ করবে!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "dlg_aziz_smalltalk",
+  "speaker": "npc_aziz",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Morning! The 8 o’clock train is on time for once — enjoy it, it will not last.",
+        "bn": "সকাল! আটটার ট্রেন আজ সময়মতো — উপভোগ করো, এটা বেশিক্ষণ থাকবে না।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "I have been station master here for thirty years. I know every train, every whistle, every late passenger by name.",
+        "bn": "ত্রিশ বছর ধরে আমি এখানে স্টেশনমাস্টার। প্রত্যেক ট্রেন, প্রত্যেক হুইসেল, প্রত্যেক দেরি করা যাত্রীকে আমি নামে চিনি।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "The booking hall is my office, my living room and my watchtower, all in one small room.",
+        "bn": "টিকিট কাউন্টারই আমার অফিস, আমার বসার ঘর আর আমার পাহারা ঘর — সব এক ছোট ঘরে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Your uncle used to stand on platform 1 every evening, just watching the trains go by. He never told me why.",
+        "bn": "তোমার চাচা প্রতিদিন সন্ধ্যায় ১ নম্বর প্ল্যাটফর্মে দাঁড়িয়ে ট্রেন যাওয়া দেখতেন। কেন, কখনো বলেননি।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Maybe you will find out. He left more than a flat behind, I think.",
+        "bn": "হয়তো তুমি জানতে পারবে। আমার মনে হয় তিনি ফ্ল্যাট ছাড়াও আরও কিছু রেখে গেছেন।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "If you ever need a ticket, a timetable, or just someone to ask — my counter is always open.",
+        "bn": "টিকিট, সময়সূচি, বা শুধু জিজ্ঞেস করার মতো কাউকে দরকার হলে — আমার কাউন্টার সবসময় খোলা।"
+      }
+    }
+  ]
+}

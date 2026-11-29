@@ -1,0 +1,85 @@
+{
+  "id": "dlg_aziz_tickets",
+  "speaker": "npc_aziz",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Three tickets on the board, three trains today. Only one of them is the Dhaka Express.",
+        "bn": "বোর্ডে তিনটি টিকিট, আজ তিনটি ট্রেন। এর মধ্যে শুধু একটিই ঢাকা এক্সপ্রেস।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Which ticket should I sell for the Dhaka train?",
+        "bn": "ঢাকার ট্রেনের জন্য কোন টিকিট বিক্রি করব?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Dhaka Express — ৳120, platform 1",
+            "bn": "ঢাকা এক্সপ্রেস — ১২০ টাকা, ১ নম্বর প্ল্যাটফর্ম"
+          },
+          "next": "n3",
+          "correct": true,
+          "effects": [
+            {
+              "giveItem": "item_train_ticket"
+            }
+          ]
+        },
+        {
+          "text": {
+            "en": "Chittagong Mail — ৳200, platform 2",
+            "bn": "চট্টগ্রাম মেইল — ২০০ টাকা, ২ নম্বর প্ল্যাটফর্ম"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "Sylhet Express — ৳150, platform 1",
+            "bn": "সিলেট এক্সপ্রেস — ১৫০ টাকা, ১ নম্বর প্ল্যাটফর্ম"
+          },
+          "next": "n5"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Exactly right — Dhaka Express, platform 1, one hundred and twenty taka. You have a station master’s eye!",
+        "bn": "একদম ঠিক — ঢাকা এক্সপ্রেস, ১ নম্বর প্ল্যাটফর্ম, একশো বিশ টাকা। তোমার চোখ একেবারে স্টেশনমাস্টারের মতো!"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Careful — the Chittagong Mail left an hour ago, and it goes the other way entirely. Talk to me again and pick the Dhaka train.",
+        "bn": "সাবধান — চট্টগ্রাম মেইল এক ঘণ্টা আগে ছেড়ে গেছে, আর সেটা পুরো উল্টো দিকে যায়। আবার আমার সঙ্গে কথা বলে ঢাকার ট্রেনটি বেছে নাও।"
+      }
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Not today — the Sylhet Express runs tomorrow, and its passengers are still asleep at home. Talk to me again and pick the Dhaka train.",
+        "bn": "আজ নয় — সিলেট এক্সপ্রেস আগামীকাল চলবে, আর তার যাত্রীরা এখনো বাড়িতে ঘুমাচ্ছে। আবার আমার সঙ্গে কথা বলে ঢাকার ট্রেনটি বেছে নাও।"
+      }
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Now buy it at the counter and carry it to platform 1. The queue is already moving faster.",
+        "bn": "এখন কাউন্টার থেকে কিনে ১ নম্বর প্ল্যাটফর্মে নিয়ে যাও। লাইন ইতিমধ্যে দ্রুত চলছে।"
+      }
+    }
+  ]
+}

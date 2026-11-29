@@ -1,0 +1,50 @@
+[
+ {
+  "id": "npc_mina",
+  "name": {
+   "en": "Mina",
+   "bn": "মিনা"
+  },
+  "age": 29,
+  "role": "Lobby resident",
+  "look": {
+   "base": "woman",
+   "skin": 2,
+   "shirt": "yellow",
+   "hair": "long_black"
+  },
+  "home": "z1",
+  "homeLocation": "loc_tower",
+  "placements": {
+   "morning": {
+    "location": "loc_lift",
+    "waypoints": [
+     "loc_lift",
+     "loc_tower_front"
+    ]
+   },
+   "afternoon": {
+    "location": "loc_tower_front"
+   },
+   "evening": {
+    "location": "loc_tower_front"
+   },
+   "night": {
+    "location": "loc_tower_front"
+   }
+  },
+  "dialogues": [
+   "dlg_mina_smalltalk",
+   "dlg_mina_photo"
+  ],
+  "givesMissions": [
+   "m_z2_photo_stalls"
+  ],
+  "relationships": [
+   {
+    "npc": "npc_salma",
+    "note": "morning tea together"
+   }
+  ]
+ }
+]

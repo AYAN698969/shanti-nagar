@@ -1,0 +1,83 @@
+{
+ "id": "dlg_mithu_sweets",
+ "speaker": "npc_mithu",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Ah, the new neighbour from flat 7B! Come in, come in — my sweets are the sweetest in the whole bazaar.",
+    "bn": "আহ, ৭বি ফ্ল্যাটের নতুন প্রতিবেশী! ভেতরে এসো, এসো — আমার মিষ্টি পুরো বাজারের সবচেয়ে মিষ্টি।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Today is my sister's daughter's wedding, and I need a big box of sweets delivered across the bazaar.",
+    "bn": "আজ আমার বোনের মেয়ের বিয়ে, আর আমাকে বাজারের ওপার একটা বড় মিষ্টির বাক্স পৌঁছে দিতে হবে।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Fatema at the cloth shop is waiting for it. She ordered it for the wedding guests.",
+    "bn": "কাপড়ের দোকানের ফাতেমা এটার জন্য অপেক্ষা করছে। বিয়ের অতিথিদের জন্য সে এটা অর্ডার করেছে।"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "The box is heavy, so hold it with both hands. And don't eat any on the way!",
+    "bn": "বাক্সটা ভারী, তাই দুই হাতে ধরো। আর পথে একটাও খেয়ো না!"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "I won't eat a single one, I promise.",
+      "bn": "একটাও খাবো না, কথা দিলাম।"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "Can I taste just one?",
+      "bn": "একটা কি খেয়ে দেখতে পারি?"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Good! A promise is a promise. Off you go — the guests are waiting.",
+    "bn": "ভালো! কথা দিলে কথা রাখতে হয়। যাও — অতিথিরা অপেক্ষা করছে।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Ha! One small piece won't hurt. But only one, eh?",
+    "bn": "হা! একটা ছোট টুকরো খেলে কিছু হবে না। কিন্তু শুধু একটা, ঠিক আছে?"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Take the box from my counter. Go straight to Fatema's cloth shop — and say hello to her from me.",
+    "bn": "আমার কাউন্টার থেকে বাক্সটা নাও। সোজা ফাতেমার কাপড়ের দোকানে যাও — আর আমার সালাম দিও।"
+   }
+  }
+ ]
+}

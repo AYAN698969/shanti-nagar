@@ -1,0 +1,32 @@
+{
+  "id": "dlg_nusrat_thanks",
+  "speaker": "npc_nusrat",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "The motor! It works — look, the fan is spinning already. The fair is saved, truly saved.",
+        "bn": "মোটরটা! এটা চলছে — দেখো, পাখা ইতিমধ্যে ঘুরছে। মেলা বেঁচে গেল, সত্যিই বেঁচে গেল।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "My students will be so proud tomorrow. You did not just carry a motor — you carried their whole fair.",
+        "bn": "আগামীকাল আমার ছাত্ররা খুব গর্বিত হবে। তুমি শুধু একটা মোটর বয়ে আনোনি — তুমি তাদের পুরো মেলা বয়ে এনেছ।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Come tomorrow if you can. There will be a volcano, a water pump — and one very happy teacher.",
+        "bn": "পারলে আগামীকাল এসো। আগ্নেয়গিরি থাকবে, পানির পাম্প থাকবে — আর থাকবে একজন খুব খুশি শিক্ষিকা।"
+      }
+    }
+  ]
+}

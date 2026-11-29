@@ -1,0 +1,42 @@
+[
+ {
+  "id": "npc_babul",
+  "name": {
+   "en": "Babul",
+   "bn": "বাবুল"
+  },
+  "age": 28,
+  "role": "Rickshaw driver",
+  "look": {
+   "base": "man",
+   "skin": 3,
+   "shirt": "yellow",
+   "hair": "short_black"
+  },
+  "home": "z2",
+  "homeLocation": "loc_bazaar",
+  "placements": {
+   "morning": {
+    "location": "loc_rickshaw_stand"
+   },
+   "afternoon": {
+    "location": "loc_rickshaw_stand"
+   },
+   "evening": {
+    "location": "loc_rickshaw_stand"
+   },
+   "night": {
+    "location": "loc_rickshaw_stand"
+   }
+  },
+  "dialogues": [
+   "dlg_babul_stand",
+   "dlg_babul_race",
+   "dlg_babul_thanks"
+  ],
+  "givesMissions": [
+   "m_z2_rickshaw_race"
+  ],
+  "relationships": []
+ }
+]

@@ -1,0 +1,56 @@
+{
+  "id": "dlg_tanvir_smalltalk",
+  "speaker": "npc_tanvir",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "Welcome, neighbour! I live on the fourth floor.",
+        "bn": "স্বাগতম, প্রতিবেশী! আমি চার তলায় থাকি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "Your uncle helped me fix my door once. He never asked for anything back.",
+        "bn": "তোমার চাচা একবার আমার দরজা ঠিক করতে সাহায্য করেছিলেন। বিনিময়ে কিছু চাননি।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "What do you think of him?",
+        "bn": "তাকে নিয়ে তুমি কী ভাবো?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "He sounds like a kind man.",
+            "bn": "তাকে খুব ভালো মানুষ মনে হচ্ছে।"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "I hope I can be like him.",
+            "bn": "আমি আশা করি আমিও তার মতো হতে পারব।"
+          },
+          "next": "n4"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "You already are — you moved in and said hello to everyone. That is a good start.",
+        "bn": "তুমি ইতিমধ্যেই তাই — তুমি এসে সবার সঙ্গে কথা বলেছ। এটা খুব ভালো শুরু।"
+      }
+    }
+  ]
+}

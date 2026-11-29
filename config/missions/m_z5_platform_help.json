@@ -1,0 +1,90 @@
+{
+  "id": "m_z5_platform_help",
+  "kind": "side",
+  "zone": "z5",
+  "chapter": null,
+  "title": {
+    "en": "To the Right Platform",
+    "bn": "সঠিক প্ল্যাটফর্মে"
+  },
+  "giver": "npc_mannan",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_mannan",
+      "text": {
+        "en": "Talk to Mannan the porter — a traveller needs help.",
+        "bn": "কুলি মান্নানের সঙ্গে কথা বলো — এক যাত্রীর সাহায্য দরকার।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_mannan_platform"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "talk",
+      "target": "npc_salma",
+      "text": {
+        "en": "Find the confused traveller in the station hall.",
+        "bn": "স্টেশন হলে বিভ্রান্ত যাত্রীকে খুঁজে বের করো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_salma_station"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "escort",
+      "target": "npc_salma",
+      "text": {
+        "en": "Walk with Salma to platform 2 — stay by her side.",
+        "bn": "সালমার সঙ্গে হেঁটে ২ নম্বর প্ল্যাটফর্মে যাও — তার পাশে থাকো।"
+      },
+      "optional": false,
+      "destination": "loc_platform_2",
+      "radius": 5
+    },
+    {
+      "id": "s4",
+      "type": "talk",
+      "target": "npc_mannan",
+      "text": {
+        "en": "Tell Mannan that Salma reached her platform safely.",
+        "bn": "মান্নানকে বলো সালমা নিরাপদে তার প্ল্যাটফর্মে পৌঁছেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_mannan_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 100,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

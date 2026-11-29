@@ -1,0 +1,83 @@
+{
+ "id": "dlg_jamal_generator",
+ "speaker": "npc_jamal",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "Power cut again! The whole bazaar goes dark every evening, and my generator is the only thing that keeps the lights on.",
+    "bn": "আবার বিদ্যুৎ চলে গেছে! প্রতিদিন সন্ধ্যায় পুরো বাজার অন্ধকার হয়ে যায়, আর আমার জেনারেটরই একমাত্র ভরসা।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "But today the generator itself stopped. It coughs, it shakes, and then — nothing.",
+    "bn": "কিন্তু আজ জেনারেটর নিজেই বন্ধ হয়ে গেছে। এটা কাশছে, কাঁপছে, আর তারপর — কিছুই না।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "I need a new part from my shop, but my hands are full of oil and wires. Can you fetch it for me?",
+    "bn": "আমার দোকান থেকে একটা নতুন যন্ত্রাংশ দরকার, কিন্তু আমার হাত তেল আর তারে ভরা। তুমি কি আমার জন্য এটা এনে দিতে পারবে?"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "Tell me, young neighbour — what do you need to know?",
+    "bn": "বলো, ছোট প্রতিবেশী — তোমার কী জানতে হবে?"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "Where is your shop?",
+      "bn": "তোমার দোকান কোথায়?"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "What does the part look like?",
+      "bn": "যন্ত্রাংশটা দেখতে কেমন?"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "My electric shop is right here in the bazaar — the blue sign. The part is on the counter.",
+    "bn": "আমার বৈদ্যুতিক দোকান এখানেই বাজারে — নীল সাইনবোর্ড। যন্ত্রাংশটা কাউন্টারে আছে।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "A small silver box with a red switch. You can't miss it — it's the only shiny thing on my counter.",
+    "bn": "লাল সুইচওয়ালা একটা ছোট রুপালি বাক্স। ভুল করবে না — এটা আমার কাউন্টারে একমাত্র চকচকে জিনিস।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_jamal",
+   "text": {
+    "en": "Bring it to the old generator behind the stalls, fit it in, and the bazaar will shine again.",
+    "bn": "এটা স্টলের পেছনের পুরনো জেনারেটরে নিয়ে গিয়ে লাগিয়ে দাও, আর বাজার আবার আলোয় ঝলমল করবে।"
+   }
+  }
+ ]
+}

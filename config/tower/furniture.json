@@ -1,0 +1,988 @@
+{
+ "A": [
+  {
+   "ceiling": true,
+   "model": "ceiling_fan",
+   "pos": [
+    -4.3,
+    -2.5
+   ],
+   "rotY": 0,
+   "spin": true
+  },
+  {
+   "model": "bed_double",
+   "pos": [
+    -7.5,
+    -3.66
+   ],
+   "room": "bedNW",
+   "rotY": -90
+  },
+  {
+   "model": "nightstand",
+   "pos": [
+    -8.75,
+    -2.6
+   ],
+   "room": "bedNW",
+   "rotY": 90
+  },
+  {
+   "model": "nightstand",
+   "pos": [
+    -8.75,
+    -4.7
+   ],
+   "room": "bedNW",
+   "rotY": 90
+  },
+  {
+   "model": "wardrobe",
+   "pos": [
+    -6.3,
+    -2.3
+   ],
+   "room": "bedNW",
+   "rotY": 180
+  },
+  {
+   "model": "bed_double",
+   "pos": [
+    -4.3,
+    -6.0
+   ],
+   "room": "bedN",
+   "rotY": 180
+  },
+  {
+   "model": "nightstand",
+   "pos": [
+    -5.3,
+    -7.0
+   ],
+   "room": "bedN",
+   "rotY": 0
+  },
+  {
+   "model": "wardrobe",
+   "pos": [
+    -3.1,
+    -5.0
+   ],
+   "room": "bedN",
+   "rotY": -90
+  },
+  {
+   "model": "desk",
+   "pos": [
+    -3.2,
+    -7.0
+   ],
+   "room": "bedN",
+   "rotY": 180
+  },
+  {
+   "model": "chair_office",
+   "pos": [
+    -3.2,
+    -6.3
+   ],
+   "room": "bedN",
+   "rotY": 0
+  },
+  {
+   "ceiling": true,
+   "model": "ceiling_fan",
+   "pos": [
+    -4.3,
+    -6.0
+   ],
+   "room": "bedN",
+   "rotY": 0,
+   "spin": true
+  },
+  {
+   "model": "sofa",
+   "pos": [
+    -4.3,
+    -3.5
+   ],
+   "room": "living",
+   "rotY": 0
+  },
+  {
+   "model": "armchair",
+   "pos": [
+    -5.3,
+    -2.3
+   ],
+   "room": "living",
+   "rotY": 90
+  },
+  {
+   "model": "armchair",
+   "pos": [
+    -3.3,
+    -2.3
+   ],
+   "room": "living",
+   "rotY": -90
+  },
+  {
+   "model": "coffee_table",
+   "pos": [
+    -4.3,
+    -2.5
+   ],
+   "room": "living",
+   "rotY": 0
+  },
+  {
+   "model": "rug",
+   "pos": [
+    -4.3,
+    -2.7
+   ],
+   "room": "living",
+   "rotY": 0
+  },
+  {
+   "model": "tv_stand",
+   "pos": [
+    -4.3,
+    -0.6
+   ],
+   "room": "living",
+   "rotY": 180
+  },
+  {
+   "model": "tv",
+   "pos": [
+    -4.3,
+    -0.5
+   ],
+   "room": "living",
+   "rotY": 180
+  },
+  {
+   "model": "plant",
+   "pos": [
+    -3.1,
+    -3.9
+   ],
+   "room": "living",
+   "rotY": 0
+  },
+  {
+   "model": "bookshelf",
+   "pos": [
+    -3.0,
+    -1.2
+   ],
+   "room": "living",
+   "rotY": -90
+  },
+  {
+   "model": "dining_table",
+   "pos": [
+    -7.2,
+    1.1
+   ],
+   "room": "dining",
+   "rotY": 0
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -8.3,
+    1.1
+   ],
+   "room": "dining",
+   "rotY": 90
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -6.1,
+    1.1
+   ],
+   "room": "dining",
+   "rotY": -90
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -7.7,
+    0.3
+   ],
+   "room": "dining",
+   "rotY": 180
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -6.7,
+    0.3
+   ],
+   "room": "dining",
+   "rotY": 180
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -7.7,
+    1.9
+   ],
+   "room": "dining",
+   "rotY": 0
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -6.7,
+    1.9
+   ],
+   "room": "dining",
+   "rotY": 0
+  },
+  {
+   "model": "kitchen_counter",
+   "pos": [
+    -7.5,
+    2.5
+   ],
+   "room": "kitchen",
+   "rotY": 0
+  },
+  {
+   "model": "stove",
+   "pos": [
+    -6.2,
+    2.5
+   ],
+   "room": "kitchen",
+   "rotY": 0
+  },
+  {
+   "model": "fridge",
+   "pos": [
+    -5.6,
+    2.5
+   ],
+   "room": "kitchen",
+   "rotY": 0
+  },
+  {
+   "model": "sink",
+   "pos": [
+    -8.6,
+    2.5
+   ],
+   "room": "kitchen",
+   "rotY": 0
+  },
+  {
+   "model": "toilet_wc",
+   "pos": [
+    -7.2,
+    -6.9
+   ],
+   "room": "toilet1",
+   "rotY": 180
+  },
+  {
+   "model": "sink",
+   "pos": [
+    -6.7,
+    -6.9
+   ],
+   "room": "toilet1",
+   "rotY": 180
+  },
+  {
+   "model": "mirror",
+   "pos": [
+    -6.7,
+    -7.35
+   ],
+   "room": "toilet1",
+   "rotY": 0
+  },
+  {
+   "model": "toilet_wc",
+   "pos": [
+    -8.5,
+    -1.2
+   ],
+   "room": "toiletC",
+   "rotY": 90
+  },
+  {
+   "model": "sink",
+   "pos": [
+    -8.5,
+    -0.4
+   ],
+   "room": "toiletC",
+   "rotY": 90
+  },
+  {
+   "model": "toilet_wc",
+   "pos": [
+    -8.5,
+    5.4
+   ],
+   "room": "toiletSW",
+   "rotY": 90
+  },
+  {
+   "model": "sink",
+   "pos": [
+    -8.5,
+    5.9
+   ],
+   "room": "toiletSW",
+   "rotY": 90
+  },
+  {
+   "model": "bed_double",
+   "pos": [
+    -6.4,
+    6.1
+   ],
+   "room": "bedSW",
+   "rotY": 0
+  },
+  {
+   "model": "nightstand",
+   "pos": [
+    -5.6,
+    7.0
+   ],
+   "room": "bedSW",
+   "rotY": 0
+  },
+  {
+   "model": "wardrobe",
+   "pos": [
+    -6.4,
+    5.0
+   ],
+   "room": "bedSW",
+   "rotY": 180
+  },
+  {
+   "ceiling": true,
+   "model": "ceiling_fan",
+   "pos": [
+    -6.4,
+    6.1
+   ],
+   "room": "bedSW",
+   "rotY": 0,
+   "spin": true
+  },
+  {
+   "model": "plant",
+   "pos": [
+    -8.6,
+    -6.6
+   ],
+   "room": "verNW",
+   "rotY": 0
+  },
+  {
+   "model": "plant",
+   "pos": [
+    -8.5,
+    6.9
+   ],
+   "room": "verSW",
+   "rotY": 0
+  }
+ ],
+ "B": [
+  {
+   "ceiling": true,
+   "model": "ceiling_fan",
+   "pos": [
+    0,
+    1.6
+   ],
+   "rotY": 0,
+   "spin": true,
+   "room": "living"
+  },
+  {
+   "model": "sofa",
+   "pos": [
+    0,
+    1.9
+   ],
+   "room": "living",
+   "rotY": 180
+  },
+  {
+   "model": "armchair",
+   "pos": [
+    -4.2,
+    4.0
+   ],
+   "room": "bedSW",
+   "rotY": 0
+  },
+  {
+   "model": "armchair",
+   "pos": [
+    4.2,
+    4.0
+   ],
+   "room": "bedSE",
+   "rotY": 0
+  },
+  {
+   "model": "coffee_table",
+   "pos": [
+    0,
+    1.0
+   ],
+   "room": "living",
+   "rotY": 0
+  },
+  {
+   "model": "rug",
+   "pos": [
+    0,
+    1.6
+   ],
+   "room": "living",
+   "rotY": 0
+  },
+  {
+   "model": "tv_stand",
+   "pos": [
+    -1.0,
+    0.28
+   ],
+   "room": "living",
+   "rotY": 180
+  },
+  {
+   "model": "tv",
+   "pos": [
+    -1.0,
+    0.33
+   ],
+   "room": "living",
+   "rotY": 180
+  },
+  {
+   "model": "plant",
+   "pos": [
+    1.4,
+    0.4
+   ],
+   "room": "living",
+   "rotY": 0
+  },
+  {
+   "model": "bookshelf",
+   "pos": [
+    4.4,
+    2.2
+   ],
+   "room": "bedE",
+   "rotY": -90
+  },
+  {
+   "model": "kitchen_counter",
+   "pos": [
+    -3.6,
+    0.6
+   ],
+   "room": "kitchen",
+   "rotY": 0
+  },
+  {
+   "model": "stove",
+   "pos": [
+    -2.4,
+    0.6
+   ],
+   "room": "kitchen",
+   "rotY": 0
+  },
+  {
+   "model": "fridge",
+   "pos": [
+    -4.3,
+    1.4
+   ],
+   "room": "kitchen",
+   "rotY": 90
+  },
+  {
+   "model": "sink",
+   "pos": [
+    -4.3,
+    0.6
+   ],
+   "room": "kitchen",
+   "rotY": 0
+  },
+  {
+   "model": "bed_double",
+   "pos": [
+    3.2,
+    1.8
+   ],
+   "room": "bedE",
+   "rotY": 90
+  },
+  {
+   "model": "nightstand",
+   "pos": [
+    4.3,
+    0.6
+   ],
+   "room": "bedE",
+   "rotY": 0
+  },
+  {
+   "model": "wardrobe",
+   "pos": [
+    2.2,
+    0.5
+   ],
+   "room": "bedE",
+   "rotY": 180
+  },
+  {
+   "model": "desk",
+   "pos": [
+    3.85,
+    0.5
+   ],
+   "room": "bedE",
+   "rotY": 0
+  },
+  {
+   "model": "chair_office",
+   "pos": [
+    3.0,
+    0.5
+   ],
+   "room": "bedE",
+   "rotY": 90
+  },
+  {
+   "ceiling": true,
+   "model": "ceiling_fan",
+   "pos": [
+    3.2,
+    1.8
+   ],
+   "room": "bedE",
+   "rotY": 0,
+   "spin": true
+  },
+  {
+   "model": "toilet_wc",
+   "pos": [
+    -3.9,
+    2.6
+   ],
+   "room": "toiletCommon",
+   "rotY": 180
+  },
+  {
+   "model": "sink",
+   "pos": [
+    -3.9,
+    2.0
+   ],
+   "room": "toiletCommon",
+   "rotY": 180
+  },
+  {
+   "model": "dining_table",
+   "pos": [
+    0,
+    5.3
+   ],
+   "room": "dining",
+   "rotY": 0
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    0,
+    4.4
+   ],
+   "room": "dining",
+   "rotY": 180
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    0,
+    6.05
+   ],
+   "room": "dining",
+   "rotY": 0
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -0.9,
+    5.3
+   ],
+   "room": "dining",
+   "rotY": 90
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    0.9,
+    5.3
+   ],
+   "room": "dining",
+   "rotY": -90
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    -0.35,
+    4.4
+   ],
+   "room": "dining",
+   "rotY": 180
+  },
+  {
+   "model": "dining_chair",
+   "pos": [
+    0.35,
+    4.4
+   ],
+   "room": "dining",
+   "rotY": 180
+  },
+  {
+   "model": "bed_double",
+   "pos": [
+    -2.23,
+    4.9
+   ],
+   "room": "bedSW",
+   "rotY": 180
+  },
+  {
+   "model": "nightstand",
+   "pos": [
+    -1.6,
+    3.7
+   ],
+   "room": "bedSW",
+   "rotY": 0
+  },
+  {
+   "model": "wardrobe",
+   "pos": [
+    -4.3,
+    4.1
+   ],
+   "room": "bedSW",
+   "rotY": -90
+  },
+  {
+   "ceiling": true,
+   "model": "ceiling_fan",
+   "pos": [
+    -2.23,
+    4.9
+   ],
+   "room": "bedSW",
+   "rotY": 0,
+   "spin": true
+  },
+  {
+   "model": "toilet_wc",
+   "pos": [
+    -3.9,
+    5.6
+   ],
+   "room": "toiletSW",
+   "rotY": 0
+  },
+  {
+   "model": "sink",
+   "pos": [
+    -3.9,
+    6.1
+   ],
+   "room": "toiletSW",
+   "rotY": 0
+  },
+  {
+   "model": "bed_double",
+   "pos": [
+    2.23,
+    4.9
+   ],
+   "room": "bedSE",
+   "rotY": 180
+  },
+  {
+   "model": "nightstand",
+   "pos": [
+    1.6,
+    3.7
+   ],
+   "room": "bedSE",
+   "rotY": 0
+  },
+  {
+   "model": "wardrobe",
+   "pos": [
+    4.3,
+    4.1
+   ],
+   "room": "bedSE",
+   "rotY": 90
+  },
+  {
+   "ceiling": true,
+   "model": "ceiling_fan",
+   "pos": [
+    2.23,
+    4.9
+   ],
+   "room": "bedSE",
+   "rotY": 0,
+   "spin": true
+  },
+  {
+   "model": "toilet_wc",
+   "pos": [
+    3.9,
+    5.6
+   ],
+   "room": "toiletSE",
+   "rotY": 0
+  },
+  {
+   "model": "sink",
+   "pos": [
+    3.9,
+    6.1
+   ],
+   "room": "toiletSE",
+   "rotY": 0
+  },
+  {
+   "model": "plant",
+   "pos": [
+    -4.2,
+    7.2
+   ],
+   "room": "verSW",
+   "rotY": 0
+  },
+  {
+   "model": "plant",
+   "pos": [
+    -1.0,
+    7.2
+   ],
+   "room": "verC",
+   "rotY": 0
+  },
+  {
+   "model": "plant",
+   "pos": [
+    1.0,
+    7.2
+   ],
+   "room": "verC",
+   "rotY": 0
+  },
+  {
+   "model": "plant",
+   "pos": [
+    4.2,
+    7.2
+   ],
+   "room": "verSE",
+   "rotY": 0
+  }
+ ],
+ "C": "mirror:A",
+ "colliders": {
+  "armchair": [
+   0.9,
+   0.9
+  ],
+  "bed_double": [
+   2.0,
+   2.2
+  ],
+  "bookshelf": [
+   0.9,
+   0.35
+  ],
+  "coffee_table": [
+   1.2,
+   0.6
+  ],
+  "desk": [
+   1.4,
+   0.7
+  ],
+  "dining_table": [
+   1.3,
+   0.9
+  ],
+  "fridge": [
+   0.7,
+   0.7
+  ],
+  "kitchen_counter": [
+   2.4,
+   0.6
+  ],
+  "sofa": [
+   2.2,
+   0.95
+  ],
+  "stove": [
+   0.6,
+   0.6
+  ],
+  "tv_stand": [
+   1.5,
+   0.45
+  ],
+  "wardrobe": [
+   1.2,
+   0.6
+  ]
+ },
+ "fit": {
+  "armchair": [
+   0.9,
+   0.95,
+   0.9
+  ],
+  "bed_double": [
+   1.9,
+   0.95,
+   2.2
+  ],
+  "bookshelf": [
+   0.9,
+   1.8,
+   0.35
+  ],
+  "ceiling_fan": [
+   1.2,
+   0.35,
+   1.2
+  ],
+  "chair_office": [
+   0.6,
+   1.0,
+   0.6
+  ],
+  "coffee_table": [
+   1.2,
+   0.45,
+   0.6
+  ],
+  "desk": [
+   1.4,
+   0.8,
+   0.7
+  ],
+  "dining_chair": [
+   0.5,
+   0.95,
+   0.5
+  ],
+  "dining_table": [
+   1.3,
+   0.8,
+   0.9
+  ],
+  "fridge": [
+   0.7,
+   1.8,
+   0.7
+  ],
+  "kitchen_counter": [
+   2.4,
+   0.9,
+   0.6
+  ],
+  "mirror": [
+   0.5,
+   0.7,
+   0.05
+  ],
+  "nightstand": [
+   0.5,
+   0.6,
+   0.45
+  ],
+  "plant": [
+   0.5,
+   0.9,
+   0.5
+  ],
+  "rug": [
+   2.4,
+   0.03,
+   1.8
+  ],
+  "sink": [
+   0.55,
+   0.85,
+   0.45
+  ],
+  "sofa": [
+   2.2,
+   0.95,
+   0.95
+  ],
+  "stove": [
+   0.6,
+   0.9,
+   0.6
+  ],
+  "table_lamp": [
+   0.3,
+   0.5,
+   0.3
+  ],
+  "toilet_wc": [
+   0.5,
+   0.7,
+   0.7
+  ],
+  "tv": [
+   1.2,
+   0.75,
+   0.12
+  ],
+  "tv_stand": [
+   1.5,
+   0.5,
+   0.45
+  ],
+  "wardrobe": [
+   1.2,
+   2.0,
+   0.6
+  ]
+ }
+}

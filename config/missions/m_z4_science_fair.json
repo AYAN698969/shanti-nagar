@@ -1,0 +1,102 @@
+{
+  "id": "m_z4_science_fair",
+  "kind": "main",
+  "zone": "z4",
+  "chapter": 4,
+  "title": {
+    "en": "The Science-Fair Prop",
+    "bn": "বিজ্ঞান মেলার জিনিস"
+  },
+  "giver": "npc_nusrat",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_nusrat",
+      "text": {
+        "en": "Talk to Nusrat at the school — the science fair needs a prop.",
+        "bn": "স্কুলে নুসরাতের সঙ্গে কথা বলো — বিজ্ঞান মেলার একটা জিনিস দরকার।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_nusrat_fair"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "talk",
+      "target": "npc_jamal",
+      "text": {
+        "en": "Ask Jamal at the electric shop in the bazaar for the spare motor.",
+        "bn": "বাজারে বৈদ্যুতিক দোকানে জামালের কাছে বাড়তি মোটরটা চাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_jamal_science"
+        },
+        {
+          "giveItem": "item_science_prop"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "goto",
+      "target": "loc_school",
+      "text": {
+        "en": "Carry the motor back to the school.",
+        "bn": "মোটরটা স্কুলে ফিরিয়ে নিয়ে যাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s4",
+      "type": "deliver",
+      "target": "npc_nusrat",
+      "text": {
+        "en": "Give the science-fair prop to Nusrat.",
+        "bn": "বিজ্ঞান মেলার জিনিসটা নুসরাতকে দাও।"
+      },
+      "optional": false,
+      "item": "item_science_prop"
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_nusrat",
+      "text": {
+        "en": "Tell Nusrat the fair is saved.",
+        "bn": "নুসরাতকে বলো মেলা বেঁচে গেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_nusrat_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 100,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

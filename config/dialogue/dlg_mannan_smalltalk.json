@@ -1,0 +1,59 @@
+{
+  "id": "dlg_mannan_smalltalk",
+  "speaker": "npc_mannan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Salaam! Mannan, porter, platform 1 — bags, boxes, baskets, I carry them all.",
+        "bn": "সালাম! মান্নান, কুলি, ১ নম্বর প্ল্যাটফর্ম — ব্যাগ, বাক্স, ঝুড়ি, সব আমি বই।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "My shoulders have carried half of Shanti Nagar to the train. The other half I am still waiting for.",
+        "bn": "আমার কাঁধে শান্তি নগরের অর্ধেক মানুষ ট্রেনে উঠেছে। বাকি অর্ধেকের জন্য এখনো অপেক্ষা করছি।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "A porter learns a town by its luggage. Heavy bags, light hearts — that is a holiday. Light bags, heavy hearts — that is a goodbye.",
+        "bn": "একজন কুলি শহরকে চেনে তার লাগেজ দিয়ে। ভারী ব্যাগ, হালকা মন — সেটা ছুটি। হালকা ব্যাগ, ভারী মন — সেটা বিদায়।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Your uncle never let me carry his bag. “Mannan,” he would say, “today I am the porter.” Then he would carry mine too.",
+        "bn": "তোমার চাচা কখনো আমাকে তার ব্যাগ বইতে দেননি। “মান্নান,” তিনি বলতেন, “আজ আমি কুলি।” তারপর আমারটাও বয়ে নিতেন।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "If you need a hand — or a strong back — you know where to find me. Platform 1, by the benches.",
+        "bn": "হাত দরকার হলে — বা শক্ত পিঠ — জানো আমাকে কোথায় পাবে। ১ নম্বর প্ল্যাটফর্ম, বেঞ্চের পাশে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "And if you see a traveller looking lost, point them to platform 2. Or better — walk them there yourself.",
+        "bn": "আর কোনো যাত্রীকে হারিয়ে যাওয়া দেখলে, ২ নম্বর প্ল্যাটফর্ম দেখিয়ে দিও। অথবা আরও ভালো — নিজে হেঁটে পৌঁছে দিও।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "dlg_salma_tea",
+  "speaker": "npc_salma",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Good morning! You are the new neighbour from flat 7B, yes?",
+        "bn": "শুভ সকাল! তুমি ৭বি ফ্ল্যাটের নতুন প্রতিবেশী, তাই না?"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Karim makes the best tea in the whole neighbourhood. Could you bring me a cup?",
+        "bn": "করিম পুরো মহল্লার সেরা চা বানায়। তুমি কি আমার জন্য এক কাপ আনতে পারবে?"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Will you help?",
+        "bn": "তুমি কি সাহায্য করবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Happy to! One cup coming up.",
+            "bn": "খুশি মনে! এক কাপ চা আসছে।"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "And for anyone else?",
+            "bn": "আর কারো জন্য?"
+          },
+          "next": "n5"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Thank you! Mina in the lobby would like a cup too, if you do not mind.",
+        "bn": "ধন্যবাদ! লবিতে থাকা মিনাও এক কাপ চাইবে, যদি তোমার আপত্তি না থাকে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Yes — Mina in the lobby also waits for her morning tea. Two cups, then!",
+        "bn": "হ্যাঁ — লবির মিনাও তার সকালের চায়ের অপেক্ষায় থাকে। তাহলে দুই কাপ!"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_salma",
+      "text": {
+        "en": "Karim is at his stall. Tell him Salma sent you. He will know what to do.",
+        "bn": "করিম তার দোকানে আছে। তাকে বলো সালমা পাঠিয়েছে। সে জানে কী করতে হবে।"
+      }
+    }
+  ]
+}

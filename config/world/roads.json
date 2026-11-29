@@ -1,0 +1,796 @@
+{
+  "nodes": [
+    {
+      "id": "loc_tower",
+      "x": -375,
+      "z": -410
+    },
+    {
+      "id": "loc_tower_front",
+      "x": -375,
+      "z": -365
+    },
+    {
+      "id": "loc_tower_door",
+      "x": -375,
+      "z": -385
+    },
+    {
+      "id": "loc_lift",
+      "x": -373,
+      "z": -392
+    },
+    {
+      "id": "loc_flat_7b",
+      "x": -375,
+      "z": -380
+    },
+    {
+      "id": "loc_tea_stall",
+      "x": -366,
+      "z": -368
+    },
+    {
+      "id": "loc_grocery",
+      "x": -270,
+      "z": -257
+    },
+    {
+      "id": "loc_bazaar",
+      "x": 20,
+      "z": -400
+    },
+    {
+      "id": "loc_rickshaw_stand",
+      "x": -100,
+      "z": -270
+    },
+    {
+      "id": "loc_pharmacy",
+      "x": 150,
+      "z": -300
+    },
+    {
+      "id": "loc_ghat",
+      "x": -400,
+      "z": 340
+    },
+    {
+      "id": "loc_fish_market",
+      "x": -150,
+      "z": 340
+    },
+    {
+      "id": "loc_ferry",
+      "x": 100,
+      "z": 340
+    },
+    {
+      "id": "loc_park",
+      "x": 400,
+      "z": -420
+    },
+    {
+      "id": "loc_school",
+      "x": 325,
+      "z": -252
+    },
+    {
+      "id": "loc_clinic",
+      "x": 525,
+      "z": -252
+    },
+    {
+      "id": "loc_station",
+      "x": 400,
+      "z": -20
+    },
+    {
+      "id": "loc_booking_hall",
+      "x": 325,
+      "z": 118
+    },
+    {
+      "id": "loc_old_courtyard",
+      "x": -450,
+      "z": 0
+    },
+    {
+      "id": "loc_rooftop",
+      "x": -280,
+      "z": 80
+    },
+    {
+      "id": "j_tower_lane",
+      "x": -375,
+      "z": -180
+    },
+    {
+      "id": "j_ns_tea",
+      "x": -180,
+      "z": -270
+    },
+    {
+      "id": "j_main_w",
+      "x": -180,
+      "z": -180
+    },
+    {
+      "id": "j_main_e",
+      "x": 220,
+      "z": -180
+    },
+    {
+      "id": "j_bazaar_w",
+      "x": -180,
+      "z": -400
+    },
+    {
+      "id": "j_park_n",
+      "x": 400,
+      "z": -560
+    },
+    {
+      "id": "j_station_n",
+      "x": 400,
+      "z": -180
+    },
+    {
+      "id": "j_station_s",
+      "x": 400,
+      "z": 180
+    },
+    {
+      "id": "j_ghat_w",
+      "x": -180,
+      "z": 180
+    },
+    {
+      "id": "j_ghat_e",
+      "x": 220,
+      "z": 180
+    },
+    {
+      "id": "j_ghat_link",
+      "x": -400,
+      "z": 180
+    },
+    {
+      "id": "j_lane_z6",
+      "x": -200,
+      "z": 0
+    },
+    {
+      "id": "loc_sweets_shop",
+      "x": 60,
+      "z": -378
+    },
+    {
+      "id": "loc_cloth_shop",
+      "x": -40,
+      "z": -378
+    },
+    {
+      "id": "loc_electric_shop",
+      "x": 110,
+      "z": -378
+    },
+    {
+      "id": "loc_stall_veg",
+      "x": -20,
+      "z": -406
+    },
+    {
+      "id": "loc_stall_cloth",
+      "x": -70,
+      "z": -406
+    },
+    {
+      "id": "loc_stall_flower",
+      "x": 100,
+      "z": -406
+    },
+    {
+      "id": "loc_basket",
+      "x": -120,
+      "z": -408
+    },
+    {
+      "id": "loc_generator",
+      "x": 30,
+      "z": -425
+    },
+    {
+      "id": "loc_sweets_door",
+      "x": 60,
+      "z": -380.5
+    },
+    {
+      "id": "loc_cloth_door",
+      "x": -40,
+      "z": -380.5
+    },
+    {
+      "id": "loc_electric_door",
+      "x": 110,
+      "z": -380.5
+    },
+    {
+      "id": "loc_pharmacy_door",
+      "x": 150,
+      "z": -302.5
+    },
+    {
+      "id": "loc_tea_house",
+      "x": -250,
+      "z": 342
+    },
+    {
+      "id": "loc_boat_shed",
+      "x": -370,
+      "z": 360
+    },
+    {
+      "id": "loc_boat_door",
+      "x": -370,
+      "z": 348.5
+    },
+    {
+      "id": "loc_boat_jalil",
+      "x": -385,
+      "z": 415
+    },
+    {
+      "id": "loc_ghat_steps",
+      "x": -400,
+      "z": 400
+    },
+    {
+      "id": "loc_bridge_north",
+      "x": 200,
+      "z": 415
+    },
+    {
+      "id": "loc_bridge",
+      "x": 200,
+      "z": 470
+    },
+    {
+      "id": "loc_far_bank",
+      "x": 200,
+      "z": 545
+    },
+    {
+      "id": "loc_lost_net",
+      "x": -320,
+      "z": 360
+    },
+    {
+      "id": "loc_ferry_boat",
+      "x": 100,
+      "z": 363
+    },
+    {
+      "id": "loc_cricket_pitch",
+      "x": 440,
+      "z": -430
+    },
+    {
+      "id": "loc_bird_1",
+      "x": 360,
+      "z": -470
+    },
+    {
+      "id": "loc_bird_2",
+      "x": 480,
+      "z": -380
+    },
+    {
+      "id": "loc_bird_3",
+      "x": 420,
+      "z": -530
+    },
+    {
+      "id": "loc_litter_1",
+      "x": 380,
+      "z": -400
+    },
+    {
+      "id": "loc_litter_2",
+      "x": 465,
+      "z": -445
+    },
+    {
+      "id": "loc_litter_3",
+      "x": 420,
+      "z": -360
+    },
+    {
+      "id": "loc_homework_bag",
+      "x": 390,
+      "z": -410
+    },
+    {
+      "id": "loc_kite_roof",
+      "x": 330,
+      "z": -238
+    },
+    {
+      "id": "loc_school_door",
+      "x": 325,
+      "z": -240.5
+    },
+    {
+      "id": "loc_clinic_door",
+      "x": 525,
+      "z": -240.5
+    },
+    {
+      "id": "loc_station_hall",
+      "x": 430,
+      "z": -2
+    },
+    {
+      "id": "loc_station_door",
+      "x": 413,
+      "z": -2
+    },
+    {
+      "id": "loc_booking_door",
+      "x": 341,
+      "z": 116
+    },
+    {
+      "id": "loc_platform_1",
+      "x": 462,
+      "z": 0
+    },
+    {
+      "id": "loc_platform_2",
+      "x": 510,
+      "z": 0
+    },
+    {
+      "id": "loc_train",
+      "x": 486,
+      "z": 10
+    },
+    {
+      "id": "loc_footbridge",
+      "x": 486,
+      "z": 55
+    },
+    {
+      "id": "loc_bus_stand",
+      "x": 345,
+      "z": 170
+    },
+    {
+      "id": "loc_bus_shop_a",
+      "x": 315,
+      "z": 165
+    },
+    {
+      "id": "loc_bus_shop_b",
+      "x": 345,
+      "z": 165
+    },
+    {
+      "id": "loc_bus_shop_c",
+      "x": 375,
+      "z": 165
+    },
+    {
+      "id": "loc_luggage_left",
+      "x": 455,
+      "z": -30
+    },
+    {
+      "id": "loc_courtyard_house",
+      "x": -450,
+      "z": 18
+    },
+    {
+      "id": "loc_courtyard_door",
+      "x": -450,
+      "z": 6.5
+    },
+    {
+      "id": "loc_sakib_house",
+      "x": -280,
+      "z": 98
+    },
+    {
+      "id": "loc_sakib_door",
+      "x": -280,
+      "z": 86.5
+    },
+    {
+      "id": "loc_home2",
+      "x": -325,
+      "z": 22
+    },
+    {
+      "id": "loc_home2_door",
+      "x": -325,
+      "z": 10.5
+    },
+    {
+      "id": "loc_garden_bed_a",
+      "x": -292,
+      "z": 82
+    },
+    {
+      "id": "loc_garden_bed_b",
+      "x": -280,
+      "z": 82
+    },
+    {
+      "id": "loc_garden_bed_c",
+      "x": -268,
+      "z": 82
+    }
+  ],
+  "edges": [
+    [
+      "loc_tower",
+      "loc_tower_door"
+    ],
+    [
+      "loc_tower_door",
+      "loc_tower_front"
+    ],
+    [
+      "loc_tower_front",
+      "j_tower_lane"
+    ],
+    [
+      "loc_lift",
+      "loc_flat_7b"
+    ],
+    [
+      "loc_tower_door",
+      "loc_lift"
+    ],
+    [
+      "loc_tea_stall",
+      "loc_tower_front"
+    ],
+    [
+      "loc_grocery",
+      "j_ns_tea"
+    ],
+    [
+      "j_ns_tea",
+      "j_main_w"
+    ],
+    [
+      "j_tower_lane",
+      "j_main_w"
+    ],
+    [
+      "j_main_w",
+      "j_main_e"
+    ],
+    [
+      "j_main_e",
+      "j_station_n"
+    ],
+    [
+      "j_station_n",
+      "j_station_s"
+    ],
+    [
+      "j_station_s",
+      "j_ghat_e"
+    ],
+    [
+      "j_ghat_e",
+      "j_ghat_w"
+    ],
+    [
+      "j_ghat_w",
+      "j_ghat_link"
+    ],
+    [
+      "j_ghat_link",
+      "loc_ghat"
+    ],
+    [
+      "loc_ghat",
+      "loc_fish_market"
+    ],
+    [
+      "loc_fish_market",
+      "loc_ferry"
+    ],
+    [
+      "j_bazaar_w",
+      "loc_bazaar"
+    ],
+    [
+      "loc_bazaar",
+      "loc_rickshaw_stand"
+    ],
+    [
+      "loc_rickshaw_stand",
+      "j_ns_tea"
+    ],
+    [
+      "j_bazaar_w",
+      "j_main_w"
+    ],
+    [
+      "loc_pharmacy",
+      "j_main_e"
+    ],
+    [
+      "loc_park",
+      "j_park_n"
+    ],
+    [
+      "j_park_n",
+      "j_main_e"
+    ],
+    [
+      "loc_school",
+      "j_main_e"
+    ],
+    [
+      "loc_clinic",
+      "j_main_e"
+    ],
+    [
+      "loc_station",
+      "j_station_n"
+    ],
+    [
+      "loc_booking_hall",
+      "j_station_s"
+    ],
+    [
+      "loc_old_courtyard",
+      "j_lane_z6"
+    ],
+    [
+      "j_lane_z6",
+      "j_ghat_w"
+    ],
+    [
+      "loc_rooftop",
+      "j_lane_z6"
+    ],
+    [
+      "j_main_w",
+      "j_ghat_w"
+    ],
+    [
+      "loc_sweets_shop",
+      "loc_bazaar"
+    ],
+    [
+      "loc_cloth_shop",
+      "loc_bazaar"
+    ],
+    [
+      "loc_electric_shop",
+      "loc_bazaar"
+    ],
+    [
+      "loc_stall_veg",
+      "loc_bazaar"
+    ],
+    [
+      "loc_stall_cloth",
+      "j_bazaar_w"
+    ],
+    [
+      "loc_stall_flower",
+      "loc_bazaar"
+    ],
+    [
+      "loc_basket",
+      "j_bazaar_w"
+    ],
+    [
+      "loc_generator",
+      "loc_bazaar"
+    ],
+    [
+      "loc_sweets_door",
+      "loc_bazaar"
+    ],
+    [
+      "loc_cloth_door",
+      "loc_bazaar"
+    ],
+    [
+      "loc_electric_door",
+      "loc_bazaar"
+    ],
+    [
+      "loc_pharmacy_door",
+      "j_main_e"
+    ],
+    [
+      "loc_tea_house",
+      "loc_fish_market"
+    ],
+    [
+      "loc_boat_shed",
+      "loc_ghat"
+    ],
+    [
+      "loc_boat_door",
+      "loc_boat_shed"
+    ],
+    [
+      "loc_ghat_steps",
+      "loc_ghat"
+    ],
+    [
+      "loc_boat_jalil",
+      "loc_ghat_steps"
+    ],
+    [
+      "loc_lost_net",
+      "loc_fish_market"
+    ],
+    [
+      "loc_ferry_boat",
+      "loc_ferry"
+    ],
+    [
+      "loc_bridge_north",
+      "loc_ferry_boat"
+    ],
+    [
+      "loc_bridge",
+      "loc_bridge_north"
+    ],
+    [
+      "loc_far_bank",
+      "loc_bridge"
+    ],
+    [
+      "loc_cricket_pitch",
+      "loc_park"
+    ],
+    [
+      "loc_bird_1",
+      "loc_park"
+    ],
+    [
+      "loc_bird_2",
+      "loc_park"
+    ],
+    [
+      "loc_bird_3",
+      "loc_park"
+    ],
+    [
+      "loc_litter_1",
+      "loc_park"
+    ],
+    [
+      "loc_litter_2",
+      "loc_cricket_pitch"
+    ],
+    [
+      "loc_litter_3",
+      "loc_park"
+    ],
+    [
+      "loc_homework_bag",
+      "loc_park"
+    ],
+    [
+      "loc_kite_roof",
+      "loc_school"
+    ],
+    [
+      "loc_school_door",
+      "loc_school"
+    ],
+    [
+      "loc_clinic_door",
+      "loc_clinic"
+    ],
+    [
+      "loc_station_hall",
+      "loc_station"
+    ],
+    [
+      "loc_station_door",
+      "loc_station"
+    ],
+    [
+      "loc_platform_1",
+      "loc_station"
+    ],
+    [
+      "loc_platform_1",
+      "loc_train"
+    ],
+    [
+      "loc_platform_1",
+      "loc_footbridge"
+    ],
+    [
+      "loc_platform_2",
+      "loc_footbridge"
+    ],
+    [
+      "loc_footbridge",
+      "loc_train"
+    ],
+    [
+      "loc_bus_stand",
+      "loc_booking_hall"
+    ],
+    [
+      "loc_bus_shop_a",
+      "loc_bus_stand"
+    ],
+    [
+      "loc_bus_shop_b",
+      "loc_bus_stand"
+    ],
+    [
+      "loc_bus_shop_c",
+      "loc_bus_stand"
+    ],
+    [
+      "loc_luggage_left",
+      "loc_platform_1"
+    ],
+    [
+      "loc_booking_door",
+      "loc_booking_hall"
+    ],
+    [
+      "loc_train",
+      "loc_platform_2"
+    ],
+    [
+      "loc_courtyard_house",
+      "loc_courtyard_door"
+    ],
+    [
+      "loc_courtyard_door",
+      "loc_old_courtyard"
+    ],
+    [
+      "loc_sakib_house",
+      "loc_sakib_door"
+    ],
+    [
+      "loc_sakib_door",
+      "loc_rooftop"
+    ],
+    [
+      "loc_home2",
+      "loc_home2_door"
+    ],
+    [
+      "loc_home2_door",
+      "loc_old_courtyard"
+    ],
+    [
+      "loc_garden_bed_a",
+      "loc_rooftop"
+    ],
+    [
+      "loc_garden_bed_b",
+      "loc_rooftop"
+    ],
+    [
+      "loc_garden_bed_c",
+      "loc_rooftop"
+    ],
+    [
+      "loc_old_courtyard",
+      "loc_rooftop"
+    ]
+  ]
+}

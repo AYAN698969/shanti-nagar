@@ -1,0 +1,93 @@
+{
+  "id": "m_z4_park_cleanup",
+  "kind": "side",
+  "zone": "z4",
+  "chapter": null,
+  "title": {
+    "en": "Clean the Park",
+    "bn": "পার্ক পরিষ্কার"
+  },
+  "giver": "npc_rashed",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Talk to Rashed — the park needs cleaning after the match.",
+        "bn": "রাশেদের সঙ্গে কথা বলো — ম্যাচের পর পার্ক পরিষ্কার করতে হবে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rashed_cleanup"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "collect",
+      "target": "item_litter_1",
+      "text": {
+        "en": "Pick up the litter by the park bench.",
+        "bn": "পার্কের বেঞ্চের কাছের আবর্জনা তুলে নাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "collect",
+      "target": "item_litter_2",
+      "text": {
+        "en": "Pick up the litter by the cricket pitch.",
+        "bn": "ক্রিকেট পিচের কাছের আবর্জনা তুলে নাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s4",
+      "type": "collect",
+      "target": "item_litter_3",
+      "text": {
+        "en": "Pick up the litter along the park path.",
+        "bn": "পার্কের পথের ধারের আবর্জনা তুলে নাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Tell Rashed the park is clean again.",
+        "bn": "রাশেদকে বলো পার্ক আবার পরিষ্কার হয়ে গেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rashed_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 80,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "dlg_arif_homework",
+  "speaker": "npc_arif",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Oh no, oh no. Miss Nusrat will be SO angry. I lost my homework bag!",
+        "bn": "ওহ না, ওহ না। মিস নুসরাত খুব রেগে যাবেন। আমি আমার হোমওয়ার্কের ব্যাগ হারিয়ে ফেলেছি!"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "It had all my homework inside — maths, science, everything. I had it after school, then I played cricket in the park, and then... it was gone.",
+        "bn": "ভেতরে আমার সব হোমওয়ার্ক ছিল — গণিত, বিজ্ঞান, সবকিছু। স্কুলের পর এটা আমার কাছে ছিল, তারপর পার্কে ক্রিকেট খেললাম, আর তারপর... এটা নেই।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "I think I left it on the bench near the park gate. Or under the big tree. Or... I do not remember. I was running to bat!",
+        "bn": "মনে হয় পার্কের গেটের কাছের বেঞ্চে রেখেছি। অথবা বড় গাছের নিচে। অথবা... মনে নেই। আমি ব্যাট করতে দৌড়াচ্ছিলাম!"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Please help me look. If Miss Nusrat sees me without homework again, she will make me write it twice!",
+        "bn": "দয়া করে খুঁজতে সাহায্য করো। মিস নুসরাত আবার হোমওয়ার্ক ছাড়া দেখলে আমাকে দ্বিগুণ লিখতে বলবেন!"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Will you help me find it?",
+        "bn": "তুমি কি এটা খুঁজতে সাহায্য করবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Let’s retrace your steps — park first!",
+            "bn": "চলো তোমার পথ ধরে ফিরে যাই — প্রথমে পার্ক!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "Did you check your classroom?",
+            "bn": "তোমার ক্লাসরুমে দেখেছ?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Yes! The bench by the gate first — I sat there to tie my shoe. Then the tree where we keep the bats!",
+        "bn": "হ্যাঁ! প্রথমে গেটের পাশের বেঞ্চ — সেখানে বসে আমি জুতোর ফিতা বেঁধেছিলাম। তারপর সেই গাছ যেখানে আমরা ব্যাট রাখি!"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Miss Nusrat checked — it is not there. It has to be in the park. I can feel it — my maths book is calling me!",
+        "bn": "মিস নুসরাত দেখেছেন — সেখানে নেই। এটা পার্কেই থাকবে। আমি বুঝতে পারছি — আমার গণিত বই আমাকে ডাকছে!"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Look around the park — the bench, the big tree, the cricket ground. Bring my bag back to me!",
+        "bn": "পার্কের চারদিকে দেখো — বেঞ্চ, বড় গাছ, ক্রিকেট মাঠ। আমার ব্যাগটা আমার কাছে ফিরিয়ে এনো!"
+      }
+    }
+  ]
+}

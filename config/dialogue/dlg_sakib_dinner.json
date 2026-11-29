@@ -1,0 +1,59 @@
+{
+  "id": "dlg_sakib_dinner",
+  "speaker": "npc_sakib",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Good, you came! Dadi is expecting dinner at the courtyard house tonight, and I promised to bring it.",
+        "bn": "ভালো হয়েছে, এসেছ! আজ রাতে উঠোনের বাড়িতে দাদি রাতের খাবারের অপেক্ষায় আছেন, আর আমি এনে দেওয়ার কথা দিয়েছি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "The box is ready at Mithu's sweets shop in the bazaar. He kept it warm for us — he always does.",
+        "bn": "বাক্সটা বাজারে মিঠুর মিষ্টির দোকানে তৈরি আছে। সে আমাদের জন্য গরম রেখেছে — সে সবসময় রাখে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "But my rooftop garden is thirsty and Dadi hates waiting. If the food gets cold, she will pretend not to mind — and that is worse.",
+        "bn": "কিন্তু আমার ছাদের বাগান পিপাসার্ত, আর দাদি অপেক্ষা করতে পছন্দ করেন না। খাবার ঠান্ডা হলে তিনি এমন ভান করবেন যেন কিছু মনে করেননি — আর সেটা আরো খারাপ।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "So please — run to the bazaar, take the box from Mithu, and bring it straight back here. No stopping for tea!",
+        "bn": "তাই দয়া করে — বাজারে ছুটে যাও, মিঠুর কাছ থেকে বাক্সটা নাও, আর সোজা এখানে ফিরে এসো। চায়ের জন্য থেমো না!"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Dadi says a warm meal shared in a courtyard tastes better than any feast in a big house. I think she is right.",
+        "bn": "দাদি বলেন, উঠোনে বসে গরম খাবার ভাগ করে খাওয়া বড় বাড়ির যেকোনো ভোজের চেয়ে ভালো লাগে। আমার মনে হয় তিনি ঠিক বলেন।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Go fast, my friend. The courtyard is hungry, and the evening is coming.",
+        "bn": "তাড়াতাড়ি যাও, বন্ধু। উঠোন ক্ষুধার্ত, আর সন্ধ্যা আসছে।"
+      }
+    }
+  ]
+}

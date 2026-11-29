@@ -1,0 +1,74 @@
+{
+ "id": "m_z2_bargain",
+ "kind": "side",
+ "zone": "z2",
+ "chapter": null,
+ "title": {
+  "en": "Bargain at the Cloth Shop",
+  "bn": "কাপড়ের দোকানে দরদাম"
+ },
+ "giver": "npc_fatema",
+ "requires": {
+  "missions": [
+   "m_z1_tin_box"
+  ],
+  "flags": [],
+  "timeBlocks": []
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_fatema",
+   "text": {
+    "en": "Talk to Fatema at the cloth shop.",
+    "bn": "কাপড়ের দোকানে ফাতেমার সঙ্গে কথা বলো।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_fatema_bargain"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "minigame",
+   "target": "npc_fatema",
+   "text": {
+    "en": "Bargain with Fatema — agree at ৳350 or less to win.",
+    "bn": "ফাতেমার সঙ্গে দরদাম করো — ৳৩৫০ বা তার কমে রাজি হলে জিতবে।"
+   },
+   "optional": false,
+   "game": "bargain_fatema"
+  },
+  {
+   "id": "s3",
+   "type": "talk",
+   "target": "npc_fatema",
+   "text": {
+    "en": "Talk to Fatema after the bargain.",
+    "bn": "দরদামের পর ফাতেমার সঙ্গে কথা বলো।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_fatema_thanks"
+    }
+   ]
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 80,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

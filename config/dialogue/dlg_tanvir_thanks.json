@@ -1,0 +1,59 @@
+{
+  "id": "dlg_tanvir_thanks",
+  "speaker": "npc_tanvir",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "These are beautiful! Look at the brickwork — you can see every brick, every crack, every year.",
+        "bn": "এগুলো দারুণ! ইটের কাজটা দেখো — প্রত্যেকটা ইট, প্রত্যেকটা ফাটল, প্রত্যেকটা বছর দেখা যাচ্ছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "The courtyard house looks like it is smiling in this one. I did not know a house could smile.",
+        "bn": "এই ছবিতে উঠোনের বাড়িটা হাসছে মনে হচ্ছে। আমি জানতাম না একটা বাড়িও হাসতে পারে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "And the rooftop shot — the lanes, the washing lines, the water tanks. That is the Old Town, exactly as it is.",
+        "bn": "আর ছাদের ছবিটা — গলি, কাপড় শুকানোর দড়ি, পানির ট্যাঙ্ক। এটাই পুরনো শহর, ঠিক যেমনটা।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "My album is complete now. Six zones, forty missions of memories — and the Old Town was the missing page.",
+        "bn": "আমার অ্যালবাম এখন সম্পূর্ণ। ছয়টা জোন, চল্লিশটা মিশনের স্মৃতি — আর পুরনো শহর ছিল হারানো পাতাটা।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "Thank you, neighbour. When the book of Shanti Nagar is written, your photos will be on the first page.",
+        "bn": "ধন্যবাদ, প্রতিবেশী। শান্তি নগরের বই লেখা হলে তোমার ছবিগুলো প্রথম পাতায় থাকবে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_tanvir",
+      "text": {
+        "en": "Keep the camera eye sharp. There is always one more beautiful corner in this town waiting for you.",
+        "bn": "ক্যামেরার চোখ ধারালো রেখো। এই শহরে সবসময় আরো একটা সুন্দর কোণ তোমার অপেক্ষায় আছে।"
+      }
+    }
+  ]
+}

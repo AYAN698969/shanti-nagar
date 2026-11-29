@@ -1,0 +1,74 @@
+{
+  "id": "dlg_rahim_keys",
+  "speaker": "npc_rahim",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "Here are the keys to flat 7B. Your uncle kept them safe with me.",
+        "bn": "এই নাও ৭বি ফ্ল্যাটের চাবি। তোমার চাচা চাবিগুলো আমার কাছে নিরাপদে রেখেছিলেন।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "The flat has been waiting for you. Inside you will find a small tin box.",
+        "bn": "ফ্ল্যাটটি তোমার জন্য অপেক্ষা করছিল। ভেতরে একটা ছোট টিনের বাক্স পাবে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "What do you want to know?",
+        "bn": "তুমি কী জানতে চাও?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "A tin box? What is inside it?",
+            "bn": "টিনের বাক্স? ভেতরে কী আছে?"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "Thank you, Rahim. I will go and see.",
+            "bn": "ধন্যবাদ, রহিম। আমি গিয়ে দেখছি।"
+          },
+          "next": "n5"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "I never opened it. Your uncle said it is for family only. Go and see for yourself.",
+        "bn": "আমি কখনো খুলিনি। তোমার চাচা বলেছিলেন এটা শুধু পরিবারের জন্য। নিজে গিয়ে দেখো।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "If you need anything, just ask. The neighbours here are like family.",
+        "bn": "কিছু দরকার হলে শুধু বলো। এখানকার প্রতিবেশীরা পরিবারের মতো।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_rahim",
+      "text": {
+        "en": "Go on, then. Flat 7B, seventh floor. Welcome home.",
+        "bn": "তাহলে যাও। ৭বি ফ্ল্যাট, সাত তলা। বাড়িতে স্বাগতম।"
+      }
+    }
+  ]
+}

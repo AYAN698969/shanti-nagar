@@ -1,0 +1,99 @@
+{
+  "id": "m_z4_lost_homework",
+  "kind": "side",
+  "zone": "z4",
+  "chapter": null,
+  "title": {
+    "en": "Lost Homework",
+    "bn": "হারানো হোমওয়ার্ক"
+  },
+  "giver": "npc_arif",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_arif",
+      "text": {
+        "en": "Talk to Arif — he lost his homework bag.",
+        "bn": "আরিফের সঙ্গে কথা বলো — সে তার হোমওয়ার্কের ব্যাগ হারিয়েছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_arif_homework"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_park",
+      "text": {
+        "en": "Retrace Arif’s steps to the park.",
+        "bn": "আরিফের পথ ধরে পার্কে যাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "collect",
+      "target": "item_homework_bag",
+      "text": {
+        "en": "Find the homework bag in the park.",
+        "bn": "পার্কে হোমওয়ার্কের ব্যাগটা খুঁজে বের করো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_homework_bag"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "deliver",
+      "target": "npc_arif",
+      "text": {
+        "en": "Return the homework bag to Arif.",
+        "bn": "হোমওয়ার্কের ব্যাগটা আরিফকে ফিরিয়ে দাও।"
+      },
+      "optional": false,
+      "item": "item_homework_bag"
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_arif",
+      "text": {
+        "en": "Tell Arif his homework is safe.",
+        "bn": "আরিফকে বলো তার হোমওয়ার্ক নিরাপদে আছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_arif_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 60,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

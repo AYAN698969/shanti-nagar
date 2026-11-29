@@ -1,0 +1,83 @@
+{
+ "id": "dlg_nasrin_basket",
+ "speaker": "npc_nasrin",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_nasrin",
+   "text": {
+    "en": "Oh, what a morning! I was shopping in the bazaar, and I lost my basket somewhere between the stalls.",
+    "bn": "আহ, কী সকাল! আমি বাজারে কেনাকাটা করছিলাম, আর স্টলগুলোর মাঝখানে কোথাও আমার ঝুড়িটা হারিয়ে ফেলেছি।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_nasrin",
+   "text": {
+    "en": "It is my favourite basket — my mother wove it, and it has my vegetables in it.",
+    "bn": "এটা আমার সবচেয়ে প্রিয় ঝুড়ি — আমার মা এটা বুনেছিলেন, আর এতে আমার সবজি আছে।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_nasrin",
+   "text": {
+    "en": "I last had it near the vegetable stall. After that… I don't remember. My memory is like a sieve these days.",
+    "bn": "সবজির স্টলের কাছে শেষবার এটা আমার হাতে ছিল। তারপর… মনে নেই। আজকাল আমার স্মৃতি চালুনির মতো।"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_nasrin",
+   "text": {
+    "en": "Will you help an old neighbour find it?",
+    "bn": "তুমি কি এক বুড়ো প্রতিবেশীকে এটা খুঁজে পেতে সাহায্য করবে?"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "Don't worry, I'll find it.",
+      "bn": "চিন্তা কোরো না, আমি খুঁজে পাবো।"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "What does it look like?",
+      "bn": "এটা দেখতে কেমন?"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_nasrin",
+   "text": {
+    "en": "Thank you, child. You have a kind heart. Check near the stalls — someone may have moved it.",
+    "bn": "ধন্যবাদ, বাবা। তোমার মন খুব ভালো। স্টলগুলোর কাছে খুঁজে দেখো — কেউ হয়তো এটা সরিয়েছে।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_nasrin",
+   "text": {
+    "en": "A brown woven basket, with green mangoes… no, vegetables! Carrots and greens, I think.",
+    "bn": "একটা বাদামি বোনা ঝুড়ি, ভেতরে সবুজ আম… না, সবজি! গাজর আর শাক, মনে হয়।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_nasrin",
+   "text": {
+    "en": "If you find it, bring it back to me at the grocery. I will be so grateful.",
+    "bn": "যদি পাও, মুদি দোকানে আমার কাছে ফিরিয়ে এনো। আমি খুব কৃতজ্ঞ হবো।"
+   }
+  }
+ ]
+}

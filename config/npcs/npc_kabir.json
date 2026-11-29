@@ -1,0 +1,42 @@
+[
+  {
+    "id": "npc_kabir",
+    "name": {
+      "en": "Kabir",
+      "bn": "কবির"
+    },
+    "age": 42,
+    "role": "Clinic doctor",
+    "look": {
+      "base": "man",
+      "skin": 2,
+      "shirt": "white",
+      "hair": "short_black"
+    },
+    "home": "z4",
+    "homeLocation": "loc_clinic",
+    "placements": {
+      "morning": {
+        "location": "loc_clinic"
+      },
+      "afternoon": {
+        "location": "loc_clinic"
+      },
+      "evening": {
+        "location": "loc_clinic"
+      },
+      "night": {
+        "location": "loc_clinic"
+      }
+    },
+    "dialogues": [
+      "dlg_kabir_smalltalk",
+      "dlg_kabir_clinic",
+      "dlg_kabir_thanks"
+    ],
+    "givesMissions": [
+      "m_z4_clinic_run"
+    ],
+    "relationships": []
+  }
+]

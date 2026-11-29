@@ -1,0 +1,92 @@
+{
+  "id": "dlg_kabir_clinic",
+  "speaker": "npc_kabir",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Welcome to the clinic. I am Dr Kabir — one doctor, one room, and a whole neighbourhood to look after.",
+        "bn": "ক্লিনিকে স্বাগতম। আমি ডা. কবির — একজন ডাক্তার, একটা ঘর, আর দেখাশোনার জন্য পুরো একটা মহল্লা।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "A neighbour down the lane has a fever, and I am out of the medicine she needs. The bazaar pharmacy has it — Shirin keeps a bottle aside for me.",
+        "bn": "গলির এক প্রতিবেশীর জ্বর হয়েছে, আর তার দরকারি ওষুধ আমার শেষ। বাজারের ফার্মেসিতে আছে — শিরিন আমার জন্য একটা বোতল আলাদা করে রাখে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Go to Shirin, tell her it is for Dr Kabir’s fever patient, and bring the bottles back here. Quickly, please — fevers do not wait.",
+        "bn": "শিরিনের কাছে যাও, বলো এটা ডা. কবিরের জ্বরের রোগীর জন্য, আর বোতলগুলো এখানে নিয়ে এসো। তাড়াতাড়ি, দয়া করে — জ্বর অপেক্ষা করে না।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "While you are out, drink some water yourself. The sun is strong today, and a helper who falls ill helps no one.",
+        "bn": "বাইরে যাওয়ার সময় নিজেও কিছু পানি খেয়ে যাও। আজ রোদ খুব কড়া, আর অসুস্থ সাহায্যকারী কাউকে সাহায্য করতে পারে না।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Will you fetch the medicine?",
+        "bn": "তুমি কি ওষুধটা আনবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "On my way — Shirin’s pharmacy!",
+            "bn": "যাচ্ছি — শিরিনের ফার্মেসি!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "Which medicine is it?",
+            "bn": "কোন ওষুধ?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Good! Shirin’s pharmacy, in the bazaar — tell her Dr Kabir sent you. She will know the bottle at once.",
+        "bn": "ভালো! বাজারে শিরিনের ফার্মেসি — বলো ডা. কবির পাঠিয়েছেন। সে সঙ্গে সঙ্গে বোতলটা চিনবে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Fever medicine — two small bottles with white caps. Shirin keeps them on the counter for me. Just ask for Dr Kabir’s bottles.",
+        "bn": "জ্বরের ওষুধ — সাদা ঢাকনাসহ দুটি ছোট বোতল। শিরিন আমার জন্য কাউন্টারে রাখে। শুধু ডা. কবিরের বোতল চাও।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Hurry to the pharmacy and back. A fever patient is waiting, and so is my thanks.",
+        "bn": "তাড়াতাড়ি ফার্মেসিতে যাও আর ফিরে এসো। একজন জ্বরের রোগী অপেক্ষা করছে, আর আমার ধন্যবাদও।"
+      }
+    }
+  ]
+}

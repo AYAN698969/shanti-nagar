@@ -1,0 +1,41 @@
+[
+ {
+  "id": "npc_jamal",
+  "name": {
+   "en": "Jamal",
+   "bn": "জামাল"
+  },
+  "age": 50,
+  "role": "Electrician",
+  "look": {
+   "base": "man",
+   "skin": 4,
+   "shirt": "grey",
+   "hair": "grey_hair"
+  },
+  "home": "z2",
+  "homeLocation": "loc_bazaar",
+  "placements": {
+   "morning": {
+    "location": "loc_electric_door"
+   },
+   "afternoon": {
+    "location": "loc_electric_door"
+   },
+   "evening": {
+    "location": "loc_electric_door"
+   },
+   "night": {
+    "location": "loc_electric_door"
+   }
+  },
+  "dialogues": [
+   "dlg_jamal_generator",
+   "dlg_jamal_thanks"
+  ],
+  "givesMissions": [
+   "m_z2_generator"
+  ],
+  "relationships": []
+ }
+]

@@ -1,0 +1,110 @@
+{
+ "id": "m_z2_generator",
+ "kind": "main",
+ "zone": "z2",
+ "chapter": 6,
+ "title": {
+  "en": "The Generator",
+  "bn": "জেনারেটর"
+ },
+ "giver": "npc_jamal",
+ "requires": {
+  "missions": [
+   "m_z2_wedding_sweets"
+  ],
+  "flags": [],
+  "timeBlocks": []
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_jamal",
+   "text": {
+    "en": "Talk to Jamal at the electric shop.",
+    "bn": "বৈদ্যুতিক দোকানে জামালের সঙ্গে কথা বলো।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_jamal_generator"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "goto",
+   "target": "loc_generator",
+   "text": {
+    "en": "Go to the old generator behind the stalls.",
+    "bn": "স্টলের পেছনের পুরনো জেনারেটরের কাছে যাও।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s3",
+   "type": "use",
+   "target": "loc_electric_shop",
+   "text": {
+    "en": "Pick up the generator part from Jamal's electric shop.",
+    "bn": "জামালের বৈদ্যুতিক দোকান থেকে জেনারেটরের যন্ত্রাংশ নাও।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "giveItem": "item_generator_part"
+    },
+    {
+     "setFlag": "generator_part_fetched"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "type": "use",
+   "target": "loc_generator",
+   "text": {
+    "en": "Fit the generator part into the old generator.",
+    "bn": "পুরনো জেনারেটরে যন্ত্রাংশটা লাগাও।"
+   },
+   "optional": false,
+   "item": "item_generator_part",
+   "onComplete": [
+    {
+     "takeItem": "item_generator_part"
+    },
+    {
+     "setFlag": "generator_fixed"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "talk",
+   "target": "npc_jamal",
+   "text": {
+    "en": "Tell Jamal the generator is running again.",
+    "bn": "জামালকে বলো জেনারেটর আবার চলছে।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_jamal_thanks"
+    }
+   ]
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 150,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

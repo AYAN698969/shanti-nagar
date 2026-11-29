@@ -1,0 +1,51 @@
+[
+  {
+    "id": "npc_hasan",
+    "name": {
+      "en": "Hasan",
+      "bn": "হাসান"
+    },
+    "age": 35,
+    "role": "Neighbour",
+    "look": {
+      "base": "man",
+      "skin": 3,
+      "shirt": "brown",
+      "hair": "short_black"
+    },
+    "home": "z1",
+    "homeLocation": "loc_tower",
+    "placements": {
+      "morning": {
+        "location": "loc_tower_front",
+        "waypoints": [
+          "loc_tower_front",
+          "loc_tea_stall"
+        ]
+      },
+      "afternoon": {
+        "location": "loc_tea_stall"
+      },
+      "evening": {
+        "location": "loc_platform_1"
+      },
+      "night": {
+        "location": "loc_tower_front"
+      }
+    },
+    "dialogues": [
+      "dlg_hasan_smalltalk",
+      "dlg_hasan_train",
+      "dlg_hasan_thanks"
+    ],
+    "givesMissions": [
+      "m_z5_photo_train"
+    ],
+    "relationships": [
+      {
+        "npc": "npc_tanvir",
+        "note": "tower neighbours"
+      }
+    ]
+  }
+]

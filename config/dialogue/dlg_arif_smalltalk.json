@@ -1,0 +1,32 @@
+{
+  "id": "dlg_arif_smalltalk",
+  "speaker": "npc_arif",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Did you know I can hit a six? Rashed says my cover drive is the best in the park. He says it every week.",
+        "bn": "জানো আমি ছক্কা মারতে পারি? রাশেদ বলে আমার কভার ড্রাইভ পার্কের সেরা। সে প্রতি সপ্তাহে এটা বলে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "School is fine, but cricket is better. Do not tell Miss Nusrat I said that.",
+        "bn": "স্কুল ভালো, কিন্তু ক্রিকেট আরও ভালো। মিস নুসরাতকে বলো না আমি এটা বলেছি।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "My kite is red, my bat is new, and my homework is... somewhere. Probably.",
+        "bn": "আমার ঘুড়ি লাল, আমার ব্যাট নতুন, আর আমার হোমওয়ার্ক... কোথাও আছে। সম্ভবত।"
+      }
+    }
+  ]
+}

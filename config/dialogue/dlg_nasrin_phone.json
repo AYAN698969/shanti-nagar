@@ -1,0 +1,74 @@
+{
+  "id": "dlg_nasrin_phone",
+  "speaker": "npc_nasrin",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_nasrin",
+      "text": {
+        "en": "Oh! That is my phone! I was looking for it all morning.",
+        "bn": "আরে! এটা তো আমার ফোন! সকাল থেকে খুঁজছিলাম।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_nasrin",
+      "text": {
+        "en": "I left it at Karim's tea stall and forgot all about it. Thank you so much.",
+        "bn": "করিমের চায়ের দোকানে ফেলে এসেছিলাম, একদম ভুলে গিয়েছিলাম। অনেক ধন্যবাদ।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_nasrin",
+      "text": {
+        "en": "You are new here, yes? From flat 7B?",
+        "bn": "তুমি এখানে নতুন, তাই না? ৭বি ফ্ল্যাট থেকে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Here you are — I am glad I found you.",
+            "bn": "এই নাও — তোমাকে খুঁজে পেয়ে ভালো লাগলো।"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "Karim said you might be the owner.",
+            "bn": "করিম বলেছিল এটা হয়তো তোমার।"
+          },
+          "next": "n5"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_nasrin",
+      "text": {
+        "en": "You are a kind neighbour. Your uncle would be proud of you.",
+        "bn": "তুমি খুব ভালো প্রতিবেশী। তোমার চাচা তোমাকে নিয়ে গর্ব করতেন।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_nasrin",
+      "text": {
+        "en": "Karim knows everyone. He always remembers who sat where.",
+        "bn": "করিম সবাইকে চেনে। কে কোথায় বসেছিল, সে সব মনে রাখে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_nasrin",
+      "text": {
+        "en": "Please take this as a small thank-you. And come by the shop any time!",
+        "bn": "ছোট্ট ধন্যবাদ হিসেবে এটা নাও। আর দোকানে যেকোনো সময় এসো!"
+      }
+    }
+  ]
+}

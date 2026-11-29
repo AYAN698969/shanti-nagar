@@ -1,0 +1,56 @@
+{
+  "id": "dlg_hasan_smalltalk",
+  "speaker": "npc_hasan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "Hello there! Hasan — I live two floors below you.",
+        "bn": "হ্যালো! হাসান — আমি তোমার দুই তলা নিচে থাকি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "The tea stall is the heart of this place. All the news passes through Karim's cups.",
+        "bn": "চায়ের দোকান এই জায়গার প্রাণ। সব খবর করিমের কাপের ভেতর দিয়ে যায়।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "What is on your mind?",
+        "bn": "তোমার মনে কী আছে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Then I should drink more tea!",
+            "bn": "তাহলে আমার আরও বেশি চা খাওয়া উচিত!"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "What is the news today?",
+            "bn": "আজকের খবর কী?"
+          },
+          "next": "n4"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_hasan",
+      "text": {
+        "en": "The news today is that a kind new neighbour has arrived. That is you!",
+        "bn": "আজকের খবর হলো একজন ভালো নতুন প্রতিবেশী এসেছে। সেটা তুমি!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "dlg_kabir_thanks",
+  "speaker": "npc_kabir",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "The medicine — just in time. My patient will be sipping this by evening, and her fever will break by morning.",
+        "bn": "ওষুধ — ঠিক সময়ে। আমার রোগী সন্ধ্যার মধ্যে এটা খাবে, আর সকালের মধ্যে তার জ্বর ছাড়বে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "You ran across the whole neighbourhood for a stranger. That is what Shanti Nagar is — neighbours carrying for neighbours.",
+        "bn": "তুমি একজন অপরিচিতের জন্য পুরো মহল্লা দৌড়েছ। শান্তি নগর মানেই এটা — প্রতিবেশীরা প্রতিবেশীদের জন্য বয়ে আনে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "If you ever feel unwell, my door is open. No fee for a neighbour who helps — that is my rule.",
+        "bn": "কখনো অসুস্থ লাগলে আমার দরজা খোলা। সাহায্যকারী প্রতিবেশীর জন্য কোনো ফি নেই — এটাই আমার নিয়ম।"
+      }
+    }
+  ]
+}

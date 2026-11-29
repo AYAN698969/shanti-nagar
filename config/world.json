@@ -1,0 +1,1214 @@
+{
+  "name": "SHANTI NAGAR",
+  "version": "1.0.0",
+  "units": "1 unit = 1 metre, +Y up, world centred at (0, 0), north = -Z",
+  "world": {
+    "size": 1200,
+    "halfSize": 600,
+    "chunkSize": 128,
+    "groundY": 0
+  },
+  "player": {
+    "eyeHeight": 1.7,
+    "interactRange": 1.8,
+    "radius": 0.28,
+    "walkSpeed": 4,
+    "sprintSpeed": 7
+  },
+  "spawn": {
+    "locationId": "loc_tower_front",
+    "pos": {
+      "x": -375,
+      "z": -365
+    },
+    "yaw": 0
+  },
+  "timeBlocks": [
+    "morning",
+    "afternoon",
+    "evening",
+    "night"
+  ],
+  "streaming": {
+    "chunkSize": 128,
+    "hysteresis": 32,
+    "maxChunksPerFrame": 1,
+    "maxMainThreadMsPerFrame": 3,
+    "ringR0": 150,
+    "ringR1": 350,
+    "ringR2": 650
+  },
+  "tower": {
+    "offset": {
+      "x": -375,
+      "z": -385
+    },
+    "floors": 9,
+    "floorHeight": 3.05,
+    "note": "Stage 1 tower reused as-is; local coords + offset = world coords. floors=9 above ground = 10 storeys total."
+  },
+  "heroRects": [
+    {
+      "id": "tower_compound",
+      "x0": -420,
+      "z0": -395,
+      "x1": -330,
+      "z1": -360,
+      "note": "Stage 1 compound (street.js): gate, wall, road, trees, tea stall. No grey boxes here."
+    },
+    {
+      "id": "grocery",
+      "x0": -278,
+      "z0": -264,
+      "x1": -262,
+      "z1": -258
+    },
+    {
+      "id": "bazaar",
+      "x0": -140,
+      "z0": -435,
+      "x1": 170,
+      "z1": -260,
+      "note": "Bazaar (bazaar.js): stalls, shops, pharmacy, rickshaw stand. No grey boxes here."
+    },
+    {
+      "id": "ghat",
+      "x0": -600,
+      "z0": 200,
+      "x1": 600,
+      "z1": 600,
+      "note": "Ghat (ghat.js): river, steps, fish market, bridge, ferry, boat shed, tea house. No grey boxes here."
+    },
+    {
+      "id": "park",
+      "x0": 200,
+      "z0": -600,
+      "x1": 600,
+      "z1": -200,
+      "note": "Park (park.js): park, cricket ground, school, clinic. No grey boxes here."
+    },
+    {
+      "id": "station",
+      "x0": 200,
+      "z0": -200,
+      "x1": 600,
+      "z1": 200,
+      "note": "Station (station.js): booking hall, station hall, platforms, footbridge, bus stand. No grey boxes here."
+    },
+    {
+      "id": "oldtown",
+      "x0": -600,
+      "z0": -200,
+      "x1": -200,
+      "z1": 200,
+      "note": "Old Town (oldtown.js): brick lanes, courtyard house, 2 homes, rooftop garden. No grey boxes here."
+    }
+  ],
+  "zones": [
+    {
+      "id": "z1",
+      "name": "Home Block",
+      "nameBn": "হোম ব্লক",
+      "bounds": {
+        "minX": -600,
+        "minZ": -600,
+        "maxX": -200,
+        "maxZ": -200
+      },
+      "theme": "tower + 3 lanes, tea stall, grocery, guard",
+      "landmark": "loc_tower",
+      "landmarkPos": {
+        "x": -375,
+        "z": -385
+      },
+      "interiors": [
+        "tower",
+        "grocery"
+      ],
+      "missions": 4
+    },
+    {
+      "id": "z2",
+      "name": "Bazaar",
+      "nameBn": "বাজার",
+      "bounds": {
+        "minX": -200,
+        "minZ": -600,
+        "maxX": 200,
+        "maxZ": -200
+      },
+      "theme": "main road, stalls, shops, rickshaw stand",
+      "landmark": "loc_bazaar",
+      "landmarkPos": {
+        "x": 20,
+        "z": -400
+      },
+      "interiors": [
+        "3 shops",
+        "pharmacy"
+      ],
+      "missions": 8
+    },
+    {
+      "id": "z3",
+      "name": "Riverside Ghat",
+      "nameBn": "নদীর ঘাট",
+      "bounds": {
+        "minX": -600,
+        "minZ": 200,
+        "maxX": 600,
+        "maxZ": 600
+      },
+      "theme": "river, boats, fish market, bridge, ferry stand",
+      "landmark": "loc_ghat",
+      "landmarkPos": {
+        "x": -400,
+        "z": 340
+      },
+      "interiors": [
+        "boat shed",
+        "tea house"
+      ],
+      "missions": 8
+    },
+    {
+      "id": "z4",
+      "name": "Park and School",
+      "nameBn": "পার্ক ও স্কুল",
+      "bounds": {
+        "minX": 200,
+        "minZ": -600,
+        "maxX": 600,
+        "maxZ": -200
+      },
+      "theme": "park, cricket ground, school, clinic",
+      "landmark": "loc_park",
+      "landmarkPos": {
+        "x": 400,
+        "z": -420
+      },
+      "interiors": [
+        "school",
+        "clinic"
+      ],
+      "missions": 8
+    },
+    {
+      "id": "z5",
+      "name": "Station",
+      "nameBn": "স্টেশন",
+      "bounds": {
+        "minX": 200,
+        "minZ": -200,
+        "maxX": 600,
+        "maxZ": 200
+      },
+      "theme": "railway station, footbridge, bus stand, overpass",
+      "landmark": "loc_station",
+      "landmarkPos": {
+        "x": 400,
+        "z": -20
+      },
+      "interiors": [
+        "booking hall"
+      ],
+      "missions": 6
+    },
+    {
+      "id": "z6",
+      "name": "Old Town",
+      "nameBn": "পুরনো শহর",
+      "bounds": {
+        "minX": -600,
+        "minZ": -200,
+        "maxX": -200,
+        "maxZ": 200
+      },
+      "theme": "narrow brick lanes, courtyard house, rooftops",
+      "landmark": "loc_old_courtyard",
+      "landmarkPos": {
+        "x": -450,
+        "z": 0
+      },
+      "interiors": [
+        "courtyard house",
+        "2 homes"
+      ],
+      "missions": 6
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_tower",
+      "kind": "landmark",
+      "name": "Shanti Neer Tower",
+      "nameBn": "শান্তি নীড় টাওয়ার",
+      "pos": {
+        "x": -375,
+        "z": -410
+      },
+      "zone": "z1"
+    },
+    {
+      "id": "loc_tower_front",
+      "kind": "place",
+      "name": "Tower Front",
+      "nameBn": "টাওয়ার সামনে",
+      "pos": {
+        "x": -375,
+        "z": -365
+      },
+      "zone": "z1"
+    },
+    {
+      "id": "loc_tower_door",
+      "kind": "door",
+      "name": "Tower Main Door",
+      "nameBn": "টাওয়ার মূল দরজা",
+      "pos": {
+        "x": -375,
+        "z": -385
+      },
+      "zone": "z1"
+    },
+    {
+      "id": "loc_lift",
+      "kind": "interior",
+      "name": "Tower Lift",
+      "nameBn": "টাওয়ার লিফট",
+      "pos": {
+        "x": -373,
+        "z": -392
+      },
+      "zone": "z1"
+    },
+    {
+      "id": "loc_flat_7b",
+      "kind": "interior",
+      "name": "Flat 7B",
+      "nameBn": "ফ্ল্যাট ৭বি",
+      "pos": {
+        "x": -375,
+        "z": -380
+      },
+      "zone": "z1"
+    },
+    {
+      "id": "loc_tea_stall",
+      "kind": "shop",
+      "name": "Tea Stall",
+      "nameBn": "চায়ের দোকান",
+      "pos": {
+        "x": -366,
+        "z": -368
+      },
+      "zone": "z1"
+    },
+    {
+      "id": "loc_grocery",
+      "kind": "shop",
+      "name": "Grocery Shop",
+      "nameBn": "মুদি দোকান",
+      "pos": {
+        "x": -270,
+        "z": -257
+      },
+      "zone": "z1"
+    },
+    {
+      "id": "loc_bazaar",
+      "kind": "landmark",
+      "name": "Bazaar Stalls",
+      "nameBn": "বাজারের দোকান",
+      "pos": {
+        "x": 20,
+        "z": -400
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_rickshaw_stand",
+      "kind": "stand",
+      "name": "Rickshaw Stand",
+      "nameBn": "রিকশা স্ট্যান্ড",
+      "pos": {
+        "x": -100,
+        "z": -270
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_pharmacy",
+      "kind": "shop",
+      "name": "Pharmacy",
+      "nameBn": "ফার্মেসি",
+      "pos": {
+        "x": 150,
+        "z": -300
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_sweets_shop",
+      "kind": "shop",
+      "name": "Sweets Shop",
+      "nameBn": "মিষ্টির দোকান",
+      "pos": {
+        "x": 60,
+        "z": -378
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_cloth_shop",
+      "kind": "shop",
+      "name": "Cloth Shop",
+      "nameBn": "কাপড়ের দোকান",
+      "pos": {
+        "x": -40,
+        "z": -378
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_electric_shop",
+      "kind": "shop",
+      "name": "Electric Shop",
+      "nameBn": "বৈদ্যুতিক দোকান",
+      "pos": {
+        "x": 110,
+        "z": -378
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_stall_veg",
+      "kind": "shop",
+      "name": "Vegetable Stall",
+      "nameBn": "সবজির দোকান",
+      "pos": {
+        "x": -20,
+        "z": -406
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_stall_cloth",
+      "kind": "shop",
+      "name": "Cloth Stall",
+      "nameBn": "কাপড়ের স্টল",
+      "pos": {
+        "x": -70,
+        "z": -406
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_stall_flower",
+      "kind": "shop",
+      "name": "Flower Stall",
+      "nameBn": "ফুলের দোকান",
+      "pos": {
+        "x": 100,
+        "z": -406
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_basket",
+      "kind": "place",
+      "name": "Lost Basket Spot",
+      "nameBn": "হারানো ঝুড়ির জায়গা",
+      "pos": {
+        "x": -120,
+        "z": -408
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_generator",
+      "kind": "place",
+      "name": "Old Generator",
+      "nameBn": "পুরনো জেনারেটর",
+      "pos": {
+        "x": 30,
+        "z": -425
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_ghat",
+      "kind": "landmark",
+      "name": "Riverside Ghat",
+      "nameBn": "নদীর ঘাট",
+      "pos": {
+        "x": -400,
+        "z": 340
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_fish_market",
+      "kind": "shop",
+      "name": "Fish Market",
+      "nameBn": "মাছের বাজার",
+      "pos": {
+        "x": -150,
+        "z": 340
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_ferry",
+      "kind": "stand",
+      "name": "Ferry Stand",
+      "nameBn": "ফেরি ঘাট",
+      "pos": {
+        "x": 100,
+        "z": 340
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_park",
+      "kind": "landmark",
+      "name": "Park",
+      "nameBn": "পার্ক",
+      "pos": {
+        "x": 400,
+        "z": -420
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_school",
+      "kind": "interior",
+      "name": "School",
+      "nameBn": "স্কুল",
+      "pos": {
+        "x": 325,
+        "z": -252
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_clinic",
+      "kind": "interior",
+      "name": "Clinic",
+      "nameBn": "ক্লিনিক",
+      "pos": {
+        "x": 525,
+        "z": -252
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_station",
+      "kind": "landmark",
+      "name": "Railway Station",
+      "nameBn": "রেলস্টেশন",
+      "pos": {
+        "x": 400,
+        "z": -20
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_booking_hall",
+      "kind": "interior",
+      "name": "Booking Hall",
+      "nameBn": "টিকিট কাউন্টার",
+      "pos": {
+        "x": 325,
+        "z": 118
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_old_courtyard",
+      "kind": "landmark",
+      "name": "Old Courtyard",
+      "nameBn": "পুরনো উঠান",
+      "pos": {
+        "x": -450,
+        "z": 0
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_rooftop",
+      "kind": "place",
+      "name": "Rooftop",
+      "nameBn": "ছাদ",
+      "pos": {
+        "x": -280,
+        "z": 80
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_sweets_door",
+      "kind": "door",
+      "name": "Sweets Shop Door",
+      "nameBn": "মিষ্টির দোকানের দরজা",
+      "pos": {
+        "x": 60,
+        "z": -380.5
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_cloth_door",
+      "kind": "door",
+      "name": "Cloth Shop Door",
+      "nameBn": "কাপড়ের দোকানের দরজা",
+      "pos": {
+        "x": -40,
+        "z": -380.5
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_electric_door",
+      "kind": "door",
+      "name": "Electric Shop Door",
+      "nameBn": "বৈদ্যুতিক দোকানের দরজা",
+      "pos": {
+        "x": 110,
+        "z": -380.5
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_pharmacy_door",
+      "kind": "door",
+      "name": "Pharmacy Door",
+      "nameBn": "ফার্মেসির দরজা",
+      "pos": {
+        "x": 150,
+        "z": -302.5
+      },
+      "zone": "z2"
+    },
+    {
+      "id": "loc_tea_house",
+      "kind": "shop",
+      "name": "Amina's Tea House",
+      "nameBn": "আমিনার চায়ের ঘর",
+      "pos": {
+        "x": -250,
+        "z": 342
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_boat_shed",
+      "kind": "interior",
+      "name": "Boat Shed",
+      "nameBn": "নৌকার ঘর",
+      "pos": {
+        "x": -370,
+        "z": 360
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_boat_door",
+      "kind": "door",
+      "name": "Boat Shed Door",
+      "nameBn": "নৌকার ঘরের দরজা",
+      "pos": {
+        "x": -370,
+        "z": 348.5
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_boat_jalil",
+      "kind": "place",
+      "name": "Jalil's Boat",
+      "nameBn": "জলিলের নৌকা",
+      "pos": {
+        "x": -385,
+        "z": 415
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_ghat_steps",
+      "kind": "place",
+      "name": "Ghat Steps",
+      "nameBn": "ঘাটের সিঁড়ি",
+      "pos": {
+        "x": -400,
+        "z": 400
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_bridge_north",
+      "kind": "place",
+      "name": "Bridge North End",
+      "nameBn": "সেতুর উত্তর প্রান্ত",
+      "pos": {
+        "x": 200,
+        "z": 415
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_bridge",
+      "kind": "landmark",
+      "name": "River Bridge",
+      "nameBn": "নদীর সেতু",
+      "pos": {
+        "x": 200,
+        "z": 470
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_far_bank",
+      "kind": "place",
+      "name": "Far Bank",
+      "nameBn": "ওপারের ঘাট",
+      "pos": {
+        "x": 200,
+        "z": 545
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_lost_net",
+      "kind": "place",
+      "name": "Lost Net Spot",
+      "nameBn": "হারানো জালের জায়গা",
+      "pos": {
+        "x": -320,
+        "z": 360
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_ferry_boat",
+      "kind": "place",
+      "name": "Ferry Boat",
+      "nameBn": "ফেরির নৌকা",
+      "pos": {
+        "x": 100,
+        "z": 363
+      },
+      "zone": "z3"
+    },
+    {
+      "id": "loc_cricket_pitch",
+      "kind": "place",
+      "name": "Cricket Pitch",
+      "nameBn": "ক্রিকেট পিচ",
+      "pos": {
+        "x": 440,
+        "z": -430
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_bird_1",
+      "kind": "place",
+      "name": "Bird on the big tree",
+      "nameBn": "বড় গাছের পাখি",
+      "pos": {
+        "x": 360,
+        "z": -470
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_bird_2",
+      "kind": "place",
+      "name": "Bird by the benches",
+      "nameBn": "বেঞ্চের পাশের পাখি",
+      "pos": {
+        "x": 480,
+        "z": -380
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_bird_3",
+      "kind": "place",
+      "name": "Bird on the far tree",
+      "nameBn": "দূরের গাছের পাখি",
+      "pos": {
+        "x": 420,
+        "z": -530
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_litter_1",
+      "kind": "place",
+      "name": "Litter by the bench",
+      "nameBn": "বেঞ্চের কাছের আবর্জনা",
+      "pos": {
+        "x": 380,
+        "z": -400
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_litter_2",
+      "kind": "place",
+      "name": "Litter by the pitch",
+      "nameBn": "পিচের কাছের আবর্জনা",
+      "pos": {
+        "x": 465,
+        "z": -445
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_litter_3",
+      "kind": "place",
+      "name": "Litter by the path",
+      "nameBn": "পথের ধারের আবর্জনা",
+      "pos": {
+        "x": 420,
+        "z": -360
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_homework_bag",
+      "kind": "place",
+      "name": "Homework bag",
+      "nameBn": "হোমওয়ার্কের ব্যাগ",
+      "pos": {
+        "x": 390,
+        "z": -410
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_kite_roof",
+      "kind": "place",
+      "name": "Kite by the school door",
+      "nameBn": "স্কুলের দরজার পাশের ঘুড়ি",
+      "pos": {
+        "x": 330,
+        "z": -238
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_school_door",
+      "kind": "door",
+      "name": "School door",
+      "nameBn": "স্কুলের দরজা",
+      "pos": {
+        "x": 325,
+        "z": -240.5
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_clinic_door",
+      "kind": "door",
+      "name": "Clinic door",
+      "nameBn": "ক্লিনিকের দরজা",
+      "pos": {
+        "x": 525,
+        "z": -240.5
+      },
+      "zone": "z4"
+    },
+    {
+      "id": "loc_station_hall",
+      "kind": "interior",
+      "name": "Station Hall",
+      "nameBn": "স্টেশন হল",
+      "pos": {
+        "x": 430,
+        "z": -2
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_station_door",
+      "kind": "door",
+      "name": "Station Door",
+      "nameBn": "স্টেশনের দরজা",
+      "pos": {
+        "x": 413,
+        "z": -2
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_booking_door",
+      "kind": "door",
+      "name": "Booking Hall Door",
+      "nameBn": "টিকিট কাউন্টারের দরজা",
+      "pos": {
+        "x": 341,
+        "z": 116
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_platform_1",
+      "kind": "place",
+      "name": "Platform 1",
+      "nameBn": "১ নম্বর প্ল্যাটফর্ম",
+      "pos": {
+        "x": 462,
+        "z": 0
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_platform_2",
+      "kind": "place",
+      "name": "Platform 2",
+      "nameBn": "২ নম্বর প্ল্যাটফর্ম",
+      "pos": {
+        "x": 510,
+        "z": 0
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_train",
+      "kind": "place",
+      "name": "Evening Train",
+      "nameBn": "সন্ধ্যার ট্রেন",
+      "pos": {
+        "x": 486,
+        "z": 10
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_footbridge",
+      "kind": "place",
+      "name": "Footbridge",
+      "nameBn": "ফুটব্রিজ",
+      "pos": {
+        "x": 486,
+        "z": 55
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_stand",
+      "kind": "place",
+      "name": "Bus Stand",
+      "nameBn": "বাস স্ট্যান্ড",
+      "pos": {
+        "x": 345,
+        "z": 170
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_shop_a",
+      "kind": "place",
+      "name": "Bus Stand Shop 1",
+      "nameBn": "বাস স্ট্যান্ডের দোকান ১",
+      "pos": {
+        "x": 315,
+        "z": 165
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_shop_b",
+      "kind": "place",
+      "name": "Bus Stand Shop 2",
+      "nameBn": "বাস স্ট্যান্ডের দোকান ২",
+      "pos": {
+        "x": 345,
+        "z": 165
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_bus_shop_c",
+      "kind": "place",
+      "name": "Bus Stand Shop 3",
+      "nameBn": "বাস স্ট্যান্ডের দোকান ৩",
+      "pos": {
+        "x": 375,
+        "z": 165
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_luggage_left",
+      "kind": "place",
+      "name": "Left Luggage",
+      "nameBn": "ফেলে যাওয়া লাগেজ",
+      "pos": {
+        "x": 455,
+        "z": -30
+      },
+      "zone": "z5"
+    },
+    {
+      "id": "loc_courtyard_house",
+      "name": "Courtyard House",
+      "nameBn": "উঠোনের বাড়ি",
+      "pos": {
+        "x": -450,
+        "z": 18
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_courtyard_door",
+      "name": "Courtyard House Door",
+      "nameBn": "উঠোনের বাড়ির দরজা",
+      "pos": {
+        "x": -450,
+        "z": 6.5
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_sakib_house",
+      "name": "Sakib's House",
+      "nameBn": "সাকিবের বাড়ি",
+      "pos": {
+        "x": -280,
+        "z": 98
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_sakib_door",
+      "name": "Sakib's House Door",
+      "nameBn": "সাকিবের বাড়ির দরজা",
+      "pos": {
+        "x": -280,
+        "z": 86.5
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_home2",
+      "name": "Old Home",
+      "nameBn": "পুরনো বাড়ি",
+      "pos": {
+        "x": -325,
+        "z": 22
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_home2_door",
+      "name": "Old Home Door",
+      "nameBn": "পুরনো বাড়ির দরজা",
+      "pos": {
+        "x": -325,
+        "z": 10.5
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_garden_bed_a",
+      "name": "Garden Bed A",
+      "nameBn": "বাগানের বেড ক",
+      "pos": {
+        "x": -292,
+        "z": 82
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_garden_bed_b",
+      "name": "Garden Bed B",
+      "nameBn": "বাগানের বেড খ",
+      "pos": {
+        "x": -280,
+        "z": 82
+      },
+      "zone": "z6"
+    },
+    {
+      "id": "loc_garden_bed_c",
+      "name": "Garden Bed C",
+      "nameBn": "বাগানের বেড গ",
+      "pos": {
+        "x": -268,
+        "z": 82
+      },
+      "zone": "z6"
+    }
+  ],
+  "roads": [
+    {
+      "id": "road_main_ew",
+      "name": "Main Road (east-west)",
+      "points": [
+        [
+          -600,
+          -180
+        ],
+        [
+          600,
+          -180
+        ]
+      ],
+      "width": 12
+    },
+    {
+      "id": "road_ns_west",
+      "name": "North-South Road (west)",
+      "points": [
+        [
+          -180,
+          -560
+        ],
+        [
+          -180,
+          180
+        ]
+      ],
+      "width": 12
+    },
+    {
+      "id": "road_ns_east",
+      "name": "North-South Road (east)",
+      "points": [
+        [
+          220,
+          -560
+        ],
+        [
+          220,
+          180
+        ]
+      ],
+      "width": 12
+    },
+    {
+      "id": "road_ghat",
+      "name": "Ghat Road (east-west)",
+      "points": [
+        [
+          -600,
+          180
+        ],
+        [
+          600,
+          180
+        ]
+      ],
+      "width": 10
+    },
+    {
+      "id": "road_z1_lane",
+      "name": "Home Lane (tower lane)",
+      "points": [
+        [
+          -375,
+          -560
+        ],
+        [
+          -375,
+          -180
+        ]
+      ],
+      "width": 6
+    },
+    {
+      "id": "road_bazaar",
+      "name": "Bazaar Road",
+      "points": [
+        [
+          -180,
+          -400
+        ],
+        [
+          200,
+          -400
+        ]
+      ],
+      "width": 8
+    },
+    {
+      "id": "road_z4_park",
+      "name": "Park Road",
+      "points": [
+        [
+          400,
+          -560
+        ],
+        [
+          400,
+          -180
+        ]
+      ],
+      "width": 8
+    },
+    {
+      "id": "road_z5_station",
+      "name": "Station Road",
+      "points": [
+        [
+          400,
+          -180
+        ],
+        [
+          400,
+          180
+        ]
+      ],
+      "width": 8
+    },
+    {
+      "id": "road_z6_lane",
+      "name": "Old Town Lane",
+      "points": [
+        [
+          -560,
+          0
+        ],
+        [
+          -200,
+          0
+        ]
+      ],
+      "width": 5
+    },
+    {
+      "id": "road_ghat_front",
+      "name": "Ghat Front Road",
+      "points": [
+        [
+          -560,
+          340
+        ],
+        [
+          400,
+          340
+        ]
+      ],
+      "width": 8
+    },
+    {
+      "id": "road_ghat_link",
+      "name": "Ghat Link",
+      "points": [
+        [
+          -400,
+          180
+        ],
+        [
+          -400,
+          340
+        ]
+      ],
+      "width": 6
+    }
+  ]
+}

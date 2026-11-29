@@ -1,0 +1,92 @@
+{
+  "id": "dlg_rashed_cricket",
+  "speaker": "npc_rashed",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "So, the new neighbour wants to play cricket? Good. The park ground is waiting, and so is my bowling.",
+        "bn": "তাহলে নতুন প্রতিবেশী ক্রিকেট খেলতে চায়? ভালো। পার্কের মাঠ অপেক্ষা করছে, আর আমার বোলিংও।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Street cricket is simple: I bowl, you bat. Watch the ball, wait for the right moment, and hit it clean.",
+        "bn": "গলির ক্রিকেট সহজ: আমি বল করব, তুমি ব্যাট করবে। বলের দিকে তাকাও, সঠিক মুহূর্তের জন্য অপেক্ষা করো, আর পরিষ্কারভাবে মারো।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "The marker will sweep across — when it is in the green zone, that is your moment. Swing too early and you miss; too late and the ball is gone.",
+        "bn": "চিহ্নটা ঘুরবে — যখন এটা সবুজ ঘরে আসবে, সেটাই তোমার মুহূর্ত। খুব তাড়াতাড়ি মারলে মিস করবে; দেরি করলে বল চলে যাবে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Six balls. Hit four of them clean and you win the match. The kids are watching from the benches — no pressure!",
+        "bn": "ছয়টি বল। চারটি পরিষ্কারভাবে মারলেই তুমি ম্যাচ জিতবে। বাচ্চারা বেঞ্চ থেকে দেখছে — কোনো চাপ নেই!"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Ready to bat?",
+        "bn": "ব্যাট করতে প্রস্তুত?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Ready — bowl the first ball!",
+            "bn": "প্রস্তুত — প্রথম বল করো!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "What if I miss them all?",
+            "bn": "যদি সব মিস করি?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "That is the spirit! Take your stance at the pitch — I will bowl, you will hit, and the park will cheer.",
+        "bn": "এই তো কথা! পিচে গিয়ে দাঁড়াও — আমি বল করব, তুমি মারবে, আর পার্ক হাততালি দেবে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Then we practise until you do not. Missing is how every great batsman started — even me. Especially me.",
+        "bn": "তাহলে আমরা অনুশীলন করব যতক্ষণ না পারো। মিস করা দিয়েই প্রত্যেক মহান ব্যাটসম্যান শুরু করেছে — এমনকি আমিও। বিশেষ করে আমিও।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Go to the pitch, take your stance, and when the marker hits green — swing!",
+        "bn": "পিচে যাও, দাঁড়াও, আর চিহ্নটা সবুজে এলে — মারো!"
+      }
+    }
+  ]
+}

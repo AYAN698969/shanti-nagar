@@ -1,0 +1,93 @@
+{
+ "id": "m_z2_photo_stalls",
+ "kind": "side",
+ "zone": "z2",
+ "chapter": null,
+ "title": {
+  "en": "Colours of the Bazaar",
+  "bn": "বাজারের রং"
+ },
+ "giver": "npc_mina",
+ "requires": {
+  "missions": [
+   "m_z1_tin_box"
+  ],
+  "flags": [],
+  "timeBlocks": []
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_mina",
+   "text": {
+    "en": "Talk to Mina — she wants photos of the bazaar stalls.",
+    "bn": "মিনার সঙ্গে কথা বলো — সে বাজারের স্টলের ছবি চায়।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_mina_photo"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "photograph",
+   "target": "loc_stall_veg",
+   "text": {
+    "en": "Photograph the vegetable stall.",
+    "bn": "সবজির স্টলের ছবি তোলো।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s3",
+   "type": "photograph",
+   "target": "loc_stall_cloth",
+   "text": {
+    "en": "Photograph the cloth stall.",
+    "bn": "কাপড়ের স্টলের ছবি তোলো।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s4",
+   "type": "photograph",
+   "target": "loc_stall_flower",
+   "text": {
+    "en": "Photograph the flower stall.",
+    "bn": "ফুলের স্টলের ছবি তোলো।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s5",
+   "type": "talk",
+   "target": "npc_mina",
+   "text": {
+    "en": "Show the photos to Mina.",
+    "bn": "ছবিগুলো মিনাকে দেখাও।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_mina_thanks"
+    }
+   ]
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 80,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

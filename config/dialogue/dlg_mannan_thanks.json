@@ -1,0 +1,59 @@
+{
+  "id": "dlg_mannan_thanks",
+  "speaker": "npc_mannan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "There you are! I knew those shoulders could carry more than they look.",
+        "bn": "এই তো! আমি জানতাম এই কাঁধগুলো দেখতে যতটা, তার চেয়ে বেশি বইতে পারে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Thank you — from me, and from every traveller who will not miss their train because of you.",
+        "bn": "ধন্যবাদ — আমার পক্ষ থেকে, আর প্রত্যেক যাত্রীর পক্ষ থেকে যারা তোমার জন্য তাদের ট্রেন মিস করবে না।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Your uncle would have done the same. He always said a station is only as kind as its people.",
+        "bn": "তোমার চাচাও একই কাজ করতেন। তিনি সবসময় বলতেন স্টেশন ততটাই সদয়, যতটা তার মানুষ।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Take this tip — it is small, but it is yours, and you earned it with your feet.",
+        "bn": "এই বখশিশটা নাও — ছোট, কিন্তু তোমার, আর তুমি এটা পায়ে হেঁটে অর্জন করেছ।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Come back tomorrow. There is always a bag, always a timetable, always a lost traveller.",
+        "bn": "আগামীকাল ফিরে এসো। সবসময় একটা ব্যাগ, একটা সময়সূচি, একটা হারানো যাত্রী থাকেই।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Platform 1, by the benches — that is where you will find me, rain or shine.",
+        "bn": "১ নম্বর প্ল্যাটফর্ম, বেঞ্চের পাশে — বৃষ্টি হোক বা রোদ, আমাকে সেখানেই পাবে।"
+      }
+    }
+  ]
+}

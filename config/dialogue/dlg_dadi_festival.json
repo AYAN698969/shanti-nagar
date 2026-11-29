@@ -1,0 +1,77 @@
+{
+  "id": "dlg_dadi_festival",
+  "speaker": "npc_dadi",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "You found the last clue. Now you know what your uncle knew — a neighbourhood is not buildings, my boy. It is people.",
+        "bn": "শেষ সূত্রটা পেয়ে গেছ। এখন তুমি জানো তোমার চাচা যা জানতেন — একটা মহল্লা মানে দালান নয়, বাবা। মহল্লা মানে মানুষ।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "He spent his whole life returning small things to twelve neighbours — and he never told a single one of them why.",
+        "bn": "সে সারা জীবন বারোজন প্রতিবেশীকে ছোট ছোট জিনিস ফিরিয়ে দিয়েছে — আর কাউকে কখনো বলেনি কেন।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "Tonight, in this courtyard, we will tell them. All twelve of them are coming — the guard, the tea seller, the sweets man, everyone.",
+        "bn": "আজ রাতে, এই উঠোনে, আমরা তাদের বলব। বারোজনই আসছে — গার্ড, চা বিক্রেতা, মিষ্টিওয়ালা, সবাই।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "Stand in the middle of the courtyard when the evening light comes. Wait for them. They will come — they always come when someone calls with love.",
+        "bn": "সন্ধ্যার আলো এলে উঠোনের মাঝখানে দাঁড়িয়ো। তাদের জন্য অপেক্ষা করো। তারা আসবে — ভালোবাসা দিয়ে ডাকলে তারা সবসময় আসে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "When they are all here, come back to me. I have one last story to tell — about a boy from this courtyard who never forgot anyone.",
+        "bn": "সবাই এলে আমার কাছে ফিরে এসো। আমার আরো একটা গল্প বলার আছে — এই উঠোনের একটা ছেলের গল্প, যে কাউকে ভোলেনি।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "Your uncle is not here tonight, my boy. But look around when the courtyard is full — that is him. That is exactly him.",
+        "bn": "আজ রাতে তোমার চাচা এখানে নেই, বাবা। কিন্তু উঠোন ভরে গেলে চারপাশে তাকিয়ো — সেটাই সে। ঠিক সেটাই সে।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "Now go, stand in the middle. The evening is ours, and the old town is listening.",
+        "bn": "এখন যাও, মাঝখানে দাঁড়াও। সন্ধ্যাটা আমাদের, আর পুরনো শহর শুনছে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "One more thing — smile. He always said a gathering begins with one smile, and the rest follow like lamps being lit.",
+        "bn": "আর একটা কথা — হাসো। সে সবসময় বলত, মিলন শুরু হয় একটা হাসি দিয়ে, আর বাকিরা আসে বাতি জ্বলার মতো।"
+      }
+    }
+  ]
+}

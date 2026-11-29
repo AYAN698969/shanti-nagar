@@ -1,0 +1,96 @@
+{
+ "id": "m_z2_rickshaw_race",
+ "kind": "side",
+ "zone": "z2",
+ "chapter": null,
+ "title": {
+  "en": "Race to the Rickshaw Stand",
+  "bn": "রিকশা স্ট্যান্ডে দৌড়"
+ },
+ "giver": "npc_babul",
+ "requires": {
+  "missions": [
+   "m_z1_tin_box"
+  ],
+  "flags": [],
+  "timeBlocks": []
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_babul",
+   "text": {
+    "en": "Talk to Babul at the rickshaw stand.",
+    "bn": "রিকশা স্ট্যান্ডে বাবুলের সঙ্গে কথা বলো।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_babul_race"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "goto",
+   "target": "loc_bazaar",
+   "text": {
+    "en": "Walk to the bazaar stalls within 2 minutes.",
+    "bn": "২ মিনিটের মধ্যে হেঁটে বাজারের স্টলে পৌঁছাও।"
+   },
+   "optional": false,
+   "deadlineSeconds": 120
+  },
+  {
+   "id": "s3",
+   "type": "goto",
+   "target": "loc_pharmacy",
+   "text": {
+    "en": "Walk to the pharmacy within 2 minutes.",
+    "bn": "২ মিনিটের মধ্যে হেঁটে ফার্মেসিতে পৌঁছাও।"
+   },
+   "optional": false,
+   "deadlineSeconds": 120
+  },
+  {
+   "id": "s4",
+   "type": "goto",
+   "target": "loc_rickshaw_stand",
+   "text": {
+    "en": "Walk back to the rickshaw stand within 2 minutes.",
+    "bn": "২ মিনিটের মধ্যে হেঁটে রিকশা স্ট্যান্ডে ফিরে যাও।"
+   },
+   "optional": false,
+   "deadlineSeconds": 120
+  },
+  {
+   "id": "s5",
+   "type": "talk",
+   "target": "npc_babul",
+   "text": {
+    "en": "Tell Babul you finished the race.",
+    "bn": "বাবুলকে বলো দৌড় শেষ হয়েছে।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_babul_thanks"
+    }
+   ]
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 100,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

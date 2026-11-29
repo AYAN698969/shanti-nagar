@@ -1,0 +1,94 @@
+{
+ "id": "m_z2_missing_basket",
+ "kind": "side",
+ "zone": "z2",
+ "chapter": null,
+ "title": {
+  "en": "The Missing Basket",
+  "bn": "হারানো ঝুড়ি"
+ },
+ "giver": "npc_nasrin",
+ "requires": {
+  "missions": [
+   "m_z1_tin_box"
+  ],
+  "flags": [],
+  "timeBlocks": []
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_nasrin",
+   "text": {
+    "en": "Talk to Nasrin — she lost her basket in the bazaar.",
+    "bn": "নাসরিনের সঙ্গে কথা বলো — সে বাজারে তার ঝুড়ি হারিয়েছে।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_nasrin_basket"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "goto",
+   "target": "loc_stall_veg",
+   "text": {
+    "en": "Search near the vegetable stall, where Nasrin last had it.",
+    "bn": "সবজির স্টলের কাছে খুঁজে দেখো, যেখানে নাসরিন শেষবার এটা দেখেছিল।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s3",
+   "type": "goto",
+   "target": "loc_basket",
+   "text": {
+    "en": "Follow the trail to the lost basket.",
+    "bn": "হারানো ঝুড়ির খোঁজে যাও।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s4",
+   "type": "collect",
+   "target": "item_basket",
+   "text": {
+    "en": "Pick up Nasrin's basket.",
+    "bn": "নাসরিনের ঝুড়িটা তুলে নাও।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "giveItem": "item_basket"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "type": "deliver",
+   "target": "npc_nasrin",
+   "text": {
+    "en": "Return the basket to Nasrin.",
+    "bn": "ঝুড়িটা নাসরিনকে ফিরিয়ে দাও।"
+   },
+   "optional": false,
+   "item": "item_basket"
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 60,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "dlg_mannan_platform",
+  "speaker": "npc_mannan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Oh good, another pair of hands! There is a traveller in the station hall, totally lost.",
+        "bn": "ওহ ভালো, আরেক জোড়া হাত! স্টেশন হলে একজন যাত্রী আছে, পুরোপুরি হারিয়ে গেছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Salma, from the tower. She is going to visit her sister, and she has three heavy bags and no idea which platform.",
+        "bn": "সালমা, টাওয়ার থেকে। সে তার বোনের কাছে যাচ্ছে, আর তার তিনটি ভারী ব্যাগ আছে, কিন্তু কোন প্ল্যাটফর্ম বুঝতে পারছে না।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Her train leaves from platform 2 — the far one, over the footbridge. She will never find it alone.",
+        "bn": "তার ট্রেন ২ নম্বর প্ল্যাটফর্ম থেকে ছাড়বে — দূরেরটা, ফুটব্রিজের ওপারে। একা সে কখনো খুঁজে পাবে না।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Go to her in the hall, talk to her kindly, and then walk with her all the way to platform 2.",
+        "bn": "হলে গিয়ে তার সঙ্গে ভালোভাবে কথা বলো, তারপর ২ নম্বর প্ল্যাটফর্ম পর্যন্ত তার সঙ্গে হেঁটে যাও।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Stay by her side — she walks slowly, and the station is full of rushing people. A porter’s job is half carrying, half caring.",
+        "bn": "তার পাশে থাকো — সে ধীরে হাঁটে, আর স্টেশন দৌড়ানো মানুষে ভরা। কুলির কাজ অর্ধেক বহন করা, অর্ধেক যত্ন নেওয়া।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Do not let her carry the heavy bags. That is what I am for — and today, what you are for.",
+        "bn": "ভারী ব্যাগগুলো তাকে বইতে দিও না। সেটা আমার কাজ — আর আজ, তোমার কাজ।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "When she is safe on platform 2, come back and tell me. I will be right here, watching the trains.",
+        "bn": "সে ২ নম্বর প্ল্যাটফর্মে নিরাপদে পৌঁছালে ফিরে এসে আমাকে বলো। আমি ঠিক এখানেই থাকব, ট্রেন দেখছি।"
+      }
+    }
+  ]
+}

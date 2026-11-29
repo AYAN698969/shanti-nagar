@@ -1,0 +1,41 @@
+[
+ {
+  "id": "npc_fatema",
+  "name": {
+   "en": "Fatema",
+   "bn": "ফাতেমা"
+  },
+  "age": 33,
+  "role": "Cloth shopkeeper",
+  "look": {
+   "base": "woman",
+   "skin": 2,
+   "shirt": "#c2185b",
+   "hair": "long_black"
+  },
+  "home": "z2",
+  "homeLocation": "loc_bazaar",
+  "placements": {
+   "morning": {
+    "location": "loc_cloth_door"
+   },
+   "afternoon": {
+    "location": "loc_cloth_door"
+   },
+   "evening": {
+    "location": "loc_cloth_door"
+   },
+   "night": {
+    "location": "loc_cloth_door"
+   }
+  },
+  "dialogues": [
+   "dlg_fatema_bargain",
+   "dlg_fatema_thanks"
+  ],
+  "givesMissions": [
+   "m_z2_bargain"
+  ],
+  "relationships": []
+ }
+]

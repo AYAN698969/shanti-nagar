@@ -1,0 +1,44 @@
+[
+  {
+    "age": 72,
+    "dialogues": [
+      "dlg_dadi_tea",
+      "dlg_dadi_thanks",
+      "dlg_dadi_finale_box",
+      "dlg_dadi_festival"
+    ],
+    "givesMissions": [
+      "m_z6_finale_box",
+      "m_z6_finale_festival"
+    ],
+    "home": "z6",
+    "homeLocation": "loc_old_courtyard",
+    "id": "npc_dadi",
+    "look": {
+      "base": "woman",
+      "hair": "grey_hair",
+      "shirt": "#f2f2f2",
+      "skin": 2
+    },
+    "name": {
+      "bn": "দাদি",
+      "en": "Dadi (Grandma)"
+    },
+    "placements": {
+      "afternoon": {
+        "location": "loc_tea_house"
+      },
+      "evening": {
+        "location": "loc_old_courtyard"
+      },
+      "morning": {
+        "location": "loc_tea_house"
+      },
+      "night": {
+        "location": "loc_old_courtyard"
+      }
+    },
+    "relationships": [],
+    "role": "Courtyard elder"
+  }
+]

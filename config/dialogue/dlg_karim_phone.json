@@ -1,0 +1,73 @@
+{
+  "id": "dlg_karim_phone",
+  "speaker": "npc_karim",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_karim",
+      "text": {
+        "en": "Ah, welcome! A cup of tea for our new neighbour?",
+        "bn": "আরে, স্বাগতম! নতুন প্রতিবেশীর জন্য এক কাপ চা?"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_karim",
+      "text": {
+        "en": "Wait — a customer left a phone on my table this morning. Maybe you can help?",
+        "bn": "দাঁড়াও — আজ সকালে একজন কাস্টমার আমার টেবিলে একটা ফোন ফেলে গেছে। তুমি কি সাহায্য করতে পারবে?"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_karim",
+      "text": {
+        "en": "What do you say?",
+        "bn": "তুমি কী বলো?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Of course! Whose phone is it?",
+            "bn": "অবশ্যই! এটা কার ফোন?"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "Let me see the phone first.",
+            "bn": "আগে ফোনটা দেখি।"
+          },
+          "next": "n5"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_karim",
+      "text": {
+        "en": "I think it belongs to Nasrin from the grocery shop. She was here this morning.",
+        "bn": "আমার মনে হয় এটা মুদি দোকানের নাসরিনের। সে আজ সকালে এখানে ছিল।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_karim",
+      "text": {
+        "en": "Here it is. Take it to the grocery shop and ask Nasrin. She will be so happy.",
+        "bn": "এই নাও। মুদি দোকানে নিয়ে নাসরিনকে জিজ্ঞেস করো। সে খুব খুশি হবে।"
+      }
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_karim",
+      "text": {
+        "en": "Thank you for helping. In this neighbourhood, we all look after each other.",
+        "bn": "সাহায্যের জন্য ধন্যবাদ। এই মহল্লায় আমরা সবাই সবার খেয়াল রাখি।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "dlg_rashed_cleanup",
+  "speaker": "npc_rashed",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "The match is over, but look at the park — wrappers, bottles, paper everywhere. A ground like this deserves better.",
+        "bn": "ম্যাচ শেষ, কিন্তু পার্কটা দেখো — মোড়ক, বোতল, কাগজ সব জায়গায়। এমন মাঠ এর চেয়ে ভালো কিছু পাওয়ার যোগ্য।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Every great ground is kept clean by the people who play on it. The kids left in a hurry — so it falls to us.",
+        "bn": "প্রতিটি মহান মাঠ পরিষ্কার রাখে যারা সেখানে খেলে। বাচ্চারা তাড়াহুড়ো করে চলে গেছে — তাই এটা আমাদের দায়িত্ব।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Three spots need you: by the bench, by the pitch, and along the path. Pick up every bit of litter you see.",
+        "bn": "তিনটি জায়গায় তোমাকে দরকার: বেঞ্চের কাছে, পিচের কাছে, আর পথের ধারে। যত আবর্জনা দেখো সব তুলে নাও।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "When the park is clean again, I will tell the kids who did it. Heroes of the park — that is what you will be.",
+        "bn": "পার্ক আবার পরিষ্কার হলে আমি বাচ্চাদের বলব কে এটা করেছে। পার্কের নায়ক — তুমি তাই হবে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Will you help clean the park?",
+        "bn": "তুমি কি পার্ক পরিষ্কার করতে সাহায্য করবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Let’s make it shine!",
+            "bn": "চলো এটা ঝকঝকে করি!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "Where do I put the litter?",
+            "bn": "আবর্জনা কোথায় রাখব?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "That is what I like to hear! Start at the bench, then the pitch, then the path. I will bring the bin.",
+        "bn": "এটাই শুনতে চেয়েছিলাম! বেঞ্চ থেকে শুরু করো, তারপর পিচ, তারপর পথ। আমি বিন নিয়ে আসছি।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "The green bin by the park gate — everything goes in there. Bottles, wrappers, all of it. The park will thank you.",
+        "bn": "পার্কের গেটের পাশে সবুজ বিন — সবকিছু সেখানে যাবে। বোতল, মোড়ক, সব। পার্ক তোমাকে ধন্যবাদ দেবে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_rashed",
+      "text": {
+        "en": "Three spots — bench, pitch, path. Pick it all up, and the park is ours again.",
+        "bn": "তিনটি জায়গা — বেঞ্চ, পিচ, পথ। সব তুলে নাও, আর পার্ক আবার আমাদের হবে।"
+      }
+    }
+  ]
+}

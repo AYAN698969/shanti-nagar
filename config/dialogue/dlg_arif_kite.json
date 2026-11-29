@@ -1,0 +1,92 @@
+{
+  "id": "dlg_arif_kite",
+  "speaker": "npc_arif",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "You have to help me! My kite — my beautiful red kite — is stuck on the school roof!",
+        "bn": "তোমাকে আমাকে সাহায্য করতেই হবে! আমার ঘুড়ি — আমার সুন্দর লাল ঘুড়ি — স্কুলের ছাদে আটকে গেছে!"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "The wind took it this morning and it flew straight onto the roof, right above the school door. I can see it from here — it is laughing at me!",
+        "bn": "আজ সকালে বাতাসে এটা উড়ে সোজা ছাদের উপর গেল, ঠিক স্কুলের দরজার উপরে। এখান থেকে দেখতে পাচ্ছি — এটা আমাকে দেখে হাসছে!"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "I tried jumping. I tried throwing my shoe. My shoe is also on the roof now.",
+        "bn": "আমি লাফ দিয়ে চেষ্টা করেছি। জুতো ছুঁড়ে চেষ্টা করেছি। আমার জুতোটাও এখন ছাদে আছে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "There is a long bamboo pole leaning by the school wall. If you reach up with it, you can hook the kite down — please?",
+        "bn": "স্কুলের দেয়ালে একটা লম্বা বাঁশ হেলানো আছে। সেটা দিয়ে উপরে পৌঁছে ঘুড়িটা নামাতে পারবে — দয়া করে?"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Will you get my kite down?",
+        "bn": "তুমি কি আমার ঘুড়িটা নামিয়ে দেবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Leave it to me — one kite, coming down!",
+            "bn": "আমার উপর ছেড়ে দাও — একটা ঘুড়ি, নামছে!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "Why can’t you climb up yourself?",
+            "bn": "তুমি নিজে উঠে নামাতে পারো না কেন?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Yes! You are the best! The pole is by the wall — hook the string and pull gently, gently!",
+        "bn": "হ্যাঁ! তুমি সেরা! বাঁশটা দেয়ালের পাশে — সুতোয় আটকে আস্তে আস্তে টানো!"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Miss Nusrat says the roof is out of bounds! And my mother says if I climb again, no cricket for a week. Please — the pole?",
+        "bn": "মিস নুসরাত বলেছেন ছাদে ওঠা নিষেধ! আর আম্মু বলেছেন আবার উঠলে এক সপ্তাহ ক্রিকেট বন্ধ। দয়া করে — বাঁশটা?"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "The pole is by the school wall, by the door. Hook the kite, bring it down, and bring it to me!",
+        "bn": "বাঁশটা স্কুলের দেয়ালের পাশে, দরজার কাছে। ঘুড়িতে আটকে নামাও, আর আমার কাছে নিয়ে এসো!"
+      }
+    }
+  ]
+}

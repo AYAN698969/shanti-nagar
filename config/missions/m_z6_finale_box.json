@@ -1,0 +1,114 @@
+{
+  "id": "m_z6_finale_box",
+  "kind": "main",
+  "zone": "z6",
+  "chapter": 8,
+  "title": {
+    "en": "The Last Clue",
+    "bn": "শেষ সূত্র"
+  },
+  "giver": "npc_dadi",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": [
+      "evening"
+    ]
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_dadi",
+      "text": {
+        "en": "Talk to Dadi in the old courtyard in the evening — she knows where your uncle grew up.",
+        "bn": "সন্ধ্যায় পুরনো উঠোনে দাদির সঙ্গে কথা বলো — তোমার চাচা কোথায় বড় হয়েছেন, তিনি জানেন।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_dadi_finale_box"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_courtyard_house",
+      "text": {
+        "en": "Go inside the old courtyard house.",
+        "bn": "পুরনো উঠোনের বাড়ির ভেতরে যাও।"
+      },
+      "optional": false,
+      "radius": 4
+    },
+    {
+      "id": "s3",
+      "type": "use",
+      "target": "loc_courtyard_house",
+      "text": {
+        "en": "Search the old wooden trunk in the courtyard house.",
+        "bn": "উঠোনের বাড়ির পুরনো কাঠের ট্রাঙ্কটি খুঁজে দেখো।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s4",
+      "type": "collect",
+      "target": "item_last_clue",
+      "text": {
+        "en": "Pick up the last clue your uncle left behind.",
+        "bn": "তোমার চাচার রেখে যাওয়া শেষ সূত্রটি তুলে নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_last_clue"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "deliver",
+      "target": "npc_dadi",
+      "text": {
+        "en": "Take the last clue back to Dadi.",
+        "bn": "শেষ সূত্রটি দাদির কাছে নিয়ে যাও।"
+      },
+      "optional": false,
+      "item": "item_last_clue"
+    },
+    {
+      "id": "s6",
+      "type": "talk",
+      "target": "npc_dadi",
+      "text": {
+        "en": "Tell Dadi what the last clue says.",
+        "bn": "শেষ সূত্রে কী লেখা, দাদিকে বলো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_dadi_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 150,
+    "items": [],
+    "flags": [
+      "last_clue_found"
+    ],
+    "unlock": []
+  }
+}

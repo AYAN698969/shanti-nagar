@@ -1,0 +1,59 @@
+{
+  "id": "dlg_sakib_kite",
+  "speaker": "npc_sakib",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "You are the new neighbour from the tower, right? I am Sakib — I look after the gardens up here.",
+        "bn": "তুমি তো টাওয়ারের নতুন প্রতিবেশী, তাই না? আমি সাকিব — এখানকার বাগানগুলো দেখাশোনা করি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "My kite is stuck on the roof of my house. The wind took it this morning and it has been laughing at me ever since.",
+        "bn": "আমার ঘুড়ি আমার বাড়ির ছাদে আটকে গেছে। আজ সকালে বাতাস নিয়ে গেছে, আর তখন থেকে আমাকে নিয়ে হাসছে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "There is a long bamboo pole by the door. If you hook the string with it and pull gently, the kite will come down.",
+        "bn": "দরজার পাশে একটা লম্বা বাঁশ আছে। সেটা দিয়ে সুতোয় আটকে আস্তে টানলে ঘুড়িটা নেমে আসবে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Careful, though — the roof is old and the kite is my favourite. It is red, with a tail my little sister made.",
+        "bn": "সাবধানে কিন্তু — ছাদটা পুরনো, আর ঘুড়িটা আমার সবচেয়ে প্রিয়। এটা লাল, আর লেজটা আমার ছোট বোন বানিয়েছে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "My sister cries every evening when she cannot fly it. So if you save the kite, you save my evenings too.",
+        "bn": "আমার বোন প্রত্যেক সন্ধ্যায় কাঁদে, যখন এটা ওড়াতে পারে না। তাই ঘুড়িটা বাঁচালে আমার সন্ধ্যাগুলোও বাঁচবে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Go on — the pole is waiting, and so is the kite. Bring it back to me in one piece!",
+        "bn": "যাও — বাঁশটা অপেক্ষা করছে, ঘুড়িটাও। অক্ষত অবস্থায় ফিরিয়ে এনো!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dlg_sakib_smalltalk",
+  "speaker": "npc_sakib",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "The tomatoes are coming along nicely. One more week and we will have enough for the whole lane.",
+        "bn": "টমেটোগুলো ভালো হচ্ছে। আর এক সপ্তাহ গেলে পুরো গলির জন্য যথেষ্ট হবে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "People say a rooftop garden is a waste of water. I say a rooftop without a garden is a waste of a rooftop.",
+        "bn": "লোকে বলে ছাদের বাগান পানির অপচয়। আমি বলি, বাগান ছাড়া ছাদ ছাদেরই অপচয়।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "If you ever need a quiet place, come up here in the evening. The whole Old Town glows like a lantern.",
+        "bn": "কখনো শান্ত জায়গা চাইলে সন্ধ্যায় এখানে এসো। পুরো পুরনো শহর লণ্ঠনের মতো জ্বলে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_sakib",
+      "text": {
+        "en": "Dadi taught me everything about plants. She says a garden is just a neighbourhood that grows.",
+        "bn": "দাদি আমাকে গাছপালা সম্পর্কে সব শিখিয়েছেন। তিনি বলেন, বাগান মানে একটা মহল্লা, যা বেড়ে ওঠে।"
+      }
+    }
+  ]
+}

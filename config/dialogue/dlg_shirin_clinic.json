@@ -1,0 +1,92 @@
+{
+  "id": "dlg_shirin_clinic",
+  "speaker": "npc_shirin",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "Dr Kabir’s bottles? Yes — I kept two aside this morning, white caps, on the counter. I knew he would send someone.",
+        "bn": "ডা. কবিরের বোতল? হ্যাঁ — আজ সকালে দুটি আলাদা করে রেখেছি, সাদা ঢাকনা, কাউন্টারে। জানতাম সে কাউকে পাঠাবে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "Here they are. Tell him the fever dose is written on the label — one spoon, three times a day, after food.",
+        "bn": "এই নাও। তাকে বলো জ্বরের মাত্রা লেবেলে লেখা আছে — এক চামচ, দিনে তিনবার, খাবারের পর।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "And tell his patient to drink plenty of water and rest. Medicine helps, but rest is what truly heals.",
+        "bn": "আর তার রোগীকে বলো প্রচুর পানি খেতে আর বিশ্রাম নিতে। ওষুধ সাহায্য করে, কিন্তু বিশ্রামই আসলে সুস্থ করে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "You are doing a kind thing, running across the neighbourhood for someone ill. Shanti Nagar looks after its own.",
+        "bn": "তুমি একজন অসুস্থ মানুষের জন্য মহল্লা দৌড়ে ভালো কাজ করছ। শান্তি নগর নিজের লোকদের দেখাশোনা করে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "Anything else for the doctor?",
+        "bn": "ডাক্তারের জন্য আর কিছু?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Just the bottles — I’ll run!",
+            "bn": "শুধু বোতল — আমি দৌড়াচ্ছি!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "What if the fever gets worse?",
+            "bn": "জ্বর আরও বাড়লে কী হবে?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "Then run! The clinic is not far, and Dr Kabir is waiting. Careful with the bottles — hold them steady.",
+        "bn": "তাহলে দৌড়াও! ক্লিনিক খুব দূরে নয়, আর ডা. কবির অপেক্ষা করছেন। বোতলগুলো সাবধানে ধরো — শক্ত করে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "Then Dr Kabir will come himself — he always does. But with this medicine, the fever should break by morning. Go!",
+        "bn": "তাহলে ডা. কবির নিজেই যাবেন — সে সবসময় যায়। কিন্তু এই ওষুধে সকালের মধ্যে জ্বর ছাড়া উচিত। যাও!"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_shirin",
+      "text": {
+        "en": "Take the bottles to Dr Kabir at the clinic. And thank you — from me and from his patient.",
+        "bn": "বোতলগুলো ক্লিনিকে ডা. কবিরের কাছে নিয়ে যাও। আর ধন্যবাদ — আমার পক্ষ থেকে আর তার রোগীর পক্ষ থেকে।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "dlg_rina_smalltalk",
+  "speaker": "npc_rina",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Hi! I am Rina. I live just down the hall from you.",
+        "bn": "হাই! আমি রিনা। তোমার পাশের গলিতেই থাকি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "If you need anything from the grocery shop, I go there every morning.",
+        "bn": "মুদি দোকান থেকে কিছু লাগলে বলো, আমি প্রতিদিন সকালে যাই।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "Can I help with something?",
+        "bn": "আমি কি কিছুতে সাহায্য করতে পারি?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Thank you! Maybe I will join you one morning.",
+            "bn": "ধন্যবাদ! একদিন সকালে হয়তো তোমার সঙ্গে যাব।"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "What do you like to do here?",
+            "bn": "এখানে তুমি কী করতে ভালোবাসো?"
+          },
+          "next": "n4"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_rina",
+      "text": {
+        "en": "I like sitting by the tea stall in the evening and chatting with everyone.",
+        "bn": "সন্ধ্যায় চায়ের দোকানের পাশে বসে সবার সঙ্গে গল্প করতে আমার ভালো লাগে।"
+      }
+    }
+  ]
+}

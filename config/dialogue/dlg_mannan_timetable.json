@@ -1,0 +1,68 @@
+{
+  "id": "dlg_mannan_timetable",
+  "speaker": "npc_mannan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "The bus stand is in trouble — the old timetables are all wrong, and passengers are missing their buses.",
+        "bn": "বাস স্ট্যান্ডে সমস্যা — পুরনো সময়সূচিগুলো সব ভুল, আর যাত্রীরা তাদের বাস মিস করছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Aziz printed fresh ones this morning. They are waiting at the booking counter, a neat little bundle.",
+        "bn": "আজিজ আজ সকালে নতুনগুলো ছাপিয়েছে। টিকিট কাউন্টারে একটা সুন্দর বান্ডিল অপেক্ষা করছে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Fetch the bundle from the counter, then pin one up at each of the three bus-stand shops.",
+        "bn": "কাউন্টার থেকে বান্ডিলটা নাও, তারপর বাস স্ট্যান্ডের তিনটি দোকানের প্রত্যেকটায় একটা করে টাঙাও।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "First shop, second shop, third shop — do not skip one, or its passengers will wait for a bus that left yesterday.",
+        "bn": "প্রথম দোকান, দ্বিতীয় দোকান, তৃতীয় দোকান — একটাও বাদ দিও না, নইলে তার যাত্রীরা গতকাল ছেড়ে যাওয়া বাসের জন্য অপেক্ষা করবে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "A timetable is a small paper with a big job: it tells a whole town when to leave home.",
+        "bn": "সময়সূচি একটা ছোট কাগজ, কিন্তু কাজটা বড়: এটা পুরো শহরকে বলে কখন বাড়ি থেকে বের হতে হবে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Your uncle used to update these himself, every month, without anyone asking. He said a late bus steals a whole day.",
+        "bn": "তোমার চাচা নিজেই এগুলো আপডেট করতেন, প্রতি মাসে, কেউ না বললেও। তিনি বলতেন দেরি করা বাস পুরো একটা দিন চুরি করে।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Go on — the counter, then the three shops. The buses will thank you by being on time. Probably.",
+        "bn": "যাও — কাউন্টার, তারপর তিনটি দোকান। বাসগুলো সময়মতো এসে তোমাকে ধন্যবাদ দেবে। সম্ভবত।"
+      }
+    }
+  ]
+}

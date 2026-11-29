@@ -1,0 +1,77 @@
+{
+  "id": "dlg_aziz_luggage",
+  "speaker": "npc_aziz",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "You have come at a bad moment — a traveller lost her luggage, and she is nearly in tears.",
+        "bn": "তুমি খারাপ সময়ে এসেছ — এক যাত্রী তার লাগেজ হারিয়েছে, আর সে প্রায় কাঁদছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "A purple bag, not too big, with a black handle. She had it on the platform bench, then the crowd came, and then — gone.",
+        "bn": "একটা বেগুনি ব্যাগ, খুব বড় নয়, কালো হাতল। প্ল্যাটফর্মের বেঞ্চে রেখেছিল, তারপর ভিড় এলো, আর তারপর — নেই।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "I checked the booking hall already. Nothing. Either it is still in the station hall, or someone carried it to platform 1.",
+        "bn": "টিকিট কাউন্টার আমি দেখে ফেলেছি। কিছু নেই। হয় এটা এখনো স্টেশন হলে আছে, নয়তো কেউ এটা ১ নম্বর প্ল্যাটফর্মে নিয়ে গেছে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Start in the hall, then check the platform benches. Lost things in a station always turn up near a bench — people sit, people forget.",
+        "bn": "হল থেকে শুরু করো, তারপর প্ল্যাটফর্মের বেঞ্চগুলো দেখো। স্টেশনে হারানো জিনিস সবসময় বেঞ্চের কাছেই পাওয়া যায় — মানুষ বসে, মানুষ ভুলে যায়।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "If you find it, bring it straight to me. Do not open it — a person’s bag is a person’s whole journey.",
+        "bn": "পেলে সোজা আমার কাছে নিয়ে এসো। খুলো না — একজন মানুষের ব্যাগ মানে তার পুরো যাত্রা।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Your uncle once found a lost bag here too. He waited three hours until the owner came back. Three hours! For a stranger.",
+        "bn": "তোমার চাচাও একবার এখানে হারানো ব্যাগ পেয়েছিলেন। মালিক ফিরে না আসা পর্যন্ত তিন ঘণ্টা অপেক্ষা করেছিলেন। তিন ঘণ্টা! একজন অপরিচিত মানুষের জন্য।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "That is the kind of man he was. Now go — the hall first, then the platform.",
+        "bn": "তিনি এমনই মানুষ ছিলেন। এখন যাও — প্রথমে হল, তারপর প্ল্যাটফর্ম।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "And if the bag is not there either — come back and we will think again. Lost is not gone.",
+        "bn": "আর সেখানেও না থাকলে — ফিরে এসো, আমরা আবার ভাবব। হারানো মানেই চলে যাওয়া নয়।"
+      }
+    }
+  ]
+}

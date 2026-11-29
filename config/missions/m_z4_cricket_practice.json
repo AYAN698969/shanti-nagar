@@ -1,0 +1,74 @@
+{
+  "id": "m_z4_cricket_practice",
+  "kind": "activity",
+  "zone": "z4",
+  "chapter": null,
+  "title": {
+    "en": "Cricket Practice",
+    "bn": "ক্রিকেট অনুশীলন"
+  },
+  "giver": "npc_rashed",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Talk to Rashed — you want batting practice.",
+        "bn": "রাশেদের সঙ্গে কথা বলো — ব্যাটিং অনুশীলন করতে চাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rashed_practice"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "minigame",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Practise your timing — two hits in three balls.",
+        "bn": "তোমার সময়জ্ঞান অনুশীলন করো — তিন বলে দুবার লাগাতে হবে।"
+      },
+      "optional": false,
+      "game": "cricket_practice"
+    },
+    {
+      "id": "s3",
+      "type": "talk",
+      "target": "npc_rashed",
+      "text": {
+        "en": "Tell Rashed how practice went.",
+        "bn": "রাশেদকে বলো অনুশীলন কেমন হলো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_rashed_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 40,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

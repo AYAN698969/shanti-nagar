@@ -1,0 +1,114 @@
+{
+  "id": "m_z6_courtyard_dinner",
+  "kind": "side",
+  "zone": "z6",
+  "chapter": null,
+  "title": {
+    "en": "Dinner for the Courtyard",
+    "bn": "উঠোনের রাতের খাবার"
+  },
+  "giver": "npc_sakib",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Talk to Sakib — dinner for the courtyard house is waiting in the bazaar.",
+        "bn": "সাকিবের সঙ্গে কথা বলো — উঠোনের বাড়ির রাতের খাবার বাজারে অপেক্ষা করছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_sakib_dinner"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_bazaar",
+      "text": {
+        "en": "Go to the bazaar to pick up the dinner box.",
+        "bn": "রাতের খাবারের বাক্স আনতে বাজারে যাও।"
+      },
+      "optional": false,
+      "radius": 4
+    },
+    {
+      "id": "s3",
+      "type": "talk",
+      "target": "npc_mithu",
+      "text": {
+        "en": "Talk to Mithu at the sweets shop — he has the dinner box ready.",
+        "bn": "মিষ্টির দোকানে মিঠুর সঙ্গে কথা বলো — রাতের খাবারের বাক্স তার কাছে তৈরি আছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_mithu_dinner"
+        },
+        {
+          "giveItem": "item_dinner_box"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "goto",
+      "target": "loc_old_courtyard",
+      "text": {
+        "en": "Carry the dinner box back to the old courtyard before it gets cold.",
+        "bn": "ঠান্ডা হওয়ার আগে খাবারের বাক্সটি নিয়ে পুরনো উঠোনে ফিরে যাও।"
+      },
+      "optional": false,
+      "radius": 5
+    },
+    {
+      "id": "s5",
+      "type": "deliver",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Give the dinner box to Sakib.",
+        "bn": "খাবারের বাক্সটি সাকিবকে দাও।"
+      },
+      "optional": false,
+      "item": "item_dinner_box"
+    },
+    {
+      "id": "s6",
+      "type": "talk",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Tell Sakib dinner has arrived warm.",
+        "bn": "সাকিবকে বলো রাতের খাবার গরম গরম পৌঁছেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_sakib_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 100,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

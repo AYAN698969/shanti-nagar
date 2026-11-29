@@ -1,0 +1,111 @@
+{
+  "id": "m_z5_lost_luggage",
+  "kind": "main",
+  "zone": "z5",
+  "chapter": 7,
+  "title": {
+    "en": "Lost Luggage",
+    "bn": "হারানো লাগেজ"
+  },
+  "giver": "npc_aziz",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_aziz",
+      "text": {
+        "en": "Talk to Aziz — a traveller lost their luggage at the station.",
+        "bn": "আজিজের সঙ্গে কথা বলো — এক যাত্রী স্টেশনে তার লাগেজ হারিয়েছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_aziz_luggage"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "goto",
+      "target": "loc_station_hall",
+      "text": {
+        "en": "Search the station hall for the luggage.",
+        "bn": "লাগেজ খুঁজতে স্টেশন হলে যাও।"
+      },
+      "optional": false,
+      "radius": 4
+    },
+    {
+      "id": "s3",
+      "type": "goto",
+      "target": "loc_platform_1",
+      "text": {
+        "en": "Check platform 1 — it may have been left by a bench.",
+        "bn": "১ নম্বর প্ল্যাটফর্ম দেখো — বেঞ্চের পাশে পড়ে থাকতে পারে।"
+      },
+      "optional": false,
+      "radius": 4
+    },
+    {
+      "id": "s4",
+      "type": "collect",
+      "target": "item_luggage",
+      "text": {
+        "en": "Pick up the lost luggage by the platform bench.",
+        "bn": "প্ল্যাটফর্মের বেঞ্চের পাশের হারানো লাগেজটি তুলে নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_luggage"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "type": "deliver",
+      "target": "npc_aziz",
+      "text": {
+        "en": "Return the luggage to Aziz.",
+        "bn": "লাগেজটি আজিজকে ফিরিয়ে দাও।"
+      },
+      "optional": false,
+      "item": "item_luggage"
+    },
+    {
+      "id": "s6",
+      "type": "talk",
+      "target": "npc_aziz",
+      "text": {
+        "en": "Tell Aziz the luggage is back where it belongs.",
+        "bn": "আজিজকে বলো লাগেজ ঠিক জায়গায় ফিরেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_aziz_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 150,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

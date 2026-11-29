@@ -1,0 +1,32 @@
+{
+ "id": "dlg_mithu_thanks",
+ "speaker": "npc_mithu",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "You delivered it! Fatema just called me — the guests loved the sweets.",
+    "bn": "তুমি পৌঁছে দিয়েছ! ফাতেমা আমাকে ফোন করেছিল — অতিথিরা মিষ্টি খুব পছন্দ করেছে।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Here is your reward. And take this — a small box for your family too.",
+    "bn": "এই নাও তোমার পুরস্কার। আর এটা নাও — তোমার পরিবারের জন্যও একটা ছোট বাক্স।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_mithu",
+   "text": {
+    "en": "Come back any time. A helpful neighbour is always welcome in my shop.",
+    "bn": "যেকোনো সময় এসো। সাহায্যকারী প্রতিবেশী আমার দোকানে সবসময় স্বাগতম।"
+   }
+  }
+ ]
+}

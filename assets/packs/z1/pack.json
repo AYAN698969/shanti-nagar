@@ -1,0 +1,399 @@
+{
+ "pack": "z1",
+ "version": 1,
+ "description": "Zone 1 Home Block models: 39 reused Stage 1 tower models (priority 1) + 10 new P1 models (priority 2).",
+ "files": [
+  {
+   "path": "assets/packs/z1/models/ac_unit.glb",
+   "name": "ac_unit",
+   "bytes": 11680,
+   "sha1": "26de9a7fd65c19b82b83bb018d3990f857de5da9",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/armchair.glb",
+   "name": "armchair",
+   "bytes": 7240,
+   "sha1": "c3cbcbf6d14c3d5892b1333f54ab452bdf4bb42f",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/auto_rickshaw.glb",
+   "name": "auto_rickshaw",
+   "bytes": 18976,
+   "sha1": "4b7fe7561e0627bac70e5bdcfdfd819ab3f2e9b8",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/bed_double.glb",
+   "name": "bed_double",
+   "bytes": 8480,
+   "sha1": "88de565c647c3f2f467eece599f62ca329c80963",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/bench.glb",
+   "name": "bench",
+   "bytes": 7124,
+   "sha1": "ae9f4f1aee2914fdfcdcaca4614f1f87d308eef5",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/bicycle.glb",
+   "name": "bicycle",
+   "bytes": 61144,
+   "sha1": "8a905ccbfe9bb19d364dded5dcd9f8c48d4ef85e",
+   "priority": 1,
+   "licence": "CC-BY"
+  },
+  {
+   "path": "assets/packs/z1/models/bin.glb",
+   "name": "bin",
+   "bytes": 9180,
+   "sha1": "a3a5193344bff0ff2d565dc7bb7acbfab2d03222",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/bookshelf.glb",
+   "name": "bookshelf",
+   "bytes": 4704,
+   "sha1": "4b27085ce30147fd7c622aad7853c9b6f93827c1",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/car.glb",
+   "name": "car",
+   "bytes": 41852,
+   "sha1": "943ad59ea9bf7f087640979cbd62ae6051bb74b3",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/cat.glb",
+   "name": "cat",
+   "bytes": 52456,
+   "sha1": "0c3c8039bc1cfa2014d0f7ebfd6724cc93aba77e",
+   "priority": 2,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/ceiling_fan.glb",
+   "name": "ceiling_fan",
+   "bytes": 6844,
+   "sha1": "89c96bddc0475637ac74f582f064abb67eac4a29",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/chair_office.glb",
+   "name": "chair_office",
+   "bytes": 31852,
+   "sha1": "e4cb518e70e9e924d4f5d7a26ef1d00ecab1e98c",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/coffee_table.glb",
+   "name": "coffee_table",
+   "bytes": 3256,
+   "sha1": "7f4d1c8b8a972973dcff9ff5cca5180bf1e769fa",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/crow.glb",
+   "name": "crow",
+   "bytes": 14108,
+   "sha1": "f3b453a0145903ac049223a51e1e939bc4334080",
+   "priority": 2,
+   "licence": "CC-BY 3.0"
+  },
+  {
+   "path": "assets/packs/z1/models/curtains.glb",
+   "name": "curtains",
+   "bytes": 5760,
+   "sha1": "1ac93b9d99e0c91c5d35196798e0c314c659efe3",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/desk.glb",
+   "name": "desk",
+   "bytes": 29092,
+   "sha1": "cd3676128de94892796a6d66acee3705ba40fef2",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/dining_chair.glb",
+   "name": "dining_chair",
+   "bytes": 4884,
+   "sha1": "31627b1a6aa542b3928a105a01ff7e77c5a262a7",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/dining_table.glb",
+   "name": "dining_table",
+   "bytes": 19348,
+   "sha1": "8eaf58af6a8ea223f7a4c2c7ebb425d7a355ad2e",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/dog.glb",
+   "name": "dog",
+   "bytes": 58336,
+   "sha1": "a3800aa7bb7fa97782343cde9a84c70bd9e2f85d",
+   "priority": 2,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/drying_line.glb",
+   "name": "drying_line",
+   "bytes": 6220,
+   "sha1": "e29514dd532791e2ba5eccf25ebb13d4f5d93fa3",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/fridge.glb",
+   "name": "fridge",
+   "bytes": 6748,
+   "sha1": "a7e828ad9b8c5745457d0d24d19d3eefdf6ae983",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/girl.glb",
+   "name": "girl",
+   "bytes": 357608,
+   "sha1": "2d4bfaf0575d776ef0b8779ac812fe5e1dcb805e",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/kettle.glb",
+   "name": "kettle",
+   "bytes": 7880,
+   "sha1": "4fbcd946d48043fe3f8beaabd320a73f5303ae82",
+   "priority": 2,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/kitchen_counter.glb",
+   "name": "kitchen_counter",
+   "bytes": 5620,
+   "sha1": "8a62a9b85bb7358a8cdef6d5afedcc168e83e589",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/man.glb",
+   "name": "man",
+   "bytes": 151320,
+   "sha1": "bb82d6211bd46daa125352d9bccbe9577a3feee7",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/medicine_bottle.glb",
+   "name": "medicine_bottle",
+   "bytes": 32148,
+   "sha1": "ddb2d84837e7d1303e3a4e137768aade123bcf1c",
+   "priority": 2,
+   "licence": "CC-BY 3.0"
+  },
+  {
+   "path": "assets/packs/z1/models/mirror.glb",
+   "name": "mirror",
+   "bytes": 5124,
+   "sha1": "6ce215e1b3a8b7b0ae3c627671256e0642098e08",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/mobile_phone.glb",
+   "name": "mobile_phone",
+   "bytes": 6904,
+   "sha1": "1c6cc69b82e85fb1d8374c3c4efc978972c24576",
+   "priority": 2,
+   "licence": "CC-BY 3.0"
+  },
+  {
+   "path": "assets/packs/z1/models/motorbike.glb",
+   "name": "motorbike",
+   "bytes": 35356,
+   "sha1": "a7c6db1e41459d0e229e3209d956377f0708f406",
+   "priority": 1,
+   "licence": "CC-BY"
+  },
+  {
+   "path": "assets/packs/z1/models/nightstand.glb",
+   "name": "nightstand",
+   "bytes": 26232,
+   "sha1": "8f449a8aed236c45f9845961ea04e5af0034ebae",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/plant.glb",
+   "name": "plant",
+   "bytes": 5336,
+   "sha1": "d5197c1a0473ce0ba2e78fb0638b5586bf7dbd03",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/rug.glb",
+   "name": "rug",
+   "bytes": 4164,
+   "sha1": "3df200898b1dcd75e9e9685d0e8900f8cfd44d88",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/sink.glb",
+   "name": "sink",
+   "bytes": 6360,
+   "sha1": "74ea24c047bbdb665bfb71d79f4d30a2156ccf31",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/sofa.glb",
+   "name": "sofa",
+   "bytes": 54416,
+   "sha1": "6b0f25dbb5d409db5dd5710567075765b73cce10",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/stove.glb",
+   "name": "stove",
+   "bytes": 6124,
+   "sha1": "25ae1bee697f3919678054b404fd96014b3d337c",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/streetlight.glb",
+   "name": "streetlight",
+   "bytes": 8152,
+   "sha1": "51a887233d8f3b45cc25f32d0899e5a2f368acb3",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/sweets_box.glb",
+   "name": "sweets_box",
+   "bytes": 9232,
+   "sha1": "2ce02d4560f0934c0ad77540aacd21e9d5c267d5",
+   "priority": 2,
+   "licence": "CC-BY 3.0"
+  },
+  {
+   "path": "assets/packs/z1/models/table_lamp.glb",
+   "name": "table_lamp",
+   "bytes": 5276,
+   "sha1": "d84fcd7e34649f23e6034bdc76094bef3d2bc097",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/tea_cup.glb",
+   "name": "tea_cup",
+   "bytes": 4844,
+   "sha1": "babe5af53d2de24189efcf73a16b2f5b87777ecb",
+   "priority": 2,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/tea_stall.glb",
+   "name": "tea_stall",
+   "bytes": 146172,
+   "sha1": "f6f162dfe5cd25f5437e62f30e8945ebbe13092c",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/tin_box.glb",
+   "name": "tin_box",
+   "bytes": 4944,
+   "sha1": "737c08ba664143f8362289ed60b23340e42658a9",
+   "priority": 2,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/toilet_wc.glb",
+   "name": "toilet_wc",
+   "bytes": 5480,
+   "sha1": "0fb1a250be7f59c305f0de7e0e4ddc0f5c61e133",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/tree_leafy.glb",
+   "name": "tree_leafy",
+   "bytes": 232036,
+   "sha1": "76ff979b6ee81d3401a6e467c972c35d7517a331",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/tree_palm.glb",
+   "name": "tree_palm",
+   "bytes": 29076,
+   "sha1": "17404791d5fe466ff3da0379dec774db996e3d5d",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/tv.glb",
+   "name": "tv",
+   "bytes": 8580,
+   "sha1": "226b910973fb6f129daa3aabfec5fb4fbfcde23c",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/tv_stand.glb",
+   "name": "tv_stand",
+   "bytes": 3600,
+   "sha1": "a37d1efeaa1f110afb3f9943318c82836a50fe3f",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/veg_crate.glb",
+   "name": "veg_crate",
+   "bytes": 11332,
+   "sha1": "788aa03ffe1a216300ff17f847150e1ca450fa31",
+   "priority": 2,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/wardrobe.glb",
+   "name": "wardrobe",
+   "bytes": 38588,
+   "sha1": "19aeff3e43f6177710394d572359fa86d07ae799",
+   "priority": 1,
+   "licence": "CC0"
+  },
+  {
+   "path": "assets/packs/z1/models/woman.glb",
+   "name": "woman",
+   "bytes": 437168,
+   "sha1": "c7d1eff5648677189fc4ff1d0aef551e81c7ba6f",
+   "priority": 1,
+   "licence": "CC0"
+  }
+ ]
+}

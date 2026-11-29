@@ -1,0 +1,32 @@
+{
+  "id": "dlg_arif_thanks",
+  "speaker": "npc_arif",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "You did it! Thank you, thank you, thank you!",
+        "bn": "তুমি পেরেছ! ধন্যবাদ, ধন্যবাদ, ধন্যবাদ!"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "You are the best neighbour in the whole of Shanti Nagar. Even better than Rashed — do not tell him I said that!",
+        "bn": "তুমি পুরো শান্তি নগরের সেরা প্রতিবেশী। রাশেদের চেয়েও ভালো — আমি এটা বলেছি তাকে বলো না!"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_arif",
+      "text": {
+        "en": "Next time I lose something, I am coming straight to you. Which will probably be tomorrow.",
+        "bn": "পরের বার কিছু হারালে আমি সোজা তোমার কাছে আসব। সম্ভবত আগামীকালই।"
+      }
+    }
+  ]
+}

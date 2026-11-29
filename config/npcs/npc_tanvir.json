@@ -1,0 +1,52 @@
+[
+  {
+    "id": "npc_tanvir",
+    "name": {
+      "en": "Tanvir",
+      "bn": "তানভীর"
+    },
+    "age": 31,
+    "role": "Flat resident",
+    "look": {
+      "base": "man",
+      "skin": 3,
+      "shirt": "white",
+      "hair": "short_black"
+    },
+    "home": "z1",
+    "homeLocation": "loc_flat_7b",
+    "placements": {
+      "morning": {
+        "location": "loc_tower_front"
+      },
+      "afternoon": {
+        "location": "loc_lift",
+        "waypoints": [
+          "loc_lift",
+          "loc_tower_front"
+        ]
+      },
+      "evening": {
+        "location": "loc_tower_front"
+      },
+      "night": {
+        "location": "loc_flat_7b",
+        "floor": 4
+      }
+    },
+    "dialogues": [
+      "dlg_tanvir_smalltalk",
+      "dlg_tanvir_photo",
+      "dlg_tanvir_thanks"
+    ],
+    "givesMissions": [
+      "m_z6_old_photo"
+    ],
+    "relationships": [
+      {
+        "npc": "npc_rahim",
+        "note": "flat resident"
+      }
+    ]
+  }
+]

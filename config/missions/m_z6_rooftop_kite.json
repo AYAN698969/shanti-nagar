@@ -1,0 +1,99 @@
+{
+  "id": "m_z6_rooftop_kite",
+  "kind": "side",
+  "zone": "z6",
+  "chapter": null,
+  "title": {
+    "en": "Kite on the Rooftop",
+    "bn": "ছাদের ঘুড়ি"
+  },
+  "giver": "npc_sakib",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Talk to Sakib — his kite is stuck on the rooftop in the Old Town.",
+        "bn": "সাকিবের সঙ্গে কথা বলো — তার ঘুড়ি পুরনো শহরের ছাদে আটকে গেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_sakib_kite"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "use",
+      "target": "loc_rooftop",
+      "text": {
+        "en": "Use the long bamboo pole by the rooftop house to hook the kite down.",
+        "bn": "ছাদের বাড়ির পাশের লম্বা বাঁশ দিয়ে ঘুড়িটা নামাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "collect",
+      "target": "item_kite",
+      "text": {
+        "en": "Pick up the kite where it fell.",
+        "bn": "ঘুড়িটা যেখানে পড়েছে সেখান থেকে তুলে নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_kite"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "deliver",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Return the kite to Sakib.",
+        "bn": "ঘুড়িটা সাকিবকে ফিরিয়ে দাও।"
+      },
+      "optional": false,
+      "item": "item_kite"
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Tell Sakib his kite is safe.",
+        "bn": "সাকিবকে বলো তার ঘুড়ি নিরাপদে আছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_sakib_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 60,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

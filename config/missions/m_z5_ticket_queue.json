@@ -1,0 +1,99 @@
+{
+  "id": "m_z5_ticket_queue",
+  "kind": "main",
+  "zone": "z5",
+  "chapter": 5,
+  "title": {
+    "en": "The Ticket Queue",
+    "bn": "টিকিটের লাইন"
+  },
+  "giver": "npc_aziz",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_aziz",
+      "text": {
+        "en": "Talk to Aziz, the station master — the morning ticket queue is a mess.",
+        "bn": "স্টেশনমাস্টার আজিজের সঙ্গে কথা বলো — সকালের টিকিটের লাইন এলোমেলো হয়ে গেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_aziz_queue"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "choice",
+      "target": "dlg_aziz_tickets",
+      "text": {
+        "en": "Choose the right ticket for the Dhaka train.",
+        "bn": "ঢাকার ট্রেনের জন্য সঠিক টিকিটটি বেছে নাও।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "use",
+      "target": "loc_booking_hall",
+      "text": {
+        "en": "Buy the ticket at the booking counter.",
+        "bn": "টিকিট কাউন্টার থেকে টিকিট কিনো।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_train_ticket"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "type": "goto",
+      "target": "loc_platform_1",
+      "text": {
+        "en": "Take the ticket to platform 1.",
+        "bn": "টিকিট নিয়ে ১ নম্বর প্ল্যাটফর্মে যাও।"
+      },
+      "optional": false,
+      "radius": 4
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_aziz",
+      "text": {
+        "en": "Tell Aziz the queue is sorted.",
+        "bn": "আজিজকে বলো লাইন ঠিক হয়ে গেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_aziz_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 120,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

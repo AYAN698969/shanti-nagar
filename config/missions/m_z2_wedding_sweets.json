@@ -1,0 +1,90 @@
+{
+ "id": "m_z2_wedding_sweets",
+ "kind": "main",
+ "zone": "z2",
+ "chapter": 2,
+ "title": {
+  "en": "Wedding Sweets",
+  "bn": "বিয়ের মিষ্টি"
+ },
+ "giver": "npc_mithu",
+ "requires": {
+  "missions": [
+   "m_z1_tin_box"
+  ],
+  "flags": [],
+  "timeBlocks": [
+   "morning",
+   "afternoon"
+  ]
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_mithu",
+   "text": {
+    "en": "Talk to Mithu at the sweets shop.",
+    "bn": "মিষ্টির দোকানে মিঠুর সঙ্গে কথা বলো।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "giveItem": "item_sweets_box"
+    },
+    {
+     "startDialogue": "dlg_mithu_sweets"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "goto",
+   "target": "loc_cloth_shop",
+   "text": {
+    "en": "Carry the sweets box to Fatema's cloth shop.",
+    "bn": "মিষ্টির বাক্স নিয়ে ফাতেমার কাপড়ের দোকানে যাও।"
+   },
+   "optional": false
+  },
+  {
+   "id": "s3",
+   "type": "deliver",
+   "target": "npc_fatema",
+   "text": {
+    "en": "Deliver the sweets box to Fatema.",
+    "bn": "ফাতেমাকে মিষ্টির বাক্স দাও।"
+   },
+   "optional": false,
+   "item": "item_sweets_box"
+  },
+  {
+   "id": "s4",
+   "type": "talk",
+   "target": "npc_mithu",
+   "text": {
+    "en": "Return to Mithu and tell him the sweets arrived.",
+    "bn": "মিঠুর কাছে ফিরে গিয়ে বলো মিষ্টি পৌঁছেছে।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_mithu_thanks"
+    }
+   ]
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 100,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

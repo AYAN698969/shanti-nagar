@@ -1,0 +1,75 @@
+{
+  "id": "m_z5_photo_train",
+  "kind": "side",
+  "zone": "z5",
+  "chapter": null,
+  "title": {
+    "en": "The Evening Train",
+    "bn": "সন্ধ্যার ট্রেন"
+  },
+  "giver": "npc_hasan",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": [
+      "evening"
+    ]
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_hasan",
+      "text": {
+        "en": "Talk to Hasan at the station in the evening — he waits for the train every day.",
+        "bn": "সন্ধ্যায় স্টেশনে হাসানের সঙ্গে কথা বলো — সে প্রতিদিন ট্রেনের জন্য অপেক্ষা করে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_hasan_train"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "photograph",
+      "target": "loc_train",
+      "text": {
+        "en": "Photograph the evening train at platform 1.",
+        "bn": "১ নম্বর প্ল্যাটফর্মে সন্ধ্যার ট্রেনের ছবি তোলো।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "talk",
+      "target": "npc_hasan",
+      "text": {
+        "en": "Show the photo to Hasan.",
+        "bn": "ছবিটা হাসানকে দেখাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_hasan_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 100,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

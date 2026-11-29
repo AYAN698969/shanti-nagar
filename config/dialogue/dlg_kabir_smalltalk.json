@@ -1,0 +1,32 @@
+{
+  "id": "dlg_kabir_smalltalk",
+  "speaker": "npc_kabir",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "One room, one bed, one shelf of medicine — and still the busiest clinic in the district, if you ask my patients.",
+        "bn": "একটা ঘর, একটা বিছানা, এক তাক ওষুধ — তবুও আমার রোগীদের জিজ্ঞেস করলে এটা জেলার সবচেয়ে ব্যস্ত ক্লিনিক।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Most of what I treat is simple: fever, a cut, a worried mother. Listening is half the medicine.",
+        "bn": "আমি যা চিকিৎসা করি তার বেশিরভাগই সহজ: জ্বর, কাটা, একজন চিন্তিত মা। শোনা হলো ওষুধের অর্ধেক।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_kabir",
+      "text": {
+        "en": "Drink water, sleep well, eat your vegetables. I say it a hundred times a day — and it is still the best advice I have.",
+        "bn": "পানি খাও, ভালো করে ঘুমাও, সবজি খাও। আমি দিনে একশো বার বলি — আর এটাই এখনো আমার সেরা পরামর্শ।"
+      }
+    }
+  ]
+}

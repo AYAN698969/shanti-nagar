@@ -1,0 +1,92 @@
+{
+  "id": "dlg_jamal_science",
+  "speaker": "npc_jamal",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "Ah, the school motor! Nusrat called me this morning — I kept one aside, just as I promised.",
+        "bn": "আহ, স্কুলের মোটর! নুসরাত আজ সকালে আমাকে ফোন করেছিল — কথা মতো একটা আলাদা করে রেখেছি।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "Here it is — small, silver, red fan on top. It spun all night on my test bench and never once stopped.",
+        "bn": "এই নাও — ছোট, রুপালি, উপরে লাল পাখা। সারারাত আমার টেস্ট বেঞ্চে ঘুরেছে, একবারও থামেনি।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "Tell Nusrat the wires are already joined — her students only need to plug in the battery and watch the fan spin.",
+        "bn": "নুসরাতকে বলো তারগুলো আগেই জোড়া দেওয়া আছে — তার ছাত্রদের শুধু ব্যাটারি লাগিয়ে পাখা ঘুরতে দেখতে হবে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "And tell the children from me: a machine that works is nice, but the questions they ask are worth more than any motor.",
+        "bn": "আর বাচ্চাদের আমার পক্ষ থেকে বলো: চলমান যন্ত্র ভালো, কিন্তু তারা যে প্রশ্নগুলো করে সেগুলো যেকোনো মোটরের চেয়ে দামি।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "Anything else I should carry?",
+        "bn": "আর কিছু নিতে হবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "I will guard it with my life!",
+            "bn": "আমি এটা প্রাণ দিয়ে রক্ষা করব!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "Will it survive the walk back?",
+            "bn": "ফেরার পথে এটা ঠিক থাকবে তো?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "Ha! Just hold it steady and keep it dry. The school is not far — you will be there before the fan stops spinning in your head.",
+        "bn": "হা হা! শুধু শক্ত করে ধরো আর শুকনো রাখো। স্কুল খুব দূরে নয় — মাথায় পাখা ঘোরা বন্ধ হওয়ার আগেই পৌঁছে যাবে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "It survived my shop, my bench and my nephew dropping it twice. A walk to the school is nothing — take it, go!",
+        "bn": "এটা আমার দোকান, আমার বেঞ্চ আর আমার ভাগ্নের হাত থেকে দুবার পড়েও বেঁচেছে। স্কুল পর্যন্ত হাঁটা কিছুই না — নাও, যাও!"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_jamal",
+      "text": {
+        "en": "Take the motor to Nusrat — and stay for the fair tomorrow if you can. The volcano is worth seeing.",
+        "bn": "মোটরটা নুসরাতের কাছে নিয়ে যাও — আর পারলে আগামীকাল মেলায় থেকো। আগ্নেয়গিরিটা দেখার মতো।"
+      }
+    }
+  ]
+}

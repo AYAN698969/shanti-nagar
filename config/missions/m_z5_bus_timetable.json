@@ -1,0 +1,111 @@
+{
+  "id": "m_z5_bus_timetable",
+  "kind": "side",
+  "zone": "z5",
+  "chapter": null,
+  "title": {
+    "en": "Bus Timetables",
+    "bn": "বাসের সময়সূচি"
+  },
+  "giver": "npc_mannan",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_mannan",
+      "text": {
+        "en": "Talk to Mannan — the bus stand needs new timetables.",
+        "bn": "মান্নানের সঙ্গে কথা বলো — বাস স্ট্যান্ডে নতুন সময়সূচি দরকার।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_mannan_timetable"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "use",
+      "target": "loc_booking_hall",
+      "text": {
+        "en": "Pick up the new timetables at the booking counter.",
+        "bn": "টিকিট কাউন্টার থেকে নতুন সময়সূচিগুলো নাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "giveItem": "item_bus_timetable"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "type": "use",
+      "target": "loc_bus_shop_a",
+      "text": {
+        "en": "Pin a timetable at the first bus-stand shop.",
+        "bn": "বাস স্ট্যান্ডের প্রথম দোকানে একটা সময়সূচি টাঙাও।"
+      },
+      "optional": false,
+      "item": "item_bus_timetable"
+    },
+    {
+      "id": "s4",
+      "type": "use",
+      "target": "loc_bus_shop_b",
+      "text": {
+        "en": "Pin a timetable at the second bus-stand shop.",
+        "bn": "বাস স্ট্যান্ডের দ্বিতীয় দোকানে একটা সময়সূচি টাঙাও।"
+      },
+      "optional": false,
+      "item": "item_bus_timetable"
+    },
+    {
+      "id": "s5",
+      "type": "use",
+      "target": "loc_bus_shop_c",
+      "text": {
+        "en": "Pin a timetable at the third bus-stand shop.",
+        "bn": "বাস স্ট্যান্ডের তৃতীয় দোকানে একটা সময়সূচি টাঙাও।"
+      },
+      "optional": false,
+      "item": "item_bus_timetable"
+    },
+    {
+      "id": "s6",
+      "type": "talk",
+      "target": "npc_mannan",
+      "text": {
+        "en": "Tell Mannan all three shops have their timetables.",
+        "bn": "মান্নানকে বলো তিনটি দোকানেই সময়সূচি পৌঁছে গেছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_mannan_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 80,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

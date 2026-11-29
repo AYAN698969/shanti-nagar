@@ -1,0 +1,56 @@
+[
+  {
+    "id": "npc_rina",
+    "name": {
+      "en": "Rina",
+      "bn": "রিনা"
+    },
+    "age": 24,
+    "role": "Lobby resident",
+    "look": {
+      "base": "woman",
+      "skin": 3,
+      "shirt": "pink",
+      "hair": "long_black"
+    },
+    "home": "z1",
+    "homeLocation": "loc_tower",
+    "placements": {
+      "morning": {
+        "location": "loc_grocery",
+        "waypoints": [
+          "loc_grocery",
+          "loc_tower_front"
+        ]
+      },
+      "afternoon": {
+        "location": "loc_tower_front"
+      },
+      "evening": {
+        "location": "loc_tea_stall",
+        "waypoints": [
+          "loc_tea_stall",
+          "loc_tower_front"
+        ]
+      },
+      "night": {
+        "location": "loc_tower_front"
+      }
+    },
+    "dialogues": [
+      "dlg_rina_smalltalk",
+      "dlg_rina_stalls",
+      "dlg_rina_birds"
+    ],
+    "givesMissions": [
+      "m_z2_stall_help",
+      "m_z4_photo_birds"
+    ],
+    "relationships": [
+      {
+        "npc": "npc_mina",
+        "note": "lobby neighbours"
+      }
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "id": "dlg_nusrat_fair",
+  "speaker": "npc_nusrat",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Good morning! You must be the new neighbour from flat 7B. I am Nusrat — I teach science at the school.",
+        "bn": "সুপ্রভাত! তুমি নিশ্চয়ই ৭বি ফ্ল্যাটের নতুন প্রতিবেশী। আমি নুসরাত — স্কুলে বিজ্ঞান পড়াই।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "The science fair is tomorrow, and my best prop is missing — a small motor with a spinning fan. Without it, my students have nothing to show.",
+        "bn": "আগামীকাল বিজ্ঞান মেলা, আর আমার সেরা জিনিসটা হারিয়ে গেছে — পাখা ঘোরানো একটা ছোট মোটর। এটা ছাড়া আমার ছাত্রদের দেখানোর কিছু থাকবে না।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Jamal the electrician in the bazaar has a spare motor just like it. He promised to keep one aside for the school — if you ask nicely.",
+        "bn": "বাজারের ইলেকট্রিশিয়ান জামালের কাছে ঠিক এমন একটা বাড়তি মোটর আছে। সে স্কুলের জন্য একটা রেখে দেওয়ার কথা দিয়েছিল — ভালো করে চাইলে দেবে।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Bring it back to me here at the school, and the fair is saved. The children have worked so hard on their volcano and their little water pump.",
+        "bn": "এটা এখানে স্কুলে আমার কাছে নিয়ে এসো, তাহলেই মেলা বেঁচে যাবে। বাচ্চারা তাদের আগ্নেয়গিরি আর ছোট পানির পাম্প নিয়ে অনেক কষ্ট করেছে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Will you fetch the motor for us?",
+        "bn": "তুমি কি আমাদের জন্য মোটরটা আনবে?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "Of course — the fair must go on!",
+            "bn": "অবশ্যই — মেলা হতেই হবে!"
+          },
+          "next": "n6"
+        },
+        {
+          "text": {
+            "en": "What does the motor look like?",
+            "bn": "মোটরটা দেখতে কেমন?"
+          },
+          "next": "n7"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Wonderful! It is small, silver, with a red fan. Jamal will know which one. Hurry — the fair waits for no one!",
+        "bn": "দারুণ! এটা ছোট, রুপালি, লাল পাখা আছে। জামাল জানবে কোনটা। তাড়াতাড়ি করো — মেলা কারো জন্য অপেক্ষা করে না!"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Small and silver, with a little red fan on top. Tell Jamal it is for the school science fair — he will understand at once.",
+        "bn": "ছোট আর রুপালি, উপরে একটা ছোট লাল পাখা। জামালকে বলো এটা স্কুলের বিজ্ঞান মেলার জন্য — সে সঙ্গে সঙ্গে বুঝবে।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_nusrat",
+      "text": {
+        "en": "Thank you! Go to Jamal’s electric shop in the bazaar, then bring the motor straight back here.",
+        "bn": "ধন্যবাদ! বাজারে জামালের বৈদ্যুতিক দোকানে যাও, তারপর মোটরটা সোজা এখানে নিয়ে এসো।"
+      }
+    }
+  ]
+}

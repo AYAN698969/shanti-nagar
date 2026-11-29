@@ -1,0 +1,59 @@
+{
+  "id": "dlg_mannan_porter",
+  "speaker": "npc_mannan",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Porter work again! A traveller left a blue bag on platform 2 and ran for the bus without it.",
+        "bn": "আবার কুলির কাজ! এক যাত্রী ২ নম্বর প্ল্যাটফর্মে একটা নীল ব্যাগ রেখে বাসের জন্য দৌড় দিয়েছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Go to platform 2, pick up the bag, and carry it back here to platform 1. I will keep it safe until they come back.",
+        "bn": "২ নম্বর প্ল্যাটফর্মে যাও, ব্যাগটা তুলে নাও, আর এখানে ১ নম্বর প্ল্যাটফর্মে নিয়ে এসো। তারা ফিরে না আসা পর্যন্ত আমি এটা নিরাপদে রাখব।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "One bag, one trip — that is the whole job. But do it well: a bag is a person’s whole journey, remember?",
+        "bn": "একটা ব্যাগ, একটা যাত্রা — এটাই পুরো কাজ। কিন্তু ভালোভাবে করো: ব্যাগ মানে একজন মানুষের পুরো যাত্রা, মনে আছে তো?"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Walk, do not run — a running porter drops things, and a dropped bag is a broken promise.",
+        "bn": "হাঁটো, দৌড়িও না — দৌড়ানো কুলি জিনিস ফেলে, আর ফেলে দেওয়া ব্যাগ মানে ভাঙা প্রতিশ্রুতি।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "When you bring it back, the tip is yours. Small money, honest money — the best kind.",
+        "bn": "ফিরিয়ে আনলে বখশিশ তোমার। ছোট টাকা, সৎ টাকা — সবচেয়ে ভালো ধরনের।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_mannan",
+      "text": {
+        "en": "Off you go — platform 2, blue bag, back here. The trains will wait. They always do, for porters.",
+        "bn": "যাও — ২ নম্বর প্ল্যাটফর্ম, নীল ব্যাগ, এখানে ফিরে এসো। ট্রেন অপেক্ষা করবে। কুলিদের জন্য সবসময় করে।"
+      }
+    }
+  ]
+}

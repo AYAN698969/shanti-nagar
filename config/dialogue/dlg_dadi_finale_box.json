@@ -1,0 +1,77 @@
+{
+  "id": "dlg_dadi_finale_box",
+  "speaker": "npc_dadi",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "So, you came in the evening, just as I hoped. This courtyard remembers your uncle better than any of us do.",
+        "bn": "তাহলে সন্ধ্যায় এলে, ঠিক যেমনটা আমি আশা করেছিলাম। এই উঠোন তোমার চাচাকে আমাদের সবার চেয়ে ভালো মনে রেখেছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "He grew up in this very house, my boy. Before the tower, before the bazaar — here, in these brick rooms, with a kite and a borrowed bicycle.",
+        "bn": "সে এই বাড়িতেই বড় হয়েছে, বাবা। টাওয়ারের আগে, বাজারের আগে — এখানে, এই ইটের ঘরে, একটা ঘুড়ি আর ধারের সাইকেল নিয়ে।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "Before he went away, he hid one last thing here. Not money — your uncle never hid money. He hid a letter.",
+        "bn": "যাওয়ার আগে সে এখানে শেষ একটা জিনিস লুকিয়ে গেছে। টাকা নয় — তোমার চাচা কখনো টাকা লুকাত না। সে একটা চিঠি লুকিয়েছিল।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "It is inside the old wooden trunk, in the big room. The trunk sticks sometimes — push the lid and it will open.",
+        "bn": "সেটা বড় ঘরের পুরনো কাঠের ট্রাঙ্কের ভেতরে। ট্রাঙ্কটা মাঝে মাঝে আটকে যায় — ঢাকনাটা ধাক্কা দিলেই খুলবে।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "I never opened it. Some letters are not mine to read. They belong to the one who finishes the list.",
+        "bn": "আমি কখনো খুলিনি। কিছু চিঠি আমার পড়ার নয়। সেগুলো তার, যে তালিকাটা শেষ করে।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "Go on, then. The house is open to you — it was always open to him, and now it is open to you.",
+        "bn": "যাও তবে। বাড়িটা তোমার জন্য খোলা — তার জন্য সবসময় খোলা ছিল, এখন তোমার জন্যও খোলা।"
+      },
+      "next": "n7"
+    },
+    {
+      "id": "n7",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "Bring the letter back to me when you find it. Whatever it says, we will read it together.",
+        "bn": "পেলে চিঠিটা আমার কাছে নিয়ে এসো। যা-ই লেখা থাকুক, আমরা একসঙ্গে পড়ব।"
+      },
+      "next": "n8"
+    },
+    {
+      "id": "n8",
+      "speaker": "npc_dadi",
+      "text": {
+        "en": "And my boy — thank you for coming back to this old courtyard. It has waited a long time for family.",
+        "bn": "আর বাবা — এই পুরনো উঠোনে ফিরে আসার জন্য ধন্যবাদ। এটা অনেকদিন ধরে পরিবারের অপেক্ষায় ছিল।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "npc_mannan",
+    "name": {
+      "en": "Mannan",
+      "bn": "মান্নান"
+    },
+    "age": 39,
+    "role": "Porter",
+    "look": {
+      "base": "man",
+      "skin": 3,
+      "shirt": "red",
+      "hair": "short_black"
+    },
+    "home": "z5",
+    "homeLocation": "loc_platform_1",
+    "placements": {
+      "morning": {
+        "location": "loc_platform_1"
+      },
+      "afternoon": {
+        "location": "loc_platform_1"
+      },
+      "evening": {
+        "location": "loc_platform_1"
+      },
+      "night": {
+        "location": "loc_station"
+      }
+    },
+    "dialogues": [
+      "dlg_mannan_smalltalk",
+      "dlg_mannan_platform",
+      "dlg_mannan_timetable",
+      "dlg_mannan_porter",
+      "dlg_mannan_thanks"
+    ],
+    "givesMissions": [
+      "m_z5_platform_help",
+      "m_z5_bus_timetable",
+      "m_z5_porter"
+    ],
+    "relationships": []
+  }
+]

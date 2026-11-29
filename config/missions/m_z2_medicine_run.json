@@ -1,0 +1,89 @@
+{
+ "id": "m_z2_medicine_run",
+ "kind": "side",
+ "zone": "z2",
+ "chapter": null,
+ "title": {
+  "en": "Medicine Run",
+  "bn": "ওষুধ আনা"
+ },
+ "giver": "npc_shirin",
+ "requires": {
+  "missions": [
+   "m_z1_tin_box"
+  ],
+  "flags": [],
+  "timeBlocks": []
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "type": "talk",
+   "target": "npc_shirin",
+   "text": {
+    "en": "Talk to Shirin at the pharmacy.",
+    "bn": "ফার্মেসিতে শিরিনের সঙ্গে কথা বলো।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_shirin_medicine"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "type": "collect",
+   "target": "item_medicine",
+   "text": {
+    "en": "Collect the medicine bottle from the pharmacy counter.",
+    "bn": "ফার্মেসির কাউন্টার থেকে ওষুধের বোতল নাও।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "giveItem": "item_medicine"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "type": "deliver",
+   "target": "npc_salma",
+   "text": {
+    "en": "Deliver the medicine to Salma for Karim.",
+    "bn": "করিমের জন্য ওষুধটা সালমাকে দাও।"
+   },
+   "optional": false,
+   "item": "item_medicine"
+  },
+  {
+   "id": "s4",
+   "type": "talk",
+   "target": "npc_shirin",
+   "text": {
+    "en": "Tell Shirin the medicine reached Karim.",
+    "bn": "শিরিনকে বলো ওষুধ করিমের কাছে পৌঁছেছে।"
+   },
+   "optional": false,
+   "onComplete": [
+    {
+     "startDialogue": "dlg_shirin_thanks"
+    }
+   ]
+  }
+ ],
+ "fail": {
+  "on": [
+   "timeout",
+   "npc_lost"
+  ],
+  "then": "retryStep"
+ },
+ "rewards": {
+  "money": 80,
+  "items": [],
+  "flags": [],
+  "unlock": []
+ }
+}

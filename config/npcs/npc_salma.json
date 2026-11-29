@@ -1,0 +1,54 @@
+[
+  {
+    "id": "npc_salma",
+    "name": {
+      "en": "Salma",
+      "bn": "সালমা"
+    },
+    "age": 38,
+    "role": "Neighbour",
+    "look": {
+      "base": "woman",
+      "skin": 3,
+      "shirt": "red",
+      "hair": "long_black"
+    },
+    "home": "z1",
+    "homeLocation": "loc_tower",
+    "placements": {
+      "morning": {
+        "location": "loc_tea_stall",
+        "waypoints": [
+          "loc_tea_stall",
+          "loc_tower_front"
+        ]
+      },
+      "afternoon": {
+        "location": "loc_tower_front"
+      },
+      "evening": {
+        "location": "loc_grocery",
+        "waypoints": [
+          "loc_grocery",
+          "loc_tower_front"
+        ]
+      },
+      "night": {
+        "location": "loc_tower_front"
+      }
+    },
+    "dialogues": [
+      "dlg_salma_tea",
+      "dlg_salma_station"
+    ],
+    "givesMissions": [
+      "m_z1_tea_run"
+    ],
+    "relationships": [
+      {
+        "npc": "npc_mina",
+        "note": "morning tea together"
+      }
+    ]
+  }
+]

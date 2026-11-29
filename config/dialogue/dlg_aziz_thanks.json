@@ -1,0 +1,59 @@
+{
+  "id": "dlg_aziz_thanks",
+  "speaker": "npc_aziz",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Well done — the station runs smoother because of you today.",
+        "bn": "দারুণ করেছ — আজ তোমার জন্য স্টেশন আরও সুন্দরভাবে চলছে।"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Thirty years I have watched this place, and it is the small helps that keep it alive — not the trains.",
+        "bn": "ত্রিশ বছর ধরে এই জায়গা দেখছি, আর ছোট ছোট সাহায্যই এটাকে বাঁচিয়ে রাখে — ট্রেন নয়।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Your uncle knew that. He helped here more times than I can count, and never once asked for anything back.",
+        "bn": "তোমার চাচা এটা জানতেন। তিনি এখানে অসংখ্যবার সাহায্য করেছেন, আর একবারও কিছু চাননি।"
+      },
+      "next": "n4"
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Take this — a station master’s thanks, in taka. Spend it on tea, not on tickets you do not need.",
+        "bn": "এটা নাও — স্টেশনমাস্টারের ধন্যবাদ, টাকায়। চায়ে খরচ করো, দরকার নেই এমন টিকিটে নয়।"
+      },
+      "next": "n5"
+    },
+    {
+      "id": "n5",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "And remember: whenever a train leaves, another one arrives. That is the whole secret of this place.",
+        "bn": "আর মনে রেখো: যখনই একটা ট্রেন ছাড়ে, আরেকটা আসে। এই জায়গার পুরো রহস্য এটাই।"
+      },
+      "next": "n6"
+    },
+    {
+      "id": "n6",
+      "speaker": "npc_aziz",
+      "text": {
+        "en": "Come back any morning. The queue, the luggage, the timetables — there is always something.",
+        "bn": "যেকোনো সকালে ফিরে এসো। লাইন, লাগেজ, সময়সূচি — সবসময় কিছু না কিছু থাকেই।"
+      }
+    }
+  ]
+}

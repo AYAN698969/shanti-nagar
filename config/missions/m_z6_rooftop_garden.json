@@ -1,0 +1,99 @@
+{
+  "id": "m_z6_rooftop_garden",
+  "kind": "activity",
+  "zone": "z6",
+  "chapter": null,
+  "title": {
+    "en": "Rooftop Garden",
+    "bn": "ছাদের বাগান"
+  },
+  "giver": "npc_sakib",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Talk to Sakib — the rooftop garden beds need watering.",
+        "bn": "সাকিবের সঙ্গে কথা বলো — ছাদের বাগানের বেডগুলোতে পানি দিতে হবে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_sakib_garden"
+        },
+        {
+          "giveItem": "item_watering_can"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "use",
+      "target": "loc_garden_bed_a",
+      "text": {
+        "en": "Water the first garden bed.",
+        "bn": "প্রথম বাগানের বেডে পানি দাও।"
+      },
+      "optional": false,
+      "item": "item_watering_can"
+    },
+    {
+      "id": "s3",
+      "type": "use",
+      "target": "loc_garden_bed_b",
+      "text": {
+        "en": "Water the second garden bed.",
+        "bn": "দ্বিতীয় বাগানের বেডে পানি দাও।"
+      },
+      "optional": false,
+      "item": "item_watering_can"
+    },
+    {
+      "id": "s4",
+      "type": "use",
+      "target": "loc_garden_bed_c",
+      "text": {
+        "en": "Water the third garden bed.",
+        "bn": "তৃতীয় বাগানের বেডে পানি দাও।"
+      },
+      "optional": false,
+      "item": "item_watering_can"
+    },
+    {
+      "id": "s5",
+      "type": "talk",
+      "target": "npc_sakib",
+      "text": {
+        "en": "Tell Sakib the garden is watered.",
+        "bn": "সাকিবকে বলো বাগানে পানি দেওয়া হয়েছে।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_sakib_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 40,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}

@@ -1,0 +1,41 @@
+[
+ {
+  "id": "npc_shirin",
+  "name": {
+   "en": "Shirin",
+   "bn": "শিরিন"
+  },
+  "age": 36,
+  "role": "Pharmacist",
+  "look": {
+   "base": "woman",
+   "skin": 3,
+   "shirt": "#2a9d8f",
+   "hair": "long_black"
+  },
+  "home": "z2",
+  "homeLocation": "loc_bazaar",
+  "placements": {
+   "morning": {
+    "location": "loc_pharmacy_door"
+   },
+   "afternoon": {
+    "location": "loc_pharmacy_door"
+   },
+   "evening": {
+    "location": "loc_pharmacy_door"
+   },
+   "night": {
+    "location": "loc_pharmacy_door"
+   }
+  },
+  "dialogues": [
+   "dlg_shirin_medicine",
+   "dlg_shirin_thanks"
+  ],
+  "givesMissions": [
+   "m_z2_medicine_run"
+  ],
+  "relationships": []
+ }
+]

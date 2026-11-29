@@ -1,0 +1,56 @@
+{
+  "id": "dlg_mina_smalltalk",
+  "speaker": "npc_mina",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "npc_mina",
+      "text": {
+        "en": "Hello! I saw you move in upstairs. Welcome to the tower!",
+        "bn": "হ্যালো! তোমাকে ওপরে উঠতে দেখেছি। টাওয়ারে স্বাগতম!"
+      },
+      "next": "n2"
+    },
+    {
+      "id": "n2",
+      "speaker": "npc_mina",
+      "text": {
+        "en": "The lift is slow in the morning, but the neighbours are worth the wait.",
+        "bn": "সকালে লিফট একটু ধীরে চলে, কিন্তু প্রতিবেশীরা অপেক্ষার যোগ্য।"
+      },
+      "next": "n3"
+    },
+    {
+      "id": "n3",
+      "speaker": "npc_mina",
+      "text": {
+        "en": "What would you like to know?",
+        "bn": "তুমি কী জানতে চাও?"
+      },
+      "choices": [
+        {
+          "text": {
+            "en": "What is the best thing about living here?",
+            "bn": "এখানে থাকার সবচেয়ে ভালো দিক কী?"
+          },
+          "next": "n4"
+        },
+        {
+          "text": {
+            "en": "I will see you around!",
+            "bn": "আবার দেখা হবে!"
+          },
+          "next": "n4"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "speaker": "npc_mina",
+      "text": {
+        "en": "Everyone knows everyone. It feels like one big family.",
+        "bn": "সবাই সবাইকে চেনে। মনে হয় একটা বড় পরিবার।"
+      }
+    }
+  ]
+}

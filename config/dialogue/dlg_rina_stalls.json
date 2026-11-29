@@ -1,0 +1,83 @@
+{
+ "id": "dlg_rina_stalls",
+ "speaker": "npc_rina",
+ "nodes": [
+  {
+   "id": "n1",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "Morning! The bazaar is waking up, and the stall owners need an extra pair of hands.",
+    "bn": "সকাল! বাজার জেগে উঠছে, আর স্টলের মালিকদের একজোড়া বাড়তি হাত দরকার।"
+   },
+   "next": "n2"
+  },
+  {
+   "id": "n2",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "Every morning the stalls open late because there is so much to set up — crates to lift, cloth to fold, flowers to arrange.",
+    "bn": "প্রতিদিন সকালে স্টল খুলতে দেরি হয় কারণ এত কিছু সাজাতে হয় — বাক্স তুলতে হয়, কাপড় ভাঁজ করতে হয়, ফুল সাজাতে হয়।"
+   },
+   "next": "n3"
+  },
+  {
+   "id": "n3",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "Will you help? Three stalls: vegetables, cloth, and flowers. Just lend a hand at each one.",
+    "bn": "তুমি কি সাহায্য করবে? তিনটি স্টল: সবজি, কাপড়, আর ফুল। প্রতিটিতে একটু হাত লাগাও।"
+   },
+   "next": "n4"
+  },
+  {
+   "id": "n4",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "So, what do you say?",
+    "bn": "তো, কী বলো?"
+   },
+   "choices": [
+    {
+     "text": {
+      "en": "Of course — let's get to work!",
+      "bn": "অবশ্যই — চলো কাজ শুরু করি!"
+     },
+     "next": "n5"
+    },
+    {
+     "text": {
+      "en": "What do I do at each stall?",
+      "bn": "প্রতিটি স্টলে আমাকে কী করতে হবে?"
+     },
+     "next": "n6"
+    }
+   ]
+  },
+  {
+   "id": "n5",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "Wonderful! The owners will show you — lift a crate, fold a cloth, arrange a flower. Simple work, kind hands.",
+    "bn": "দারুণ! মালিকরা তোমাকে দেখিয়ে দেবে — একটা বাক্স তোলো, কাপড় ভাঁজ করো, ফুল সাজাও। সহজ কাজ, ভালো হাত।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n6",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "Just go to each stall and help where you are needed. The stall will tell you — or rather, the owner will.",
+    "bn": "প্রতিটি স্টলে যাও আর যেখানে দরকার সেখানে সাহায্য করো। স্টলই তোমাকে বলবে — অথবা, মালিক বলবে।"
+   },
+   "next": "n7"
+  },
+  {
+   "id": "n7",
+   "speaker": "npc_rina",
+   "text": {
+    "en": "Start at the vegetable stall, then cloth, then flowers. Come back to me when all three are done.",
+    "bn": "সবজির স্টল থেকে শুরু করো, তারপর কাপড়, তারপর ফুল। তিনটি শেষ হলে আমার কাছে ফিরে এসো।"
+   }
+  }
+ ]
+}

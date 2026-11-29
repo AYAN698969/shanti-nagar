@@ -1,0 +1,58 @@
+[
+  {
+    "id": "npc_rahim",
+    "name": {
+      "en": "Rahim the Guard",
+      "bn": "গার্ড রহিম"
+    },
+    "age": 52,
+    "role": "Tower guard",
+    "look": {
+      "base": "man",
+      "skin": 3,
+      "shirt": "blue",
+      "hair": "short_black"
+    },
+    "home": "z1",
+    "homeLocation": "loc_tower",
+    "placements": {
+      "morning": {
+        "location": "loc_tower_door",
+        "waypoints": [
+          "loc_tower_door",
+          "loc_tower_front"
+        ]
+      },
+      "afternoon": {
+        "location": "loc_tower_front",
+        "waypoints": [
+          "loc_tower_front",
+          "loc_tower_door"
+        ]
+      },
+      "evening": {
+        "location": "loc_tower_door",
+        "waypoints": [
+          "loc_tower_door",
+          "loc_tower_front"
+        ]
+      },
+      "night": {
+        "location": "loc_tower_front"
+      }
+    },
+    "dialogues": [
+      "dlg_rahim_welcome",
+      "dlg_rahim_keys"
+    ],
+    "givesMissions": [
+      "m_z1_welcome"
+    ],
+    "relationships": [
+      {
+        "npc": "npc_karim",
+        "note": "old friends"
+      }
+    ]
+  }
+]

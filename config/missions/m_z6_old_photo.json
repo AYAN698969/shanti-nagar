@@ -1,0 +1,83 @@
+{
+  "id": "m_z6_old_photo",
+  "kind": "side",
+  "zone": "z6",
+  "chapter": null,
+  "title": {
+    "en": "The Old House",
+    "bn": "পুরনো বাড়ি"
+  },
+  "giver": "npc_tanvir",
+  "requires": {
+    "missions": [
+      "m_z1_tin_box"
+    ],
+    "flags": [],
+    "timeBlocks": []
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "type": "talk",
+      "target": "npc_tanvir",
+      "text": {
+        "en": "Talk to Tanvir — he wants photos of the old courtyard house for his album.",
+        "bn": "তানভীরের সঙ্গে কথা বলো — সে তার অ্যালবামের জন্য পুরনো উঠোনের বাড়ির ছবি চায়।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_tanvir_photo"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "type": "photograph",
+      "target": "loc_old_courtyard",
+      "text": {
+        "en": "Photograph the old courtyard house from the courtyard.",
+        "bn": "উঠোন থেকে পুরনো উঠোনের বাড়ির ছবি তোলো।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s3",
+      "type": "photograph",
+      "target": "loc_rooftop",
+      "text": {
+        "en": "Photograph the rooftop house and its brick lanes.",
+        "bn": "ছাদের বাড়ি আর তার ইটের গলির ছবি তোলো।"
+      },
+      "optional": false
+    },
+    {
+      "id": "s4",
+      "type": "talk",
+      "target": "npc_tanvir",
+      "text": {
+        "en": "Show the photos to Tanvir.",
+        "bn": "ছবিগুলো তানভীরকে দেখাও।"
+      },
+      "optional": false,
+      "onComplete": [
+        {
+          "startDialogue": "dlg_tanvir_thanks"
+        }
+      ]
+    }
+  ],
+  "fail": {
+    "on": [
+      "timeout",
+      "npc_lost"
+    ],
+    "then": "retryStep"
+  },
+  "rewards": {
+    "money": 80,
+    "items": [],
+    "flags": [],
+    "unlock": []
+  }
+}
